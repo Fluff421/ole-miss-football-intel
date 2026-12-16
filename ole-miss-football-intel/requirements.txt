@@ -1,0 +1,7 @@
+feedparser>=6.0.11
+youtube-transcript-api>=0.6.2
+yt-dlp>=2024.12.13
+openai-whisper>=20240930
+google-genai>=1.0.0
+beautifulsoup4>=4.12.3
+requests>=2.32.3

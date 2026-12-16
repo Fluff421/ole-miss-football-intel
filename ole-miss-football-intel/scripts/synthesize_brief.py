@@ -1,0 +1,113 @@
+import os
+import glob
+import json
+from datetime import datetime, timezone
+from google import genai
+from google.genai import types
+
+HEADLINES_PATH = "data/raw_headlines/latest.json"
+SOCIAL_PATH = "data/raw_headlines/social_latest.json"
+TRANSCRIPT_DIR = "data/transcripts"
+DAILY_DIR = "briefings/daily"
+MASTER_TRACKER_PATH = "briefings/MASTER_TRACKER.md"
+
+os.makedirs(DAILY_DIR, exist_ok=True)
+
+def load_json(path, default):
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return default
+
+def gather_recent_transcripts(limit=12):
+    files = sorted(glob.glob(os.path.join(TRANSCRIPT_DIR, "*.json")), key=os.path.getmtime, reverse=True)
+    transcripts = []
+    for fp in files[:limit]:
+        data = load_json(fp, {})
+        text = data.get("transcript", "")[:25000]
+        transcripts.append({
+            "source": data.get("source"),
+            "title": data.get("title"),
+            "published": data.get("published"),
+            "url": data.get("url"),
+            "transcript_excerpt": text
+        })
+    return transcripts
+
+def main():
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY environment variable is missing.")
+
+    client = genai.Client(api_key=api_key)
+
+    headlines = load_json(HEADLINES_PATH, [])
+    social_posts = load_json(SOCIAL_PATH, [])
+    transcripts = gather_recent_transcripts(limit=12)
+    existing_tracker = ""
+    if os.path.exists(MASTER_TRACKER_PATH):
+        with open(MASTER_TRACKER_PATH, "r", encoding="utf-8") as f:
+            existing_tracker = f.read()
+
+    now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d-%H%M")
+
+    prompt = f"""
+You are the Lead Intelligence Analyst for Ole Miss Rebels Football.
+Analyze the newly scraped headlines (including locked VIP / On3+ headlines), social media intel, and full beat-writer podcast/YouTube transcripts provided below.
+
+### YOUR CORE OBJECTIVES:
+1. **Reconstruct Paywalled VIP / On3+ Stories:** Match every locked VIP/On3+ headline against the free beat-writer podcast and YouTube transcripts. Extract the exact details, timelines, names, and inside intel the beat writers discussed on air to reconstruct the full story behind the paywall.
+2. **Corroborate & Tag Verification Tiers:** Cross-reference every claim across multiple shows/sources and tag each item as:
+   - `[CONFIRMED]` (Official release, player/coach post, or direct on-record quote)
+   - `[HIGH-CONFIDENCE INSIDER]` (Reconstructed directly from VIP author speaking on a free podcast/video or 2+ corroborating writers)
+   - `[RUMOR / MESSAGE BOARD CHATTER]` (Single-source smoke or unverified speculation)
+3. **Cover All 7 Mandatory Pillars:**
+   - 1. Reconstructed VIP & Paywalled Stories (247Sports / On3+ / Rivals)
+   - 2. Coaching Staff, Coordinators & Front Office (GM)
+   - 3. Transfer Portal Activity (Entries, Targets, Visits, Predictions, Commitments)
+   - 4. High School Recruiting (2027/2028 Offers, Visits, Flips, Commits)
+   - 5. Player Retention & Roster Management (Returning starters, NFL Draft declarations)
+   - 6. NIL & Collective Developments (The Grove Collective, revenue sharing)
+   - 7. Executive & Institutional Leadership (AD Keith Carter, Chancellor Glenn Boyce, facilities)
+
+### INPUT DATA:
+**1. SCRAPED HEADLINES (VIP & FREE):**
+{json.dumps(headlines, indent=2)}
+
+**2. RECENT PODCAST & YOUTUBE TRANSCRIPTS (WITH TIMESTAMPS):**
+{json.dumps(transcripts, indent=2)}
+
+**3. SOCIAL MEDIA & FORUM SIGNALS:**
+{json.dumps(social_posts, indent=2)}
+
+**4. CURRENT MASTER TRACKER STATE:**
+{existing_tracker}
+
+### OUTPUT FORMAT:
+Return a JSON object with exactly two keys:
+- `"daily_briefing_markdown"`: The complete, detailed markdown report for `briefings/daily/{now_str}.md` covering all 7 pillars with exact podcast titles, timestamps, and URL citations.
+- `"updated_master_tracker_markdown"`: The updated, clean markdown tables for `briefings/MASTER_TRACKER.md` incorporating any newly confirmed coaches, front-office hires, transfer portal additions/departures, player retention decisions, and recruiting commits.
+"""
+
+    response = client.models.generate_content(
+        model="gemini-2.5-pro",
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            temperature=0.2
+        )
+    )
+
+    result = json.loads(response.text)
+
+    daily_path = os.path.join(DAILY_DIR, f"{now_str}.md")
+    with open(daily_path, "w", encoding="utf-8") as f:
+        f.write(result["daily_briefing_markdown"])
+
+    with open(MASTER_TRACKER_PATH, "w", encoding="utf-8") as f:
+        f.write(result["updated_master_tracker_markdown"])
+
+    print(f"Successfully generated {daily_path} and updated {MASTER_TRACKER_PATH}.")
+
+if __name__ == "__main__":
+    main()
