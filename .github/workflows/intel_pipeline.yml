@@ -1,1 +1,48 @@
+name: Ole Miss Football Intelligence Pipeline
 
+on:
+  schedule:
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-intel-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install System & Python Dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Fetch Public & VIP Headlines
+        run: python scripts/fetch_headlines.py
+
+      - name: Fetch Social & Forum Signals
+        run: python scripts/fetch_social.py
+
+      - name: Fetch & Transcribe Free Podcasts and YouTube Shows
+        run: python scripts/fetch_media.py
+
+      - name: Synthesize & Reconstruct VIP Intel
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/synthesize_brief.py
+
+      - name: Commit & Push Intelligence Briefings
+        run: |
+          git config --local user.email "intel-bot@users.noreply.github.com"
+          git config --local user.name "Ole Miss Intel Bot"
+          git add data/ briefings/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(intel): automated Ole Miss football briefing $(date -u +'%Y-%m-%d %H:%M UTC')" && git push)
