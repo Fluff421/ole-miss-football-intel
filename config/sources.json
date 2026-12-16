@@ -11,51 +11,49 @@
       "verified": true
     },
     {
-      "name": "Inside the Rebels (247Sports)",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_PLACEHOLDER_247",
-      "verified": false,
-      "note": "Placeholder — verify 247Sports Ole Miss YouTube channel ID before enabling"
-    },
-    {
-      "name": "Oxford Exxon Podcast",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_PLACEHOLDER_EXXON",
-      "verified": false,
-      "note": "Placeholder — verify Oxford Exxon YouTube channel ID before enabling"
+      "name": "Oxford Exxon Podcast | MPW Digital",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCc45QwDcxPB5RrTcG5GpkPg",
+      "verified": true
     }
   ],
   "podcast_rss_feeds": [
     {
-      "name": "The Ole Miss Spirit Podcast / Talk of Champions",
-      "url": "https://feeds.megaphone.fm/olemissspirit",
-      "verified": false,
-      "note": "Placeholder Megaphone slug; Talk of Champions YouTube RSS above is verified active"
+      "name": "Talk of Champions (The Ole Miss Spirit / On3)",
+      "url": "https://feeds.redcircle.com/a915b990-157d-4d0c-8024-10e60770a4b8",
+      "verified": true
     },
     {
-      "name": "Inside the Rebels Podcast",
-      "url": "https://feeds.megaphone.fm/insidetherebels",
-      "verified": false
-    },
-    {
-      "name": "Oxford Exxon Podcast",
-      "url": "https://feeds.megaphone.fm/oxfordexxon",
-      "verified": false
-    },
-    {
-      "name": "Talk of Champions",
-      "url": "https://feeds.megaphone.fm/talkofchampions",
-      "verified": false
+      "name": "The Rebel Report with Michael Borkey (SuperTalk MS)",
+      "url": "https://rss.amperwave.net/v2/feed/telesouth/rebel_report___apple_podcasts",
+      "verified": true
     }
   ],
   "headline_targets": [
     { "name": "On3 OM Spirit", "url": "https://www.on3.com/teams/ole-miss-rebels/news/" },
-    { "name": "247Sports Inside the Rebels", "url": "https://247sports.com/college/ole-miss/Article/" },
     { "name": "Rivals RebelGrove", "url": "https://olemiss.rivals.com/news" },
-    { "name": "Ole Miss Sports Official", "url": "https://olemisssports.com/sports/football/archives" }
+    { "name": "247Sports Inside the Rebels", "url": "https://247sports.com/college/ole-miss/Article/" },
+    { "name": "Ole Miss Sports Official", "url": "https://olemisssports.com/sports/football/archives" },
+    { "name": "Red Cup Rebellion", "url": "https://www.redcuprebellion.com/" },
+    { "name": "Red Cup Rebellion RSS", "url": "https://www.redcuprebellion.com/rss/index.xml", "type": "rss" },
+    { "name": "The Grove Report (SI)", "url": "https://www.si.com/college/olemiss/football" },
+    { "name": "Ole Hotty Toddy (FanSided)", "url": "https://olehottytoddy.com/" },
+    { "name": "OleMissHub (Locked On)", "url": "https://olemisshub.com/" },
+    { "name": "SportSpyder Ole Miss Football", "url": "https://sportspyder.com/cf/mississippi-rebels-football/news" },
+    { "name": "Saturday Down South Ole Miss", "url": "https://www.saturdaydownsouth.com/ole-miss-football/" },
+    { "name": "Oxford Eagle Ole Miss Sports", "url": "https://oxfordeagle.com/category/sports/ole-miss-sports/" },
+    { "name": "SuperTalk Mississippi Ole Miss", "url": "https://www.supertalk.fm/category/sports/ole-miss/" },
+    { "name": "ESPN Ole Miss Football", "url": "https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels" },
+    { "name": "CBS Sports Ole Miss Football", "url": "https://www.cbssports.com/college-football/teams/MISS/ole-miss-rebels/" },
+    { "name": "HottyToddy.com Sports", "url": "https://www.hottytoddy.com/category/sports/", "filter_ole_miss": true },
+    { "name": "FootballScoop", "url": "https://www.footballscoop.com/", "filter_ole_miss": true },
+    { "name": "Mississippi Today Sports", "url": "https://mississippitoday.org/category/sports/", "filter_ole_miss": true }
   ],
   "key_entities": [
-    "Ole Miss", "Rebels", "Pete Golding", "Tosh Lupoi", "Jeremy Pruitt",
+    "Ole Miss", "Rebels", "Oxford", "Vaught-Hemingway",
+    "Pete Golding", "Tosh Lupoi", "Jeremy Pruitt", "John David Baker",
     "Keith Carter", "Glenn Boyce", "Austin Thomas", "The Grove Collective",
+    "Deuce Knight", "Keegan Croucher", "Jalyn Crawford", "Will Echoles",
     "Zach Berry", "Ben Garrett", "David Johnson", "Jake Thompson",
-    "Chase Parham", "Neal McCready", "Steven Willis"
+    "Chase Parham", "Neal McCready", "Steven Willis", "Michael Borkey"
   ]
 }
