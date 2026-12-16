@@ -1,4 +1,5 @@
 import os
+import re
 import glob
 import json
 from datetime import datetime, timezone
@@ -13,11 +14,16 @@ MASTER_TRACKER_PATH = "briefings/MASTER_TRACKER.md"
 
 os.makedirs(DAILY_DIR, exist_ok=True)
 
+
 def load_json(path, default):
     if os.path.exists(path):
-        with open(path, "r", encoding="utf-8") as f:
-            return json.load(f)
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception as e:
+            print(f"Warning: failed to load {path} ({e}); using default.")
     return default
+
 
 def gather_recent_transcripts(limit=12):
     files = sorted(glob.glob(os.path.join(TRANSCRIPT_DIR, "*.json")), key=os.path.getmtime, reverse=True)
@@ -33,6 +39,15 @@ def gather_recent_transcripts(limit=12):
             "transcript_excerpt": text
         })
     return transcripts
+
+
+def parse_json_response(raw_text):
+    cleaned = (raw_text or "").strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
+        cleaned = re.sub(r"\s*```$", "", cleaned)
+    return json.loads(cleaned)
+
 
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -57,7 +72,7 @@ Analyze the newly scraped headlines (including locked VIP / On3+ headlines), soc
 
 ### YOUR CORE OBJECTIVES:
 1. **Reconstruct Paywalled VIP / On3+ Stories:** Match every locked VIP/On3+ headline against the free beat-writer podcast and YouTube transcripts. Extract the exact details, timelines, names, and inside intel the beat writers discussed on air to reconstruct the full story behind the paywall.
-2. **Corroborate & Tag Verification Tiers:** Cross-reference every claim across multiple shows/sources and tag each item as:
+2. **Corroborate & Tag Verification Tiers:** Cross-reference every claim across multiple shows/sources and lead each bullet with one of these exact tags:
    - `[CONFIRMED]` (Official release, player/coach post, or direct on-record quote)
    - `[HIGH-CONFIDENCE INSIDER]` (Reconstructed directly from VIP author speaking on a free podcast/video or 2+ corroborating writers)
    - `[RUMOR / MESSAGE BOARD CHATTER]` (Single-source smoke or unverified speculation)
@@ -69,6 +84,8 @@ Analyze the newly scraped headlines (including locked VIP / On3+ headlines), soc
    - 5. Player Retention & Roster Management (Returning starters, NFL Draft declarations)
    - 6. NIL & Collective Developments (The Grove Collective, revenue sharing)
    - 7. Executive & Institutional Leadership (AD Keith Carter, Chancellor Glenn Boyce, facilities)
+4. **Conclude with Updated Master Snapshot:** End `daily_briefing_markdown` with a concise Markdown table (`| Category | Subject / Target | Current Status | Confidence |`) summarizing key Coaching / Staff, Transfer Portal, and Roster Retention items.
+5. **Strict Grounding:** Never fabricate scores, commit dates, podcast timestamps, or URLs; omit timestamps if unavailable.
 
 ### INPUT DATA:
 **1. SCRAPED HEADLINES (VIP & FREE):**
@@ -85,7 +102,7 @@ Analyze the newly scraped headlines (including locked VIP / On3+ headlines), soc
 
 ### OUTPUT FORMAT:
 Return a JSON object with exactly two keys:
-- `"daily_briefing_markdown"`: The complete, detailed markdown report for `briefings/daily/{now_str}.md` covering all 7 pillars with exact podcast titles, timestamps, and URL citations.
+- `"daily_briefing_markdown"`: The complete, detailed markdown report for `briefings/daily/{now_str}.md` covering all 7 pillars with clickable source links, podcast/YouTube episode titles, timestamps when available, and the closing Updated Master Snapshot table.
 - `"updated_master_tracker_markdown"`: The updated, clean markdown tables for `briefings/MASTER_TRACKER.md` incorporating any newly confirmed coaches, front-office hires, transfer portal additions/departures, player retention decisions, and recruiting commits.
 """
 
@@ -98,7 +115,10 @@ Return a JSON object with exactly two keys:
         )
     )
 
-    result = json.loads(response.text)
+    if not response or not getattr(response, "text", None):
+        raise RuntimeError("Gemini API returned an empty response.")
+
+    result = parse_json_response(response.text)
 
     daily_path = os.path.join(DAILY_DIR, f"{now_str}.md")
     with open(daily_path, "w", encoding="utf-8") as f:
@@ -108,6 +128,7 @@ Return a JSON object with exactly two keys:
         f.write(result["updated_master_tracker_markdown"])
 
     print(f"Successfully generated {daily_path} and updated {MASTER_TRACKER_PATH}.")
+
 
 if __name__ == "__main__":
     main()
