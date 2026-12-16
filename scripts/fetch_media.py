@@ -42,8 +42,7 @@ def get_youtube_transcript(video_id):
             mins = int(entry["start"] // 60)
             secs = int(entry["start"] % 60)
             formatted.append(f"[{mins:02d}:{secs:02d}] {entry['text']}")
-        return "
-".join(formatted)
+        return "\n".join(formatted)
     except Exception as e:
         print(f"YouTube transcript unavailable for {video_id}: {e}")
         return None
@@ -67,8 +66,7 @@ def transcribe_podcast_audio(audio_url, item_hash):
             mins = int(seg["start"] // 60)
             secs = int(seg["start"] % 60)
             formatted.append(f"[{mins:02d}:{secs:02d}] {seg['text'].strip()}")
-        return "
-".join(formatted)
+        return "\n".join(formatted)
     except Exception as e:
         print(f"Whisper transcription failed for {audio_url}: {e}")
         return None
