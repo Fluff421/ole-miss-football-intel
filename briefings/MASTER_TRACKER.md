@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 15, 2026 (23:30 CT)*  
+*Last Updated: December 16, 2026 (15:48 CT)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (ESPN)*
 
 ---
@@ -9,13 +9,14 @@
 
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
-| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Stepping back from DC play-calling in 2027 to focus on CEO duties |
-| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Former Cal HC / Oregon & Alabama DC; worked with Golding at Alabama (2018) |
-| Defensive Staff (Role TBD) | Jeremy Pruitt | Expected Hire | `[HIGH-CONFIDENCE INSIDER]` | Reported Dec. 15 by FootballScoop/SDS; worked with Lupoi at Alabama (2016-17); NCAA show-cause caveats apply |
-| Offensive Coordinator | **VACANT (2027)** | Search Active | `[CONFIRMED]` | John David Baker departing for Baylor after calling plays in Las Vegas Bowl; target hire pre-portal (before Dec. 28/Jan. 4) |
-| OC Candidate (Hot Board) | Landon Keopple (Texas State OC) | Interviewing Week of Dec. 15 | `[HIGH-CONFIDENCE INSIDER]` | Reported by Locked On Ole Miss; No. 2 total offense (512 ypg), No. 5 rushing (251 ypg) |
-| OC Candidates (Other) | Joe Judge, Mack Leftwich, Cody Woodiel, Kade Bell, Joe Cox | Under Evaluation | `[HIGH-CONFIDENCE INSIDER]` | Tracked across On3 / 247Sports / Talk of Champions |
-| President of Football Ops / GM | Austin Thomas | Active / At Risk | `[HIGH-CONFIDENCE INSIDER]` | Confirmed by Golding (Dec. 14) as handling agent/NIL negotiations; reported finalist for UNC GM job (Dec. 11-12) |
+| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Stepping back from DC play-calling in 2027 to assume CEO head coach role |
+| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Former Cal HC / Oregon & Alabama DC; officially announced Dec. 15 |
+| Defensive Staff / Senior Analyst | Jeremy Pruitt | Expected Hire | `[HIGH-CONFIDENCE INSIDER]` | Reported Dec. 15-16 by On3/SDS/RebelGrove; former UT HC/Alabama DC finalizing role |
+| Offensive Coordinator | **VACANT (2027)** | Search Active | `[CONFIRMED]` | John David Baker departing for Baylor post-bowl; deadline target before Jan. 4 portal |
+| QBs Coach | **VACANT (2027)** | Departing to LSU | `[HIGH-CONFIDENCE INSIDER]` | Joe Judge hired as LSU Offensive Coordinator by Lane Kiffin (Dec. 16) |
+| OC Candidate (Hot Board) | Landon Keopple (Texas State OC) | Interviewing Week of Dec. 15 | `[HIGH-CONFIDENCE INSIDER]` | High-tempo coordinator; Texas State No. 2 total offense (512 ypg) |
+| OC Candidate (Hot Board) | North Texas Staff Candidates | Under Evaluation | `[RUMOR / MESSAGE BOARD CHATTER]` | Eric Morris tree/Air Raid principles entering board consideration |
+| President of Football Ops / GM | Austin Thomas | Active | `[CONFIRMED]` | Managing roster caps, portal market valuations, and NIL retention frameworks |
 
 ---
 
@@ -24,17 +25,18 @@
 ### Outgoing / Departures & Bowl Opt-Outs
 | Player | Pos | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| Traylon Ray | WR | Plans to enter portal / Bowl opt-out | `[CONFIRMED]` / `[HIGH-CONFIDENCE INSIDER]` | Reported Dec. 14 by On3's Pete Nakos; Golding confirmed Dec. 14 Ray won't play in Las Vegas Bowl (knee) |
+| Traylon Ray | WR | Plans to enter portal / Bowl opt-out | `[CONFIRMED]` | Reported Dec. 14-15 by On3 (333 yds, 1 TD in 2026); sitting out bowl with injury |
 | Makhi Frazier | RB | Entering portal / Bowl opt-out | `[CONFIRMED]` | Announced Dec. 11; confirmed opt-out by Golding Dec. 14 |
-| Enoch Wangoy | OT | Bowl opt-out / Departure | `[CONFIRMED]` | Confirmed by Golding Dec. 14 ("Enock and Makhi" opted out) |
-| JaMichael Garrett | LB | Entering portal | `[CONFIRMED]` | Announced transfer portal entry ahead of Jan. 4 window |
-| Unnamed Freshman OL | OL | Leaving program | `[CONFIRMED]` | Golding noted Dec. 14 a freshman OL who hasn't played is "going in a different direction" |
+| Enoch Wangoy | OT | Bowl opt-out / Departure | `[CONFIRMED]` | Confirmed by Golding Dec. 14 |
+| JaMichael Garrett | LB | Entering portal | `[CONFIRMED]` | Pre-portal entry announcement |
+| Unnamed Freshman OL | OL | Leaving program | `[CONFIRMED]` | Confirmed by Golding Dec. 14 |
 
 ### Incoming / Portal Targets
 | Position / Player | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- |
-| Portal Quarterback (TBD) | Active Search | `[CONFIRMED]` | Golding stated Dec. 14 Ole Miss will not enter 2027 with only Deuce Knight & Keegan Croucher |
-| Portal Running Back (TBD) | High Priority Need | `[HIGH-CONFIDENCE INSIDER]` | Kewan Lacy injured/departing + Makhi Frazier entering portal; 0 RBs signed in 2027 HS class |
+| Portal Quarterback (TBD) | High Priority Target | `[CONFIRMED]` | Golding confirmed Ole Miss will sign a veteran QB to compete with Deuce Knight & Croucher |
+| Portal Running Back (TBD) | Critical Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Replacement needed for Frazier departure & Lacy NFL declaration |
+| Jayvan Boggs | WR (Florida State) | Monitoring / Interest | `[RUMOR / MESSAGE BOARD CHATTER]` | Message board & scout chatter following portal entry announcement |
 
 ---
 
@@ -42,25 +44,28 @@
 
 | Player | Pos | 2027 Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| Deuce Knight | QB | Returning (Year 2 of 2-yr deal) | `[CONFIRMED]` | Heir apparent to Trinidad Chambliss; Golding reiterated Dec. 14 commitment to his 2-year plan |
-| Will Echoles | DT | Evaluating NFL Draft | `[CONFIRMED]` | Named AP 2nd-Team All-American (Dec. 14); rehabbing to play in Las Vegas Bowl; projected Top-20 2027 pick |
-| Jalyn Crawford | DB | Returning | `[HIGH-CONFIDENCE INSIDER]` | Rehabbing shoulder injury; cited by Locked On Ole Miss (Dec. 15) as key 2027 returnee |
-| Caleb Odom | TE/WR | Returning | `[HIGH-CONFIDENCE INSIDER]` | Cited by Locked On Ole Miss (Dec. 15) as returning for 2027 |
-| Dorian Barney | DB | Returning | `[HIGH-CONFIDENCE INSIDER]` | Cited by Locked On Ole Miss (Dec. 15) as returning for 2027 |
-| JT Lindsey | RB | Returning | `[HIGH-CONFIDENCE INSIDER]` | Cited by Locked On Ole Miss (Dec. 15) as returning for 2027 |
-| Brycen Sanders | C | Returning | `[CONFIRMED]` | Previously confirmed returning for 2027 |
-| Jamarious Brown | DT | Returning | `[CONFIRMED]` | Previously confirmed returning for 2027 |
+| Deuce Knight | QB | Returning (Year 2) | `[CONFIRMED]` | Reaffirmed as cornerstone of QB room in Golding presser |
+| Jalyn Crawford | CB | Returning (Re-Signed) | `[CONFIRMED]` | SEC All-Freshman standout (40.2 passer rating allowed, 2 INT vs Texas) returning |
+| Kane Mankins | OL | Returning | `[CONFIRMED]` | Announced 2027 return to anchor rebuilt offensive line |
+| JT Lindsey | RB | Returning | `[CONFIRMED]` | Committed to 2027 Ole Miss backfield |
+| Dorian Barney | DB | Returning | `[CONFIRMED]` | Re-signed for 2027 defensive secondary |
+| Will Echoles | DT | Evaluating NFL Draft | `[CONFIRMED]` | AP 2nd-Team All-American; rehabbing for Las Vegas Bowl; projected 2027 1st-Rounder |
+| Brycen Sanders | C | Returning | `[CONFIRMED]` | Multi-year offensive line anchor |
+| Jamarious Brown | DT | Returning | `[CONFIRMED]` | Key defensive front contributor returning |
+| Caleb Odom | TE/WR | Returning | `[HIGH-CONFIDENCE INSIDER]` | Cited across beat reports as staying in Oxford |
 
 ---
 
 ## 4. High School Recruiting (2027 & 2028)
 
-- **2027 Class Status:** Consensus Top-15 class (`[CONFIRMED]`, 25 signees led by 5-star QB Keegan Croucher, 9 defensive front signees, 0 RBs).
-- **2028 Board:** Monitoring QB Chandler Dyson (Warner Robins, GA) and early 2028 offers.
+* **2027 Signing Class:** Consensus Top-15 class signed Dec. 2 (25 signees, headlined by 5-star QB Keegan Croucher). Early signees reacted enthusiastically to Tosh Lupoi's hire.
+* **2028 TE Bennett Conyers:** `[HIGH-CONFIDENCE INSIDER]`. Closing in on an early commitment decision; Ole Miss among frontrunners.
+* **2028 Board Development:** QB Chandler Dyson (Warner Robins, GA) remains high-priority underclassman target.
 
 ---
 
-## 5. NIL, The Grove Collective & Institutional Leadership
+## 5. NIL, Collective & Institutional Leadership
 
-- **The Grove Collective & Roster Cap Strategy:** Golding emphasized Dec. 14 that Austin Thomas manages agent negotiations with strict positional salary ceilings ("all jobs have a price tag on them... there's a ceiling here that you're not going over").
-- **AD Keith Carter & Chancellor Glenn Boyce:** No new public policy announcements in the Dec. 12–15 window; institutional focus remains on Las Vegas Bowl execution (Dec. 31) and coordinator/GM stability ahead of the Jan. 4–13, 2027 transfer portal window.
+* **The Grove Collective:** Managing player retention pool with rigid positional valuation caps under GM Austin Thomas.
+* **Executive Leadership:** AD Keith Carter and Pete Golding reaffirmed full organizational commitment to the Las Vegas Bowl vs. No. 12 USC on Dec. 31, rejecting bowl opt-out culture.
+* **Capital Projects:** Multipurpose district development adjacent to Vaught-Hemingway Stadium continues advancement through university institutional planning committees.
