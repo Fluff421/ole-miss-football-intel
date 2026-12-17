@@ -2,6 +2,7 @@ import os
 import re
 import glob
 import json
+import time
 from datetime import datetime, timezone
 from google import genai
 from google.genai import types
@@ -56,7 +57,7 @@ def main():
 
     client = genai.Client(api_key=api_key)
 
-    headlines = load_json(HEADLINES_PATH, [])
+    headlines = load_json(HEADLINES_PATH, [])[:120]
     social_posts = load_json(SOCIAL_PATH, [])
     transcripts = gather_recent_transcripts(limit=12)
     existing_tracker = ""
@@ -106,19 +107,45 @@ Return a JSON object with exactly two keys:
 - `"updated_master_tracker_markdown"`: The updated, clean markdown tables for `briefings/MASTER_TRACKER.md` incorporating any newly confirmed coaches, front-office hires, transfer portal additions/departures, player retention decisions, and recruiting commits.
 """
 
-    response = client.models.generate_content(
-        model="gemini-3.8-flash",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.2
-        )
-    )
+    response_schema = {
+        "type": "OBJECT",
+        "properties": {
+            "daily_briefing_markdown": {"type": "STRING"},
+            "updated_master_tracker_markdown": {"type": "STRING"},
+        },
+        "required": ["daily_briefing_markdown", "updated_master_tracker_markdown"],
+    }
+
+    last_err = None
+    response = None
+    for attempt in range(1, 4):
+        try:
+            response = client.models.generate_content(
+                model="gemini-3.8-flash",
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=response_schema,
+                    temperature=0.2,
+                ),
+            )
+            if response and getattr(response, "text", None):
+                break
+            last_err = RuntimeError("Gemini API returned an empty response.")
+        except Exception as e:
+            last_err = e
+            print(f"Attempt {attempt}/3 failed: {type(e).__name__}: {e}")
+            if attempt < 3:
+                time.sleep(10 * attempt)
 
     if not response or not getattr(response, "text", None):
-        raise RuntimeError("Gemini API returned an empty response.")
+        raise last_err or RuntimeError("Gemini API failed after 3 attempts.")
 
-    result = parse_json_response(response.text)
+    try:
+        result = parse_json_response(response.text)
+    except Exception as e:
+        print("Raw Gemini response preview:", (response.text or "")[:1000])
+        raise RuntimeError(f"Failed to parse Gemini JSON output: {e}") from e
 
     daily_path = os.path.join(DAILY_DIR, f"{now_str}.md")
     with open(daily_path, "w", encoding="utf-8") as f:
