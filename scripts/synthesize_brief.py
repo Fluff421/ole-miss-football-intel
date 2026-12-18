@@ -122,12 +122,18 @@ Return a JSON object with exactly two keys:
         "required": ["daily_briefing_markdown", "updated_master_tracker_markdown"],
     }
 
+    # 5 attempts with exponential backoff: 15, 30, 60, 120 seconds between tries
+    backoff_seconds = [15, 30, 60, 120]
+    max_attempts = 5
     last_err = None
-    response = None
-    for attempt in range(1, 4):
+    result = None
+
+    model_name = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
+
+    for attempt in range(1, max_attempts + 1):
         try:
             response = client.models.generate_content(
-                model="gemini-3.8-flash",
+                model=model_name,
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
@@ -135,23 +141,29 @@ Return a JSON object with exactly two keys:
                     temperature=0.2,
                 ),
             )
-            if response and getattr(response, "text", None):
-                break
-            last_err = RuntimeError("Gemini API returned an empty response.")
+            if not response or not getattr(response, "text", None):
+                raise RuntimeError("Gemini API returned an empty response.")
+
+            # Parse + required-key validation inside the retry loop
+            parsed = parse_json_response(response.text)
+            if not isinstance(parsed, dict):
+                raise RuntimeError("Gemini JSON output is not an object.")
+            missing = [k for k in ("daily_briefing_markdown", "updated_master_tracker_markdown") if k not in parsed or not parsed[k]]
+            if missing:
+                raise RuntimeError(f"Gemini JSON missing required key(s): {missing}")
+
+            result = parsed
+            break
         except Exception as e:
             last_err = e
-            print(f"Attempt {attempt}/3 failed: {type(e).__name__}: {e}")
-            if attempt < 3:
-                time.sleep(10 * attempt)
+            print(f"Attempt {attempt}/{max_attempts} failed: {type(e).__name__}: {e}")
+            if attempt < max_attempts:
+                sleep_for = backoff_seconds[attempt - 1]
+                print(f"Retrying in {sleep_for}s...")
+                time.sleep(sleep_for)
 
-    if not response or not getattr(response, "text", None):
-        raise last_err or RuntimeError("Gemini API failed after 3 attempts.")
-
-    try:
-        result = parse_json_response(response.text)
-    except Exception as e:
-        print("Raw Gemini response preview:", (response.text or "")[:1000])
-        raise RuntimeError(f"Failed to parse Gemini JSON output: {e}") from e
+    if result is None:
+        raise last_err or RuntimeError(f"Gemini API failed after {max_attempts} attempts.")
 
     daily_path = os.path.join(DAILY_DIR, f"{now_str}.md")
     with open(daily_path, "w", encoding="utf-8") as f:
