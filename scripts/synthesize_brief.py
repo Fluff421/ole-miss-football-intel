@@ -4,6 +4,7 @@ import glob
 import json
 import time
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from google import genai
 from google.genai import types
 
@@ -65,7 +66,11 @@ def main():
         with open(MASTER_TRACKER_PATH, "r", encoding="utf-8") as f:
             existing_tracker = f.read()
 
-    now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d-%H%M")
+    now_utc = datetime.now(timezone.utc)
+    now_ct = now_utc.astimezone(ZoneInfo("America/Chicago"))
+    now_str = now_utc.strftime("%Y-%m-%d-%H%M")
+    now_ct_label = now_ct.strftime("%B %d, %Y (%I:%M %p %Z)")
+    now_utc_label = now_utc.strftime("%Y-%m-%d %H:%M UTC")
 
     prompt = f"""
 You are the Lead Intelligence Analyst for Ole Miss Rebels Football.
@@ -102,6 +107,7 @@ Analyze the newly scraped headlines (including locked VIP / On3+ headlines), soc
 {existing_tracker}
 
 ### OUTPUT FORMAT:
+Use this exact local timestamp for the briefing date and MASTER_TRACKER "Last Updated" header: `{now_ct_label}` (UTC: `{now_utc_label}`). Do NOT label the UTC time as CT.
 Return a JSON object with exactly two keys:
 - `"daily_briefing_markdown"`: The complete, detailed markdown report for `briefings/daily/{now_str}.md` covering all 7 pillars with clickable source links, podcast/YouTube episode titles, timestamps when available, and the closing Updated Master Snapshot table.
 - `"updated_master_tracker_markdown"`: The updated, clean markdown tables for `briefings/MASTER_TRACKER.md` incorporating any newly confirmed coaches, front-office hires, transfer portal additions/departures, player retention decisions, and recruiting commits.
