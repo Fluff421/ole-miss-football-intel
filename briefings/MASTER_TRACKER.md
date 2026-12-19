@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 19, 2026 (10:25 AM CST)*  
+*Last Updated: December 19, 2026 (04:44 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -9,14 +9,14 @@
 
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
-| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | CEO HC; OC finalist decision targeted Sunday Dec. 20; enforcing 100% team bowl accountability |
-| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Arrived in Oxford; conducting Las Vegas Bowl practices; key in re-signing Perkins & Purchase |
-| Offensive Coordinator | **VACANT (2027)** | Active Search (Final 4) | `[CONFIRMED]` | Decision targeted by Sunday Dec. 20 (held to Tuesday if Kinne); Kinne, N. Brown, Keopple, Decker finalist board |
-| QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as Co-OC/QBs coach under Lane Kiffin |
-| Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | In Oxford designing gameplan vs. USC; departs to Baylor HC post-bowl |
-| Senior Defensive Analyst | Jeremy Pruitt | Finalizing Hire | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford; finalizing analyst terms under NCAA compliance guidelines |
-| Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Slated for retention on 2027 defensive staff under Lupoi |
-| Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join defensive staff coaching safeties |
+| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | CEO Head Coach; establishing high-accountability program culture; OC decision set for Dec. 20 |
+| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | In Oxford leading Las Vegas Bowl prep; central to re-signing Perkins & Purchase |
+| Offensive Coordinator | **VACANT (2027)** | Active Search (Final 4) | `[CONFIRMED]` | Decision targeted Sunday Dec. 20 (held to Tuesday if Kinne); Kinne, N. Brown, Keopple, Decker board |
+| QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as Co-OC / QBs coach under Lane Kiffin |
+| Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Operating full offensive bowl gameplan vs. USC; moves to Baylor HC post-bowl |
+| Senior Defensive Analyst | Jeremy Pruitt | Finalizing Hire | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford; finalizing contract terms under NCAA compliance vetting |
+| Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Retained on 2027 defensive staff under Lupoi |
+| Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join staff coaching safeties |
 | Defensive Backs Coach | Wes Neighbors | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating external opportunities; targeted by Mississippi State |
 | Senior Offensive Analyst | Todd Cooley | Departing Staff | `[HIGH-CONFIDENCE INSIDER]` | Exiting staff as Golding streamlines operational headset communications |
 | Associate HC / LBs Coach | Ron Roberts | Under Review | `[RUMOR / MESSAGE BOARD CHATTER]` | Associate HC / linebackers designation evaluated on defensive staff |
@@ -24,7 +24,7 @@
 | OC Candidate (Finalist) | Neal Brown | Top Target / Shortlist | `[HIGH-CONFIDENCE INSIDER]` | Former WVU/Troy HC on short list of four finalists |
 | OC Candidate (Finalist) | Landon Keopple | Top Target / Shortlist | `[HIGH-CONFIDENCE INSIDER]` | Texas State OC; fast-tempo scheme; linked with portal QB Brad Jackson |
 | OC Candidate (Finalist) | Kevin Decker | Top Target / Shortlist | `[HIGH-CONFIDENCE INSIDER]` | Old Dominion OC; high-efficiency candidate on active finalist board |
-| President of Football Ops / GM | Austin Thomas | Active | `[CONFIRMED]` | Enforcing strict collective budget limits; held line on Howes to re-sign Perkins & Purchase |
+| President of Football Ops / GM | Austin Thomas | Active | `[CONFIRMED]` | Managing strict collective budget limits; held line on Howes to secure Perkins & Purchase |
 
 ---
 
@@ -57,7 +57,7 @@
 
 | Player | Pos | 2027 Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| Suntarine Perkins | LB | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed extension Dec. 18; bypassed portal & NFL Draft; core of 2027 D |
+| Suntarine Perkins | LB | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed extension Dec. 18; bypassed portal & NFL Draft; core of 2027 defense |
 | Blake Purchase | EDGE | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed extension Dec. 18; 41 tackles, 6.0 sacks; reunited with Lupoi |
 | Jayden Curtis | OL | Returning (Re-Signed) | `[CONFIRMED]` | Perkinston native officially re-signed for 2027; key young rotational lineman |
 | Terez Davis | OT | Returning (Re-Signed) | `[CONFIRMED]` | Solidified starting left tackle anchor for 2027; trusts Golding/Garrison |
@@ -80,8 +80,10 @@
 
 * **2027 QB Keegan Croucher:** `[CONFIRMED]`. Solidified signing with Ole Miss; enrolling January 2027 to compete in QB room despite Joe Judge's exit to LSU.
 * **2027 5-Star DL Asher Ghioto:** `[CONFIRMED]`. Named Ole Miss a primary contender following in-depth talks with Tosh Lupoi and Randall Joyner.
-* **2027 26-Man Prep Early Class:** `[CONFIRMED]`. Core early signees verified as fully intact entering holiday dead period.
-* **2027 WR Curtis McAllister:** `[HIGH-CONFIDENCE INSIDER]`. High-priority battle against LSU for son of Saints/Ole Miss legend Deuce McAllister; 19 TDs as junior.
+* **2027 26-Man Prep Early Class:** `[CONFIRMED]`. Core early signees verified as fully intact entering holiday dead period; signee Alvin Mosley highlighted with postseason score.
+* **2027 WR Joshua Parker:** `[HIGH-CONFIDENCE INSIDER]`. Top-5 national receiver lists Ole Miss among primary front-runners.
+* **2027 Prospect Geraci Carson:** `[HIGH-CONFIDENCE INSIDER]`. Top-30 national recruit has upcoming official visits locked in with Ole Miss, LSU, and Oregon.
+* **2027 WR Curtis McAllister:** `[HIGH-CONFIDENCE INSIDER]`. High-priority battle against LSU for son of Ole Miss legend Deuce McAllister; 19 TDs as junior.
 * **2027 4-Star TE Rahzario Edwards:** `[HIGH-CONFIDENCE INSIDER]`. Targeted as dynamic flex tight end fit for Ole Miss scheme.
 * **2027 5-Star RB David Gabriel Georges:** `[HIGH-CONFIDENCE INSIDER]`. Priority running back target pursued by front office.
 * **2028 TE Bennett Conyers:** `[HIGH-CONFIDENCE INSIDER]`. Ole Miss trending as frontrunner for an early decision.
