@@ -1,128 +1,56 @@
 [
   {
-    "id": "96c1c87848fe",
+    "id": "f5aaf5ddf3df",
     "source": "On3 OM Spirit",
-    "headline": "Hayden Bradley 9 974 2 minutes ago",
+    "headline": "Ole Miss OC Hot Board 5.0: Is a decision imminent?",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/ole-miss-oc-hot-board-5-0-is-a-decision-imminent/",
+    "paywall_status": "Free",
+    "context_snippet": "OMSPIRIT FOOTBALL + Ole Miss OC Hot Board 5.0: Is a decision imminent? Zach Berry \u00b7 5h",
+    "scraped_at": "2026-12-19T09:49:49.514494+00:00"
+  },
+  {
+    "id": "974e70461a67",
+    "source": "On3 OM Spirit",
+    "headline": "OT: Stamps 24 825 8 minutes ago",
+    "url": "https://www.on3.com/boards/threads/ot-stamps.9237840/",
+    "paywall_status": "Free",
+    "context_snippet": "OT: Stamps 24 825 8 minutes ago Hayden Bradley 18 1,639 22 minutes ago I\u2019ve been going back and forth 27 1,451 31 minutes ago",
+    "scraped_at": "2026-12-19T09:49:49.514875+00:00"
+  },
+  {
+    "id": "9c64d5a237f6",
+    "source": "On3 OM Spirit",
+    "headline": "Hayden Bradley 18 1,639 22 minutes ago",
     "url": "https://www.on3.com/boards/threads/hayden-bradley.9239214/",
     "paywall_status": "Free",
-    "context_snippet": "Welp 16 355 1 minute ago Hayden Bradley 9 974 2 minutes ago Indiana football 4 minutes ago",
-    "scraped_at": "2026-12-19T03:30:26.347202+00:00"
+    "context_snippet": "OT: Stamps 24 825 8 minutes ago Hayden Bradley 18 1,639 22 minutes ago I\u2019ve been going back and forth 27 1,451 31 minutes ago",
+    "scraped_at": "2026-12-19T09:49:49.514889+00:00"
   },
   {
-    "id": "993b1670c6d9",
+    "id": "42892d586207",
     "source": "On3 OM Spirit",
-    "headline": "Indiana football 4 minutes ago",
-    "url": "https://www.on3.com/boards/threads/indiana-football.9239421/",
+    "headline": "I\u2019ve been going back and forth 27 1,451 31 minutes ago",
+    "url": "https://www.on3.com/boards/threads/ive-been-going-back-and-forth.9237187/",
     "paywall_status": "Free",
-    "context_snippet": "Welp 16 355 1 minute ago Hayden Bradley 9 974 2 minutes ago Indiana football 4 minutes ago",
-    "scraped_at": "2026-12-19T03:30:26.347217+00:00"
+    "context_snippet": "OT: Stamps 24 825 8 minutes ago Hayden Bradley 18 1,639 22 minutes ago I\u2019ve been going back and forth 27 1,451 31 minutes ago",
+    "scraped_at": "2026-12-19T09:49:49.514906+00:00"
   },
   {
-    "id": "bdb3595c57b7",
-    "source": "Red Cup Rebellion",
-    "headline": "An Ole Miss Rebels Community Red Cup Rebellion December 19, 2026",
-    "url": "https://www.redcuprebellion.com/",
-    "paywall_status": "Free",
-    "context_snippet": "An Ole Miss Rebels Community Red Cup Rebellion December 19, 2026",
-    "scraped_at": "2026-12-19T03:30:28.070718+00:00"
-  },
-  {
-    "id": "f3fb1e454115",
+    "id": "0c69c73555cc",
     "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Ole Miss Leaned Too Hard On Texas And Florida. Tosh Lupoi Brings California Back. Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/18/ole-miss-tosh-lupoi-west-coast-recruiting-pipeline-portal/",
+    "headline": "Can Pete Golding Pull Off Both Hires? | Michael Katz Joins",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-ole-miss/",
     "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Ole Miss Leaned Too Hard On Texas And Florida. Tosh Lupoi Brings California Back. Read article \u2192 \ud83d\udcdd Latest Article Ole Miss\u2019s Rumor Mill Runs Through Lubbock, Not Baton Rouge Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: Who ends up calling the plays for Ole Miss? Read article \u2192",
-    "scraped_at": "2026-12-19T03:30:31.075135+00:00"
+    "context_snippet": "Can Pete Golding Pull Off Both Hires? | Michael Katz Joins Dec 19, 2026",
+    "scraped_at": "2026-12-19T09:49:52.308546+00:00"
   },
   {
-    "id": "3851f7247aba",
-    "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Ole Miss\u2019s Rumor Mill Runs Through Lubbock, Not Baton Rouge Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/18/ole-miss-oc-search-rumor-mill-lubbock-kiffin-system/",
-    "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Ole Miss Leaned Too Hard On Texas And Florida. Tosh Lupoi Brings California Back. Read article \u2192 \ud83d\udcdd Latest Article Ole Miss\u2019s Rumor Mill Runs Through Lubbock, Not Baton Rouge Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: Who ends up calling the plays for Ole Miss? Read article \u2192",
-    "scraped_at": "2026-12-19T03:30:31.075180+00:00"
-  },
-  {
-    "id": "d681414168f1",
-    "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Poll of the Day: Who ends up calling the plays for Ole Miss? Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/18/poll-of-the-day-who-ends-up-calling-the-plays-for-ole-miss/",
-    "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Ole Miss Leaned Too Hard On Texas And Florida. Tosh Lupoi Brings California Back. Read article \u2192 \ud83d\udcdd Latest Article Ole Miss\u2019s Rumor Mill Runs Through Lubbock, Not Baton Rouge Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: Who ends up calling the plays for Ole Miss? Read article \u2192",
-    "scraped_at": "2026-12-19T03:30:31.075208+00:00"
-  },
-  {
-    "id": "8864d126bc1d",
-    "source": "OleMissHub (Locked On)",
-    "headline": "December 18, 2026 Locked On Ole Miss \u2014 Show Recap (Thursday, December 17, 2026) We\u2019re two weeks out from the Las Vegas Bowl, and Thursday\u2019s Flagship was all about a matchup nobody has ever seen: Ole\u2026 Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/18/locked-on-ole-miss-show-recap-thursday-december-17-2026/",
-    "paywall_status": "Free",
-    "context_snippet": "December 18, 2026 Ole Miss Leaned Too Hard On Texas And Florida. Tosh Lupoi Brings California Back. Tosh Lupoi's hire reopens a West Coast recruiting pipeline that closed when Lane Kiffin left, and a smaller portal class means Ole\u2026 Read article \u2192 December 18, 2026 Ole Miss\u2019s Rumor Mill Runs Through ",
-    "scraped_at": "2026-12-19T03:30:31.075311+00:00"
-  },
-  {
-    "id": "4f87b1fccc34",
-    "source": "OleMissHub (Locked On)",
-    "headline": "December 18, 2026 Locked On Ole Miss \u2014 Daily Links (Friday, December 18, 2026) Bowl week is here and the Oxford coaching carousel is still spinning. Pete Golding\u2019s Rebels are deep into Las Vegas Bowl prep\u2026 Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/18/locked-on-ole-miss-daily-links-friday-december-18-2026/",
-    "paywall_status": "Free",
-    "context_snippet": "December 18, 2026 Ole Miss Leaned Too Hard On Texas And Florida. Tosh Lupoi Brings California Back. Tosh Lupoi's hire reopens a West Coast recruiting pipeline that closed when Lane Kiffin left, and a smaller portal class means Ole\u2026 Read article \u2192 December 18, 2026 Ole Miss\u2019s Rumor Mill Runs Through ",
-    "scraped_at": "2026-12-19T03:30:31.075377+00:00"
-  },
-  {
-    "id": "873ade8bb916",
-    "source": "OleMissHub (Locked On)",
-    "headline": "\u25b6 Pete Golding Vs. The Old Ole Miss Staff: LSU One Week, Alabama The Next",
-    "url": "https://www.youtube.com/shorts/nSi12U3sdk0",
-    "paywall_status": "Free",
-    "context_snippet": "\u25b6 Pete Golding Vs. The Old Ole Miss Staff: LSU One Week, Alabama The Next \u25b6 Why Would Pete Golding Tell Will Echoles To Leave Ole Miss? \u25b6 Pete Golding Needs Linebackers, And Tosh Lupoi Should Coach Them \u25b6 Coach Yo Has A Thief In Jada Richard, And Temple Better Protect The Ball",
-    "scraped_at": "2026-12-19T03:30:31.075549+00:00"
-  },
-  {
-    "id": "65054834e5b2",
+    "id": "cc014ee2e7c0",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "Keelon Russell Reveals Real Reason He Stayed at Alabama Amid Kalen DeBoer Rumors",
-    "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/keelon-russell-reveals-real-reason-he-stayed-at-alabama-amid-kalen-deboer-rumors/",
+    "headline": "Can Pete Golding Pull Off Both Hires? | Michael Katz Joins",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6162364",
     "paywall_status": "Free",
-    "context_snippet": "Keelon Russell Reveals Real Reason He Stayed at Alabama Amid Kalen DeBoer Rumors 1h \u00b7 heavy.",
-    "scraped_at": "2026-12-19T03:30:31.778439+00:00"
-  },
-  {
-    "id": "77a95b506aad",
-    "source": "SportSpyder Ole Miss Football",
-    "headline": "Ole Miss Leaned Too Hard On Texas And Florida. Tosh Lupoi Brings California Back.",
-    "url": "https://olemisshub.com/2026/12/18/ole-miss-tosh-lupoi-west-coast-recruiting-pipeline-portal/",
-    "paywall_status": "Free",
-    "context_snippet": "Ole Miss Leaned Too Hard On Texas And Florida. Tosh Lupoi Brings California Back.",
-    "scraped_at": "2026-12-19T03:30:31.778777+00:00"
-  },
-  {
-    "id": "2b7e1c1d60c5",
-    "source": "SportSpyder Ole Miss Football",
-    "headline": "Ole Miss\u2019s Rumor Mill Runs Through Lubbock, Not Baton Rouge",
-    "url": "https://olemisshub.com/2026/12/18/ole-miss-oc-search-rumor-mill-lubbock-kiffin-system/",
-    "paywall_status": "Free",
-    "context_snippet": "Ole Miss\u2019s Rumor Mill Runs Through Lubbock, Not Baton Rouge",
-    "scraped_at": "2026-12-19T03:30:31.778798+00:00"
-  },
-  {
-    "id": "5c7b8e05ea75",
-    "source": "SportSpyder Ole Miss Football",
-    "headline": "Poll of the Day: Who ends up calling the plays for Ole Miss?",
-    "url": "https://olemisshub.com/2026/12/18/poll-of-the-day-who-ends-up-calling-the-plays-for-ole-miss/",
-    "paywall_status": "Free",
-    "context_snippet": "Poll of the Day: Who ends up calling the plays for Ole Miss?",
-    "scraped_at": "2026-12-19T03:30:31.778817+00:00"
-  },
-  {
-    "id": "8f349f6fa78c",
-    "source": "SportSpyder Ole Miss Football",
-    "headline": "Golding Filled One Chair Inside 36 Hours. The Other One Has a Sunday Deadline.",
-    "url": "https://olemisshub.com/2026/12/18/loom-week-in-review-2026-12-18/",
-    "paywall_status": "Free",
-    "context_snippet": "Golding Filled One Chair Inside 36 Hours. The Other One Has a Sunday Deadline.",
-    "scraped_at": "2026-12-19T03:30:31.778835+00:00"
+    "context_snippet": "Can Pete Golding Pull Off Both Hires? | Michael Katz Joins",
+    "scraped_at": "2026-12-19T09:49:52.760720+00:00"
   }
 ]
