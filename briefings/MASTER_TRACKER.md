@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 19, 2026 (04:44 PM CST)*  
+*Last Updated: December 19, 2026 (09:10 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -9,13 +9,13 @@
 
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
-| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | CEO Head Coach; establishing high-accountability program culture; OC decision set for Dec. 20 |
+| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | CEO Head Coach; setting high-accountability culture; OC decision locked by Dec. 20 |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | In Oxford leading Las Vegas Bowl prep; central to re-signing Perkins & Purchase |
-| Offensive Coordinator | **VACANT (2027)** | Active Search (Final 4) | `[CONFIRMED]` | Decision targeted Sunday Dec. 20 (held to Tuesday if Kinne); Kinne, N. Brown, Keopple, Decker board |
+| Offensive Coordinator | **VACANT (2027)** | Active Search (Final 4) | `[CONFIRMED]` | Decision solidified Dec. 20; announcement held to Tuesday if GJ Kinne is hired |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as Co-OC / QBs coach under Lane Kiffin |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Operating full offensive bowl gameplan vs. USC; moves to Baylor HC post-bowl |
-| Senior Defensive Analyst | Jeremy Pruitt | Finalizing Hire | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford; finalizing contract terms under NCAA compliance vetting |
-| Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Retained on 2027 defensive staff under Lupoi |
+| Senior Defensive Analyst | Jeremy Pruitt | Finalizing Hire | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford; completing administrative and compliance onboarding |
+| Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Slated to be retained on 2027 defensive staff under Lupoi |
 | Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join staff coaching safeties |
 | Defensive Backs Coach | Wes Neighbors | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating external opportunities; targeted by Mississippi State |
 | Senior Offensive Analyst | Todd Cooley | Departing Staff | `[HIGH-CONFIDENCE INSIDER]` | Exiting staff as Golding streamlines operational headset communications |
@@ -78,9 +78,10 @@
 
 ## 4. High School Recruiting (2027 & 2028 Cycles)
 
+* **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to 55-54 comeback win from 17 down for first-ever Texas state championship; early enrollee arriving Jan. 2027.
 * **2027 QB Keegan Croucher:** `[CONFIRMED]`. Solidified signing with Ole Miss; enrolling January 2027 to compete in QB room despite Joe Judge's exit to LSU.
 * **2027 5-Star DL Asher Ghioto:** `[CONFIRMED]`. Named Ole Miss a primary contender following in-depth talks with Tosh Lupoi and Randall Joyner.
-* **2027 26-Man Prep Early Class:** `[CONFIRMED]`. Core early signees verified as fully intact entering holiday dead period; signee Alvin Mosley highlighted with postseason score.
+* **2027 26-Man Prep Early Class:** `[CONFIRMED]`. Core early signees verified as fully intact entering holiday dead period.
 * **2027 WR Joshua Parker:** `[HIGH-CONFIDENCE INSIDER]`. Top-5 national receiver lists Ole Miss among primary front-runners.
 * **2027 Prospect Geraci Carson:** `[HIGH-CONFIDENCE INSIDER]`. Top-30 national recruit has upcoming official visits locked in with Ole Miss, LSU, and Oregon.
 * **2027 WR Curtis McAllister:** `[HIGH-CONFIDENCE INSIDER]`. High-priority battle against LSU for son of Ole Miss legend Deuce McAllister; 19 TDs as junior.
