@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 20, 2026 (03:54 AM CST)*  
+*Last Updated: December 20, 2026 (10:39 AM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -9,24 +9,24 @@
 
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
-| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Culture of accountability; OC selection finalized Dec. 20; hiring for fit and multi-tempo scheme |
-| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | In Oxford leading Las Vegas Bowl prep; vital in re-signing Perkins & Purchase |
-| Offensive Coordinator | **VACANT (2027)** | Active Search (Finalists) | `[CONFIRMED]` | Decision locked Dec. 20; if GJ Kinne is selected, announcement held to Tuesday post-bowl |
+| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Eliminating headset bloat; hiring for cultural fit, accountability, and multi-tempo attack |
+| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | In Oxford orchestrating Las Vegas Bowl preparation; secured Blake Purchase retention |
+| Offensive Coordinator | **VACANT (2027)** | Decision Locked Dec. 20 | `[HIGH-CONFIDENCE INSIDER]` | Finalist board: Kinne, Brown, Keopple, Decker; announcement delayed to Tuesday if Kinne chosen |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as Co-OC / QBs coach under Lane Kiffin |
-| Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Operating full offensive bowl gameplan vs. USC; assumes Baylor HC post-game |
-| Senior Defensive Analyst | Jeremy Pruitt | Finalizing Onboarding | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford; completing administrative, compliance, and vetting protocols |
+| Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Gameplanning and calling plays vs. USC; transitions to Baylor HC post-game |
+| Senior Defensive Analyst | Jeremy Pruitt | Finalizing Onboarding | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford; completing institutional and compliance onboarding protocols |
 | Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Slated to be retained on 2027 defensive staff under Lupoi |
 | Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join defensive staff coaching safeties |
 | Defensive Backs Coach | Wes Neighbors | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating external opportunities; targeted by Mississippi State |
 | Defensive Assistant | Marcus Watson | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating potential external lateral moves |
-| Senior Offensive Analyst | Todd Cooley | Departing Staff | `[HIGH-CONFIDENCE INSIDER]` | Exiting staff as Golding eliminates multiple voices in headset communication |
+| Senior Offensive Analyst | Todd Cooley | Departing Staff | `[HIGH-CONFIDENCE INSIDER]` | Exiting staff as Golding streamlines play-calling operations |
 | Associate HC / LBs Coach | Ron Roberts | Under Review | `[RUMOR / MESSAGE BOARD CHATTER]` | Associate HC / linebackers designation evaluated on defensive staff |
 | OC Candidate (Finalist) | GJ Kinne | Top Target / Shortlist | `[HIGH-CONFIDENCE INSIDER]` | Texas State HC; bowl game Monday Dec. 21; announcement held to Tuesday if chosen |
 | OC Candidate (Finalist) | Neal Brown | Top Target / Shortlist | `[HIGH-CONFIDENCE INSIDER]` | Former WVU/Troy HC on short list of finalists; interviewed with staff |
 | OC Candidate (Finalist) | Landon Keopple | Top Target / Shortlist | `[HIGH-CONFIDENCE INSIDER]` | Texas State OC; fast-tempo scheme; linked with portal QB Brad Jackson |
 | OC Candidate (Finalist) | Kevin Decker | Top Target / Shortlist | `[HIGH-CONFIDENCE INSIDER]` | Old Dominion OC; high-efficiency candidate on active finalist board |
 | OC Candidate (Target) | Buster Faulkner | Top Target / Candidate | `[HIGH-CONFIDENCE INSIDER]` | Georgia Tech OC; deep schematic evaluation for Deuce Knight fit |
-| President of Football Ops / GM | Austin Thomas | Active | `[CONFIRMED]` | Enforcing collective budget discipline; allocated resources to retain Perkins, Purchase & Davis |
+| President of Football Ops / GM | Austin Thomas | Active | `[CONFIRMED]` | Enforcing collective cap discipline; allocated resources to retain Perkins, Purchase & Davis |
 
 ---
 
@@ -59,9 +59,9 @@
 
 | Player | Pos | 2027 Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| Suntarine Perkins | LB | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed extension Dec. 18; bypassed portal & NFL Draft; core of 2027 defense |
+| Suntarine Perkins | LB | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed extension Dec. 18; bypassed portal & NFL Draft; anchor of 2027 defense |
 | Blake Purchase | EDGE | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed extension Dec. 18; 41 tackles, 6.0 sacks; reunited with Lupoi |
-| Craig Tutt | DB/LB | Returning (Re-Signed) | `[CONFIRMED]` | Young defensive back/hybrid officially confirmed returning for 2027 campaign |
+| Craig Tutt | DB/LB | Returning (Re-Signed) | `[CONFIRMED]` | Young hybrid defender officially confirmed returning for 2027 campaign |
 | Jayden Curtis | OL | Returning (Re-Signed) | `[CONFIRMED]` | Perkinston native officially re-signed for 2027; key young rotational lineman |
 | Terez Davis | OT | Returning (Re-Signed) | `[CONFIRMED]` | Solidified starting left tackle anchor for 2027; trusts Golding/Garrison |
 | Deuce Knight | QB | Returning (Year 2) | `[CONFIRMED]` | Under contract; 100% committed to Ole Miss; unaffected by Judge exit to LSU |
