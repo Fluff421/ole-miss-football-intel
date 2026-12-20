@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 20, 2026 (10:39 AM CST)*  
+*Last Updated: December 20, 2026 (05:01 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -11,7 +11,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Eliminating headset bloat; hiring for cultural fit, accountability, and multi-tempo attack |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | In Oxford orchestrating Las Vegas Bowl preparation; secured Blake Purchase retention |
-| Offensive Coordinator | **VACANT (2027)** | Decision Locked Dec. 20 | `[HIGH-CONFIDENCE INSIDER]` | Finalist board: Kinne, Brown, Keopple, Decker; announcement delayed to Tuesday if Kinne chosen |
+| Offensive Coordinator | **VACANT (2027)** | Decision Locked Dec. 20 | `[HIGH-CONFIDENCE INSIDER]` | Finalist board: Kinne, Brown, Keopple, Decker; announcement Tuesday Dec. 22 if Kinne chosen |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as Co-OC / QBs coach under Lane Kiffin |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Gameplanning and calling plays vs. USC; transitions to Baylor HC post-game |
 | Senior Defensive Analyst | Jeremy Pruitt | Finalizing Onboarding | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford; completing institutional and compliance onboarding protocols |
@@ -99,6 +99,6 @@
 ## 5. NIL, Collective & Institutional Leadership
 
 * **The Grove Collective Cap Governance:** Strict fiscal discipline maintained by Austin Thomas and collective leadership; refused to overpay OT Connor Howes, allocating funds to re-sign defensive cornerstones Suntarine Perkins, Blake Purchase, and LT Terez Davis.
-* **Protect College Sports Act (PCSA) Regulatory Impact:** Legislative passage of PCSA establishes federal clarity regarding athlete compensation and eligibility, resolving litigation risk for dual-sport athletes including baseball standouts Judd Utermark and Will Furniss.
+* **Protect College Sports Act (PCSA) Regulatory Impact:** Legislative passage of PCSA establishes federal clarity regarding athlete compensation and eligibility, resolving litigation risk for dual-sport athletes including baseball standouts Judd Utermark and Will Furniss, while establishing one-time portal transfer enforcement.
 * **Las Vegas Bowl Commitment:** Keith Carter and Pete Golding reaffirmed absolute commitment to playing the Las Vegas Bowl against No. 12 USC, publicly rebuking bowl opt-outs.
 * **2027 SEC Schedule Ratified:** 9-game SEC schedule locked in featuring four opening home games (Eastern Illinois, Charlotte, Kentucky, Oregon State [grandfathered P4]), road tests at Arkansas, A&M, LSU, Tennessee, and permanent two-bye format.
