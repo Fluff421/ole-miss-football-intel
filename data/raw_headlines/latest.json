@@ -1,128 +1,362 @@
 [
   {
-    "id": "f929f93503b2",
+    "id": "1327e53ec81c",
     "source": "On3 OM Spirit",
-    "headline": "Ole Miss Football 2027 Transfer Portal Tracker",
-    "url": "https://www.on3.com/teams/ole-miss-rebels/news/ole-miss-football-2027-transfer-portal-tracker/",
+    "headline": "College Basketball Rankings: AP Poll Top 25 updated after Week 7 non-conference slate",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/college-basketball-rankings-ap-poll-top-25-updated-after-week-7-non-conference-slate/",
     "paywall_status": "Free",
-    "context_snippet": "OMSPIRIT FOOTBALL + Ole Miss Football 2027 Transfer Portal Tracker Zach Berry \u00b7 4h",
-    "scraped_at": "2026-12-21T03:33:02.641224+00:00"
+    "context_snippet": "ON3 BASKETBALL On3 College Basketball Rankings: AP Poll Top 25 updated after Week 7 non-conference slate James Fletcher III \u00b7 3h",
+    "scraped_at": "2026-12-21T20:42:46.591399+00:00"
   },
   {
-    "id": "960447224587",
+    "id": "ea3444f990e0",
     "source": "On3 OM Spirit",
-    "headline": "Christian Brown DNP last night 16 764 2 minutes ago",
-    "url": "https://www.on3.com/boards/threads/christian-brown-dnp-last-night.9244800/",
+    "headline": "College Basketball Rankings: Coaches Poll Top 25 released after Week 7",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/college-basketball-rankings-coaches-poll-top-25-released-after-week-7/",
     "paywall_status": "Free",
-    "context_snippet": "Kewan 1 41 2 minutes ago Christian Brown DNP last night 16 764 2 minutes ago OC? 16 965 3 minutes ago",
-    "scraped_at": "2026-12-21T03:33:02.641657+00:00"
+    "context_snippet": "ON3 BASKETBALL On3 College Basketball Rankings: Coaches Poll Top 25 released after Week 7 Nick Kosko \u00b7 3h",
+    "scraped_at": "2026-12-21T20:42:46.591422+00:00"
   },
   {
-    "id": "05af95f89a94",
-    "source": "Red Cup Rebellion",
-    "headline": "An Ole Miss Rebels Community Red Cup Rebellion December 21, 2026",
-    "url": "https://www.redcuprebellion.com/",
+    "id": "daa627360c23",
+    "source": "On3 OM Spirit",
+    "headline": "Women's College Basketball Rankings: AP Poll Top 25 released after Week 7",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/womens-college-basketball-rankings-ap-poll-top-25-released-after-week-7/",
     "paywall_status": "Free",
-    "context_snippet": "An Ole Miss Rebels Community Red Cup Rebellion December 21, 2026",
-    "scraped_at": "2026-12-21T03:33:03.829723+00:00"
+    "context_snippet": "ON3 BASKETBALL On3 Women's College Basketball Rankings: AP Poll Top 25 released after Week 7 Nick Schultz \u00b7 4h",
+    "scraped_at": "2026-12-21T20:42:46.591444+00:00"
   },
   {
-    "id": "df5125ee0756",
-    "source": "Red Cup Rebellion",
-    "headline": "Rebels crush NC State for fifth straight win",
-    "url": "https://www.redcuprebellion.com/ole-miss-rebels-basketball/42215/ole-miss-rebels-basketball-nc-state-wolfpack-game-highlights-recap",
+    "id": "6b0a071b7195",
+    "source": "On3 OM Spirit",
+    "headline": "2026-27 SEC Basketball Champion Polymarket odds updated after Week 7",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/2026-27-sec-basketball-champion-polymarket-odds-updated-after-week-7/",
     "paywall_status": "Free",
-    "context_snippet": "Rebels crush NC State for fifth straight win",
-    "scraped_at": "2026-12-21T03:33:03.829822+00:00"
+    "context_snippet": "SPORTS PREDICTIONS On3 2026-27 SEC Basketball Champion Polymarket odds updated after Week 7 Nick Kosko \u00b7 5h",
+    "scraped_at": "2026-12-21T20:42:46.591466+00:00"
   },
   {
-    "id": "b467fc05b36d",
+    "id": "4e32e5fc887a",
+    "source": "On3 OM Spirit",
+    "headline": "Texas State Bowl Game thread. 40 800 2 minutes ago",
+    "url": "https://www.on3.com/boards/threads/texas-state-bowl-game-thread.9246251/",
+    "paywall_status": "Free",
+    "context_snippet": "Texas State Bowl Game thread. 40 800 2 minutes ago ? Is it my imagination or does it seem that 2 163 2 minutes ago Hearing 44 3,663 3 minutes ago",
+    "scraped_at": "2026-12-21T20:42:46.591959+00:00"
+  },
+  {
+    "id": "4371934a50f8",
+    "source": "On3 OM Spirit",
+    "headline": "? Is it my imagination or does it seem that 2 163 2 minutes ago",
+    "url": "https://www.on3.com/boards/threads/-is-it-my-imagination-or-does-it-seem-that.9246310/",
+    "paywall_status": "Free",
+    "context_snippet": "Texas State Bowl Game thread. 40 800 2 minutes ago ? Is it my imagination or does it seem that 2 163 2 minutes ago Hearing 44 3,663 3 minutes ago",
+    "scraped_at": "2026-12-21T20:42:46.591978+00:00"
+  },
+  {
+    "id": "5d6661ee38d3",
+    "source": "On3 OM Spirit",
+    "headline": "Hearing 44 3,663 3 minutes ago",
+    "url": "https://www.on3.com/boards/threads/hearing.9245272/",
+    "paywall_status": "Free",
+    "context_snippet": "Texas State Bowl Game thread. 40 800 2 minutes ago ? Is it my imagination or does it seem that 2 163 2 minutes ago Hearing 44 3,663 3 minutes ago",
+    "scraped_at": "2026-12-21T20:42:46.591995+00:00"
+  },
+  {
+    "id": "eaf141296448",
     "source": "The Grove Report (SI)",
+    "headline": "Why Terez Davis and Caleb Odom Re-Signed with Ole Miss for 2027",
+    "url": "https://www.si.com/college/olemiss/football/why-terez-davis-and-caleb-odom-re-signed-with-ole-miss-for-2027",
+    "paywall_status": "Free",
+    "context_snippet": "Why Terez Davis and Caleb Odom Re-Signed with Ole Miss for 2027",
+    "scraped_at": "2026-12-21T20:42:48.589954+00:00"
+  },
+  {
+    "id": "2133f1f1aeae",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Show Recap (Saturday, December 19, 2026) Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/21/locked-on-ole-miss-show-recap-saturday-december-19-2026-2/",
+    "paywall_status": "Free",
+    "context_snippet": "\ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Show Recap (Saturday, December 19, 2026) Read article \u2192 \ud83d\udcdd Latest Article LIVE: Ole Miss at South Dakota State Box Score (Dec. 21) Read article \u2192 \ud83d\udcdd Latest Article The Everydayer \u2014 \u201cA Huge Win To Student-Athletes\u201d (Monday, December 21, 2026) Read article \u2192",
+    "scraped_at": "2026-12-21T20:42:49.486724+00:00"
+  },
+  {
+    "id": "4a37510024b5",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\ud83d\udcdd Latest Article LIVE: Ole Miss at South Dakota State Box Score (Dec. 21) Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/21/ole-miss-womens-basketball-south-dakota-state-live-2026-12-21/",
+    "paywall_status": "Free",
+    "context_snippet": "\ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Show Recap (Saturday, December 19, 2026) Read article \u2192 \ud83d\udcdd Latest Article LIVE: Ole Miss at South Dakota State Box Score (Dec. 21) Read article \u2192 \ud83d\udcdd Latest Article The Everydayer \u2014 \u201cA Huge Win To Student-Athletes\u201d (Monday, December 21, 2026) Read article \u2192",
+    "scraped_at": "2026-12-21T20:42:49.486770+00:00"
+  },
+  {
+    "id": "05bae3f68ea8",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\ud83d\udcdd Latest Article The Everydayer \u2014 \u201cA Huge Win To Student-Athletes\u201d (Monday, December 21, 2026) Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/21/the-everydayer-a-huge-win-to-student-athletes-monday-december-21-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "\ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Show Recap (Saturday, December 19, 2026) Read article \u2192 \ud83d\udcdd Latest Article LIVE: Ole Miss at South Dakota State Box Score (Dec. 21) Read article \u2192 \ud83d\udcdd Latest Article The Everydayer \u2014 \u201cA Huge Win To Student-Athletes\u201d (Monday, December 21, 2026) Read article \u2192",
+    "scraped_at": "2026-12-21T20:42:49.486798+00:00"
+  },
+  {
+    "id": "b8c5055dc636",
+    "source": "OleMissHub (Locked On)",
+    "headline": "December 21, 2026 Locked On Ole Miss \u2014 Daily Links (Monday, December 21, 2026) Good Monday morning, Rebel fans. The news cycle is all about 2027 right now: Pete Golding is reshaping his staff and roster\u2026 Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/21/locked-on-ole-miss-daily-links-monday-december-21-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "December 21, 2026 Locked On Ole Miss \u2014 Show Recap (Saturday, December 19, 2026) Pete Golding has his defensive coordinator, and he says the offensive coordinator will be in the building by Sunday. On Saturday\u2019s Locked\u2026 Read article \u2192 December 21, 2026 LIVE: Ole Miss at South Dakota State Box Score (",
+    "scraped_at": "2026-12-21T20:42:49.486894+00:00"
+  },
+  {
+    "id": "eea38703b506",
+    "source": "OleMissHub (Locked On)",
+    "headline": "December 20, 2026 Poll of the Day: What was the story of the week for Ole Miss? Steven asked the Everydayers to pick the story of the week on Sunday's LOOM REVIEW. Cast your vote. Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/20/poll-of-the-day-story-of-the-week-ole-miss-dec-20/",
+    "paywall_status": "Free",
+    "context_snippet": "December 21, 2026 Locked On Ole Miss \u2014 Show Recap (Saturday, December 19, 2026) Pete Golding has his defensive coordinator, and he says the offensive coordinator will be in the building by Sunday. On Saturday\u2019s Locked\u2026 Read article \u2192 December 21, 2026 LIVE: Ole Miss at South Dakota State Box Score (",
+    "scraped_at": "2026-12-21T20:42:49.486958+00:00"
+  },
+  {
+    "id": "9137b9527d95",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Why Golding Went Hard After High School Kids | How You Win With a Cap",
+    "url": "https://www.youtube.com/shorts/uKXlXDLRNug",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Why Golding Went Hard After High School Kids | How You Win With a Cap \u25b6 Ole Miss Got Out Early in the NIL Wild West | That Era Is Ending \u25b6 Ole Miss and the $49 Million Cap | Every NIL Deal Gets Checked \u25b6 Pete Golding vs. the NIL Cap | Ole Miss Saw It Coming",
+    "scraped_at": "2026-12-21T20:42:49.486999+00:00"
+  },
+  {
+    "id": "1e3fac23bc20",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Ole Miss Got Out Early in the NIL Wild West | That Era Is Ending",
+    "url": "https://www.youtube.com/shorts/7KuHu_K0EFM",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Why Golding Went Hard After High School Kids | How You Win With a Cap \u25b6 Ole Miss Got Out Early in the NIL Wild West | That Era Is Ending \u25b6 Ole Miss and the $49 Million Cap | Every NIL Deal Gets Checked \u25b6 Pete Golding vs. the NIL Cap | Ole Miss Saw It Coming",
+    "scraped_at": "2026-12-21T20:42:49.487021+00:00"
+  },
+  {
+    "id": "18d5f28e991c",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Ole Miss and the $49 Million Cap | Every NIL Deal Gets Checked",
+    "url": "https://www.youtube.com/shorts/zX5lGt7i-N4",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Why Golding Went Hard After High School Kids | How You Win With a Cap \u25b6 Ole Miss Got Out Early in the NIL Wild West | That Era Is Ending \u25b6 Ole Miss and the $49 Million Cap | Every NIL Deal Gets Checked \u25b6 Pete Golding vs. the NIL Cap | Ole Miss Saw It Coming",
+    "scraped_at": "2026-12-21T20:42:49.487041+00:00"
+  },
+  {
+    "id": "ef071d7f3056",
+    "source": "OleMissHub (Locked On)",
+    "headline": "LSU Spent Big. The New Rules Favor Ole Miss | Protect College Sports Act",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-ole-miss/",
+    "paywall_status": "Free",
+    "context_snippet": "LSU Spent Big. The New Rules Favor Ole Miss | Protect College Sports Act Dec 21, 2026",
+    "scraped_at": "2026-12-21T20:42:49.487077+00:00"
+  },
+  {
+    "id": "18a4fdf039f3",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Ole Miss Led Both College World Series Games | Coach Yo's One Shot",
+    "url": "https://www.youtube.com/watch?v=Efm_SR9Yi9o",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Built for the New Rules | Why Ole Miss Wins Under the Cap \u25b6 Ole Miss Led Both College World Series Games | Coach Yo's One Shot \u25b6 Ole Miss Football Is Returning The Clock | Beard's Gift Goes Back \u25b6 One Free Transfer Is the Rule Every Ole Miss Player Must Weigh",
+    "scraped_at": "2026-12-21T20:42:49.487139+00:00"
+  },
+  {
+    "id": "b68f0ad2ab8b",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Ole Miss Football Is Returning The Clock | Beard's Gift Goes Back",
+    "url": "https://www.youtube.com/watch?v=tMhAaJNv91s",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Built for the New Rules | Why Ole Miss Wins Under the Cap \u25b6 Ole Miss Led Both College World Series Games | Coach Yo's One Shot \u25b6 Ole Miss Football Is Returning The Clock | Beard's Gift Goes Back \u25b6 One Free Transfer Is the Rule Every Ole Miss Player Must Weigh",
+    "scraped_at": "2026-12-21T20:42:49.487160+00:00"
+  },
+  {
+    "id": "b4886b7e7c68",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 One Free Transfer Is the Rule Every Ole Miss Player Must Weigh",
+    "url": "https://www.youtube.com/shorts/G6Wg-fDGPTg",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Built for the New Rules | Why Ole Miss Wins Under the Cap \u25b6 Ole Miss Led Both College World Series Games | Coach Yo's One Shot \u25b6 Ole Miss Football Is Returning The Clock | Beard's Gift Goes Back \u25b6 One Free Transfer Is the Rule Every Ole Miss Player Must Weigh",
+    "scraped_at": "2026-12-21T20:42:49.487181+00:00"
+  },
+  {
+    "id": "c55cd3205d47",
+    "source": "OleMissHub (Locked On)",
+    "headline": "Built for the New Rules | Why Ole Miss Wins Under the Cap",
+    "url": "https://locked-on-ole-miss-hit-quick-takes-on-ole-miss-rebels-foot.simplecast.com/episodes/built-for-the-new-rules-why-ole-miss-wins-under-the-cap-4tLhTnd6",
+    "paywall_status": "Free",
+    "context_snippet": "Built for the New Rules | Why Ole Miss Wins Under the Cap Dec 21, 2026",
+    "scraped_at": "2026-12-21T20:42:49.487194+00:00"
+  },
+  {
+    "id": "e841978181f6",
+    "source": "OleMissHub (Locked On)",
+    "headline": "The Wild West Is Over | What the New College Sports Law Means",
+    "url": "https://locked-on-ole-miss-hit-quick-takes-on-ole-miss-rebels-foot.simplecast.com/episodes/the-wild-west-is-over-what-the-new-college-sports-law-means-hVLQInHk",
+    "paywall_status": "Free",
+    "context_snippet": "The Wild West Is Over | What the New College Sports Law Means Dec 21, 2026",
+    "scraped_at": "2026-12-21T20:42:49.487205+00:00"
+  },
+  {
+    "id": "56f394c787dd",
+    "source": "OleMissHub (Locked On)",
+    "headline": "Locked On Ole Miss \u2014 Today\u2019s Newsletter (Monday, December 21, 2026)",
+    "url": "https://olemisshub.com/2026/12/21/locked-on-ole-miss-todays-newsletter-monday-december-21-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss \u2014 Today\u2019s Newsletter (Monday, December 21, 2026) December 21, 2026",
+    "scraped_at": "2026-12-21T20:42:49.487274+00:00"
+  },
+  {
+    "id": "6a9b09c03a22",
+    "source": "OleMissHub (Locked On)",
+    "headline": "Locked On Ole Miss Daily Rundown \u2014 Monday, December 21, 2026",
+    "url": "https://olemisshub.com/2026/12/21/locked-on-ole-miss-daily-rundown-monday-december-21-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss Daily Rundown \u2014 Monday, December 21, 2026 December 21, 2026",
+    "scraped_at": "2026-12-21T20:42:49.487285+00:00"
+  },
+  {
+    "id": "250d3cdf3eaa",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "ULM AD opens up on why school didn\u2019t hire Hugh Freeze",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/ulm-ad-opens-up-on-why-school-didnt-hire-hugh-freeze/",
+    "paywall_status": "Free",
+    "context_snippet": "ULM AD opens up on why school didn\u2019t hire Hugh Freeze",
+    "scraped_at": "2026-12-21T20:42:50.285651+00:00"
+  },
+  {
+    "id": "77bce21335a1",
+    "source": "SportSpyder Ole Miss Football",
     "headline": "Ole Miss Retains A Critical Member of the Secondary",
-    "url": "https://www.si.com/college/olemiss/football/ole-miss-retains-a-critical-member-of-the-secondary",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/articles/59150812",
     "paywall_status": "Free",
     "context_snippet": "Ole Miss Retains A Critical Member of the Secondary",
-    "scraped_at": "2026-12-21T03:33:04.291387+00:00"
+    "scraped_at": "2026-12-21T20:42:50.285705+00:00"
   },
   {
-    "id": "f9cbb6e7c884",
-    "source": "The Grove Report (SI)",
-    "headline": "One of Ole Miss' All-Time Greatest Quarterbacks Hints at Retirement",
-    "url": "https://www.si.com/college/olemiss/football/one-of-ole-miss-all-time-greatest-quarterbacks-hints-at-retirement",
-    "paywall_status": "Free",
-    "context_snippet": "Football One of Ole Miss' All-Time Greatest Quarterbacks Hints at Retirement",
-    "scraped_at": "2026-12-21T03:33:04.291422+00:00"
-  },
-  {
-    "id": "4ea09f9c9329",
-    "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Will Echoles Hinted At Coming Back. Pete Golding Wants Him In The NFL Draft. Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/20/will-echoles-hinted-at-coming-back-pete-golding-wants-him-in-the-nfl-draft/",
-    "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Will Echoles Hinted At Coming Back. Pete Golding Wants Him In The NFL Draft. Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: What was the story of the week for Ole Miss? Read article \u2192 \ud83d\udcdd Latest Article Ole Miss beats Temple 69-59: Jada Richard scores 32 as Rebels win it at the line",
-    "scraped_at": "2026-12-21T03:33:04.953329+00:00"
-  },
-  {
-    "id": "8e140e77a141",
-    "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Poll of the Day: What was the story of the week for Ole Miss? Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/20/poll-of-the-day-story-of-the-week-ole-miss-dec-20/",
-    "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Will Echoles Hinted At Coming Back. Pete Golding Wants Him In The NFL Draft. Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: What was the story of the week for Ole Miss? Read article \u2192 \ud83d\udcdd Latest Article Ole Miss beats Temple 69-59: Jada Richard scores 32 as Rebels win it at the line",
-    "scraped_at": "2026-12-21T03:33:04.953366+00:00"
-  },
-  {
-    "id": "872f788051c3",
-    "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Ole Miss beats Temple 69-59: Jada Richard scores 32 as Rebels win it at the line Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/20/ole-miss-womens-basketball-temple-recap-2026-12-20/",
-    "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Will Echoles Hinted At Coming Back. Pete Golding Wants Him In The NFL Draft. Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: What was the story of the week for Ole Miss? Read article \u2192 \ud83d\udcdd Latest Article Ole Miss beats Temple 69-59: Jada Richard scores 32 as Rebels win it at the line",
-    "scraped_at": "2026-12-21T03:33:04.953388+00:00"
-  },
-  {
-    "id": "da0f0172485d",
-    "source": "OleMissHub (Locked On)",
-    "headline": "December 20, 2026 LIVE: Ole Miss vs Temple Box Score (Dec. 20) Live score and box score for Ole Miss women's basketball vs Temple at Rubin Arena in Palm Beach, Fla., refreshing automatically. Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/20/ole-miss-womens-basketball-temple-live-2026-12-20/",
-    "paywall_status": "Free",
-    "context_snippet": "December 20, 2026 Will Echoles Hinted At Coming Back. Pete Golding Wants Him In The NFL Draft. Will Echoles has hinted at returning for another season, and Steven Willis explained why he expects Pete Golding to push his projected\u2026 Read article \u2192 December 20, 2026 Poll of the Day: What was the story ",
-    "scraped_at": "2026-12-21T03:33:04.953469+00:00"
-  },
-  {
-    "id": "a31662e96e16",
+    "id": "a7e03b41ed85",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "No. 20 Men's Basketball Powers Past NC State, 84-66 - Ole Miss Athletics - Hotty Toddy",
-    "url": "https://olemisssports.com/news/2026/12/19/mens-basketball-no-20-ole-miss-powers-past-nc-state-84-66",
+    "headline": "What Pete Golding said about Ole Miss' QB portal search, Deuce Knight's status for 2027",
+    "url": "https://www.clarionledger.com/story/sports/college/ole-miss/2026/12/21/ole-miss-football-quarterback-2027-transfer-portal-deuce-knight/93199886007/",
     "paywall_status": "Free",
-    "context_snippet": "No. 20 Men's Basketball Powers Past NC State, 84-66 - Ole Miss Athletics - Hotty Toddy 23h \u00b7 Ole Miss Athletics",
-    "scraped_at": "2026-12-21T03:33:05.766396+00:00"
+    "context_snippet": "What Pete Golding said about Ole Miss' QB portal search, Deuce Knight's status for 2027",
+    "scraped_at": "2026-12-21T20:42:50.285767+00:00"
   },
   {
-    "id": "1fe3ec6c3f3a",
+    "id": "de655bddd982",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "Arch Manning Answers Critics With Three-Touchdown CFP Performance",
-    "url": "https://roundtable.io/sports/ncaa/texas-longhorns/football/arch-manning-answers-critics-with-three-touchdown-cfp-performance",
+    "headline": "Who are the best available players expected to transfer - ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
     "paywall_status": "Free",
-    "context_snippet": "Arch Manning Answers Critics With Three-Touchdown CFP Performance 14h \u00b7 LonghornsRoundtable",
-    "scraped_at": "2026-12-21T03:33:05.766423+00:00"
+    "context_snippet": "Who are the best available players expected to transfer - ESPN 7h \u00b7 Alabama Crimson Tide",
+    "scraped_at": "2026-12-21T20:42:50.285794+00:00"
   },
   {
-    "id": "5fb1548daf53",
+    "id": "acb8f7e73134",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "Poll of the Day: What was the story of the week for Ole Miss?",
-    "url": "https://olemisshub.com/2026/12/20/poll-of-the-day-story-of-the-week-ole-miss-dec-20/",
+    "headline": "CPP: Leighton McCool & and the Story of Plein Air",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6166380",
     "paywall_status": "Free",
-    "context_snippet": "Poll of the Day: What was the story of the week for Ole Miss?",
-    "scraped_at": "2026-12-21T03:33:05.766799+00:00"
+    "context_snippet": "CPP: Leighton McCool & and the Story of Plein Air",
+    "scraped_at": "2026-12-21T20:42:50.285936+00:00"
   },
   {
-    "id": "debff59ebd6f",
+    "id": "c4be01397fdc",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "Ole Miss beats Temple 69-59: Jada Richard scores 32 as Rebels win it at the line",
-    "url": "https://olemisshub.com/2026/12/20/ole-miss-womens-basketball-temple-recap-2026-12-20/",
+    "headline": "LSU Spent Big. The New Rules Favor Ole Miss | Protect College Sports Act",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6165220",
     "paywall_status": "Free",
-    "context_snippet": "Ole Miss beats Temple 69-59: Jada Richard scores 32 as Rebels win it at the line",
-    "scraped_at": "2026-12-21T03:33:05.766815+00:00"
+    "context_snippet": "LSU Spent Big. The New Rules Favor Ole Miss | Protect College Sports Act",
+    "scraped_at": "2026-12-21T20:42:50.285953+00:00"
+  },
+  {
+    "id": "0fc231cf876e",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Locked On Ole Miss \u2014 Show Recap (Saturday, December 19, 2026)",
+    "url": "https://olemisshub.com/2026/12/21/locked-on-ole-miss-show-recap-saturday-december-19-2026-2/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss \u2014 Show Recap (Saturday, December 19, 2026)",
+    "scraped_at": "2026-12-21T20:42:50.286232+00:00"
+  },
+  {
+    "id": "db06a81786b9",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "LIVE: Ole Miss at South Dakota State Box Score (Dec. 21)",
+    "url": "https://olemisshub.com/2026/12/21/ole-miss-womens-basketball-south-dakota-state-live-2026-12-21/",
+    "paywall_status": "Free",
+    "context_snippet": "LIVE: Ole Miss at South Dakota State Box Score (Dec. 21)",
+    "scraped_at": "2026-12-21T20:42:50.286252+00:00"
+  },
+  {
+    "id": "35c89dfef40f",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "https://youtu.be/1sdfoFDhYQ8",
+    "url": "https://youtu.be/1sdfoFDhYQ8",
+    "paywall_status": "Free",
+    "context_snippet": "Every school gets one $49 million bucket, and every NIL deal over $600 gets checked. What the Protect College Sports Act means for Ole Miss \ud83d\udd34\ud83d\udd35 Full LOOM Flagship: https://youtu.be/1sdfoFDhYQ8 #OleMiss #HottyToddy",
+    "scraped_at": "2026-12-21T20:42:50.286298+00:00"
+  },
+  {
+    "id": "80345f889382",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Locked On Ole Miss \u2014 Daily Links (Monday, December 21, 2026)",
+    "url": "https://olemisshub.com/2026/12/21/locked-on-ole-miss-daily-links-monday-december-21-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss \u2014 Daily Links (Monday, December 21, 2026)",
+    "scraped_at": "2026-12-21T20:42:50.286320+00:00"
+  },
+  {
+    "id": "2f8320b204fc",
+    "source": "Saturday Down South Ole Miss",
+    "headline": "ESPN\u2019s updated SP+ rankings feature 6 SEC teams in top 25 after CFP First Round",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/espns-updated-sp-rankings-feature-6-sec-teams-in-top-25-after-cfp-first-round/",
+    "paywall_status": "Free",
+    "context_snippet": "SEC Football ESPN\u2019s updated SP+ rankings feature 6 SEC teams in top 25 after CFP First Round Braden Ramsey \u2022 Dec 21, 2026",
+    "scraped_at": "2026-12-21T20:42:50.541225+00:00"
+  },
+  {
+    "id": "bc37741fbb95",
+    "source": "Oxford Eagle Ole Miss Sports",
+    "headline": "Cities with the most expensive homes in Mississippi",
+    "url": "https://oxfordeagle.com/syndicated/cities-with-the-most-expensive-homes-in-mississippi",
+    "paywall_status": "Free",
+    "context_snippet": "Cities with the most expensive homes in Mississippi",
+    "scraped_at": "2026-12-21T20:42:51.144512+00:00"
+  },
+  {
+    "id": "fb80161e21ef",
+    "source": "Oxford Eagle Ole Miss Sports",
+    "headline": "JacksonMS How gas prices have changed in Jackson in the last week",
+    "url": "https://oxfordeagle.com/syndicated/how-gas-prices-have-changed-in-jackson-in-the-last-week",
+    "paywall_status": "Free",
+    "context_snippet": "JacksonMS How gas prices have changed in Jackson in the last week",
+    "scraped_at": "2026-12-21T20:42:51.144529+00:00"
+  },
+  {
+    "id": "06fdb339bf76",
+    "source": "Oxford Eagle Ole Miss Sports",
+    "headline": "Hattiesburg How gas prices have changed in Hattiesburg in the last week",
+    "url": "https://oxfordeagle.com/syndicated/how-gas-prices-have-changed-in-hattiesburg-in-the-last-week",
+    "paywall_status": "Free",
+    "context_snippet": "Hattiesburg How gas prices have changed in Hattiesburg in the last week",
+    "scraped_at": "2026-12-21T20:42:51.144545+00:00"
+  },
+  {
+    "id": "63d0627204d6",
+    "source": "SuperTalk Mississippi Ole Miss",
+    "headline": "How Mississippi lawmakers voted on the Protect College Sports Act",
+    "url": "https://www.supertalk.fm/how-mississippi-lawmakers-voted-on-the-protect-college-sports-act/",
+    "paywall_status": "Free",
+    "context_snippet": "How Mississippi lawmakers voted on the Protect College Sports Act",
+    "scraped_at": "2026-12-21T20:42:51.681532+00:00"
+  },
+  {
+    "id": "55b611d4ac7a",
+    "source": "SuperTalk Mississippi Ole Miss",
+    "headline": "MCBB: Ole Miss cracks top 20 in latest AP rankings",
+    "url": "https://www.supertalk.fm/mcbb-ole-miss-cracks-top-20-in-latest-ap-rankings/",
+    "paywall_status": "Free",
+    "context_snippet": "MCBB: Ole Miss cracks top 20 in latest AP rankings",
+    "scraped_at": "2026-12-21T20:42:51.681549+00:00"
   }
 ]
