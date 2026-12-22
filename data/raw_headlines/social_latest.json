@@ -1,353 +1,182 @@
 [
   {
-    "id": "f5862db3b101",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:x.com",
-    "platform_source": "X",
-    "title": "NEW AP POLL \ud83d\udea8 1. Illinois 2. Texas 3. Houston 4. LSU 5. Michigan State 6. Duke 7. Virginia T-8. Vanderbilt T-8. Florida 10. UCLA 11. Arizona 12. Kansas 13. Indiana 14. St. John\u2019s 15. USC 16. Texas Tech 17. Utah State 18. Miami (FL) 19. Ole Miss 20. Nebras - X",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VR2E4R1QtQjFYY2RTejRBbU5sLWlLWDZmOFotTlE2WW1FS2k0Tm04UDA2ZmFrek1FWlVTQ1E2M2ZvWDZyU08wOEd1TlRQX3U1Z00tWjhEM0pJLVAzR0s4Q0M0YnF5ajQ?oc=5",
-    "published": "Mon, 21 Dec 2026 18:02:21 GMT",
-    "captured_at": "2026-12-22T05:07:14.214391+00:00"
-  },
-  {
-    "id": "496ce3c011a6",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:x.com",
-    "platform_source": "X",
-    "title": "NEW: California EDGE Jayden Wayne plans to enter the NCAA Transfer Portal, @Hayesfawcett3 reports. He's recorded 55 tackles and 3 sacks in 36 career games. https://t.co/kSYG7dZ8sR - X",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByTGJpQXBqcEJlS3Q2blVNUlVoMHR1aVB2aFZ2dmp3UUM3TkZJdVJ5Mm9HOTNPQjl0ZlF3UExDYTBuZ3lQc1NUWUNZYk5LZjR0VVVPLWpYOWhwMW9qVWpyc3A2dXRHZw?oc=5",
-    "published": "Mon, 21 Dec 2026 17:34:31 GMT",
-    "captured_at": "2026-12-22T05:07:14.214396+00:00"
-  },
-  {
-    "id": "07d69d2a0d09",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:x.com",
-    "platform_source": "X",
-    "title": "\ud83d\udea8UPDATED AP TOP 25 -- Kentucky is BACK\ud83d\udea8 1. Illinois 2. Texas 3. Houston 4. LSU 5. Michigan State 6. Duke 7. Virginia 8. Vanderbilt 8. Florida 10. UCLA 11. Arizona 12. Kansas 13. Indiana 14. St. John's 15. USC 16. Texas Tech 17. Utah State 18. Miami 19. - X",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EUjhUS1RwMkw1TnpUVFVZcmdneTV4V0p0dlhCSlNHRFRLb2NzV0lPdHVWY1E4ODRDSFJtaG5hRW5HaTlTenRCSUJMS0lQMkRXSUF2b1lnTVItdkVycExQb3p6UQ?oc=5",
-    "published": "Mon, 21 Dec 2026 18:01:36 GMT",
-    "captured_at": "2026-12-22T05:07:14.214402+00:00"
-  },
-  {
-    "id": "2c829408bbf6",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:x.com",
-    "platform_source": "X",
-    "title": "My thoughts: 1. I think it\u2019s GJ Kinne and I think it would be another massive hire for Pete Golding in this cycle 2. If PG pulls this off, he would have gotten arguably the best DC candidate and OC candidate available 3. Texas State is about to play in a bowl game - X",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3Vndfc0k5elZ6V3daVGlyYTVQX1IxbWF4Y3VXNkFFVk94MEJFelduMnU4c3NxQy1FZGNibjRnZDhsZUFuNi1HTzNHSV9PVFYwMFk0UzJIdzRnWEtHeGhtdk54b2FwZw?oc=5",
-    "published": "Mon, 21 Dec 2026 19:10:16 GMT",
-    "captured_at": "2026-12-22T05:07:14.214417+00:00"
-  },
-  {
-    "id": "bc28850ccb12",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:x.com",
-    "platform_source": "X",
-    "title": "(Right or wrong,) this is NASTY work - X",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3bTZ6Ml9JdGRFcGNlTXhlWjloTTdCOFRwUE1xNm1HMGoyeHRDOUREVnZvUzNBSTExWTdtZGI1ejV1U05XeEJWQzlGVXFLdnBNd3A3aWh1bUs1VEZPOFdxM0cta0VRUQ?oc=5",
-    "published": "Mon, 21 Dec 2026 15:25:53 GMT",
-    "captured_at": "2026-12-22T05:07:14.214435+00:00"
-  },
-  {
-    "id": "553b56e59e52",
+    "id": "fc5b9032b5d6",
     "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:instagram.com",
     "platform_source": "Instagram",
-    "title": "Bowl Game festivities are officially underway for UNLV football\ud83c\udf0a\ud83c\udf34 The Rebels kicked things off at Wet\u2019n\u2019Wild today. #sheratonhawaiibowl - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1INWx2RXRENzltUmpyVDVuSDZNNWpsdVJEcU13WEdiSlVXYklGY0p3TUpZdVF4RFRhVWZFSTh0R2YzVUpWZU1kLU1uNXV2NHU4Rk5hc2FR?oc=5",
-    "published": "Tue, 22 Dec 2026 02:24:47 GMT",
-    "captured_at": "2026-12-22T05:07:14.734729+00:00"
+    "title": "Harrison Wallace has been cooking! via NFL - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yQVhLYXVtOHhtZzRPV09TbWVybkJadzRPMG1ualdid0V0UEdnVUxYcVpDeFdYVFgtQ3dpVE1fNnBJaWtMc2lVZDJJSjhvSFFHUHFDZXl3?oc=5",
+    "published": "Sun, 20 Dec 2026 23:31:08 GMT",
+    "captured_at": "2026-12-22T15:30:46.370936+00:00"
   },
   {
-    "id": "5ec85e0dbd01",
+    "id": "ad687d909d01",
     "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:instagram.com",
     "platform_source": "Instagram",
-    "title": "\ud83d\ude01\ud83c\udf81\ud83c\udf84 - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YZDlSUlhxOUNPNGpfYTl4QzFsWlNlWVc0S2NoYzJIc0pOZDdHY0g0NzNNaUVIQXFSbHNibzVpUzRCampSelA5ODNZaklYZ1g2LVE?oc=5",
-    "published": "Mon, 21 Dec 2026 20:55:49 GMT",
-    "captured_at": "2026-12-22T05:07:14.734755+00:00"
+    "title": "Starting tomorrow \u27a1\ufe0f #HottyToddy - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xQ0JWV1J0WThLS3d3ZFRTOGlFakVCbnVta2VFdTBzVjJGdnV4MXJZTHlCQ2l3d2JjVjlReFpub3RfcEFSa3p3Z2NhOTJvSi00V0E?oc=5",
+    "published": "Mon, 21 Dec 2026 15:14:24 GMT",
+    "captured_at": "2026-12-22T15:30:46.370967+00:00"
   },
   {
-    "id": "7be04d8c7423",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:instagram.com",
-    "platform_source": "Instagram",
-    "title": "#20 Ole Miss HANDLES NC State from the Mississippi Coliseum\u203c\ufe0f - A wire to wire win for the Rebels as they improve to 11-1 on the season \ud83d\udd25 - Once again I thought the depth of Ole Miss\u2019 roster was critical. The constant ball pressure Ole Miss poses on offens - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNT1VuVW9ER1d0OEhSUTdxNWFnLUxhOXk5aEcwc1p2dEIxaURJZms5NDhMVXltVzJaOURJYmNiR1lCWlZYeDBoRkh5eTA3OUtGaFE?oc=5",
-    "published": "Sun, 20 Dec 2026 02:15:29 GMT",
-    "captured_at": "2026-12-22T05:07:14.734778+00:00"
-  },
-  {
-    "id": "3ef7db142ef3",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:instagram.com",
-    "platform_source": "Instagram",
-    "title": "Rebs keep winning \ud83d\udd25 No. 20 Ole Miss knocks off NC State 84-66 in Jackson for its fifth straight W, moving to 11-1 \ud83c\udfc0 The defense held the Wolfpack to their lowest point total of the season \ud83d\udd12 Shop Budd Clark and more men\u2019s hoops gear at the NIL Store. #Hotty - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FS0dmQXZfR0ZFdWRRdlpDNU5HWDRfZFA2VG5Fem5YYkdwc1NkbW5RYjdPb3lmVWwtQlUzTTZkVGN0UW5LOGk0MkZ5QW9EaVkyS0E?oc=5",
-    "published": "Mon, 21 Dec 2026 17:57:42 GMT",
-    "captured_at": "2026-12-22T05:07:14.734783+00:00"
-  },
-  {
-    "id": "f808c563c659",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:instagram.com",
-    "platform_source": "Instagram",
-    "title": "Setting the standard. @CoachLup - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82dDNTVEhLQ3F2eU5VOWU4UlkxbHdjaWJhcWVYaG5fLUVBUGlCMmtLd2d5OWRhQnZfN1hkc0dsTHdFTy00ZW41SHBPREJIY29kMEE?oc=5",
-    "published": "Sat, 19 Dec 2026 15:33:34 GMT",
-    "captured_at": "2026-12-22T05:07:14.734787+00:00"
-  },
-  {
-    "id": "2b2c23ff12a5",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:instagram.com",
-    "platform_source": "Instagram",
-    "title": "Big first half for the Longhorns \ud83d\udca5 - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbE9wemNXVVpGVF95QVl1SlA3UUdZTnByNmlFR05iYi1vQTF3eFVLVGdacHRlZWhBVzdkeWcyaUxmOUMySVVKMDZnWDY1bUxWZXc?oc=5",
-    "published": "Sat, 19 Dec 2026 23:15:47 GMT",
-    "captured_at": "2026-12-22T05:07:14.734792+00:00"
-  },
-  {
-    "id": "fcc083502bbc",
+    "id": "40cd3c51709d",
     "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:facebook.com",
     "platform_source": "Facebook",
-    "title": "Eleven tackles in Gainesville. Tell me Keaton Thomas got enough credit.\n\nHe finished third on the team with 56 stops in the regular season. Who would you put ahead of him for most overlooked Rebel defender?\n\nPhoto: Ole Miss Athletics, LSU archive. - Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUUtrRVlIY2V0VXNIQ3RTeEFJVlhsSEZUN1NLbzFiTU1ZMm5mQ1VRbnBDUlFUX1pfYmhGMzNRZmRZMmhfWVVyU2xseVVVTTdDSkxfVTFTeURublgzbjZjQ3hDTi1hRWxrMGtkbS1mcnpUSkgzV3lWNE1jWUdvcGxUblAwSFVnSTdIN1hZTWVlbFNobXVaaXhaQmp5cHpyNkdyQTJpMWZJX2RxNEZ2TW1WOC1Ed3BDcG5CdmJ6VHVLaklmV19YSV9yd3ZPbDd1TFhPWDR4N1dSNS02WU11ZHc?oc=5",
-    "published": "Mon, 21 Dec 2026 02:10:19 GMT",
-    "captured_at": "2026-12-22T05:07:15.298175+00:00"
+    "title": "High school signees and transfers now come out of the same pot. Why Pete Golding went hard after high school players, and how you win with a cap \ud83d\udd34\ud83d\udd35 Full LOOM Flagship: https://youtu.be/1sdfoFDhYQ8 #OleMiss #HottyToddy - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa3hYeC1palpjNTdkQTNtVld4SU1LblRRQS1fUmZZVW1PNVdtRDhXZTdZSHZYdmJfSHI0by1NZzdfZkxHLXVxRndlN1VTaWVrbUphYXdCMjdiZEhXaXppZGxFTU1pSzFDczcyN0lDQW5kQ2VXWDVNZUtGdjhCTzhyUXJDREpBQ2lONnRrSXdJd1VGZjVtcm02dFpjSHpNTkt4UzFoTnZvQXBnbnMwRXJreHEtZ3dQVFA0YUwtak1jYjN1MjNoMjVYSDdGTWVlQWE3Ymc?oc=5",
+    "published": "Mon, 21 Dec 2026 17:03:34 GMT",
+    "captured_at": "2026-12-22T15:30:46.890681+00:00"
   },
   {
-    "id": "4c43339703c3",
+    "id": "6e1607abc34f",
     "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:facebook.com",
     "platform_source": "Facebook",
-    "title": "2027 Ole Miss football schedule thoughts!! - Facebook",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd21TenpQT3dqbXJkSEdPV0lPNVZjS3YzZFdDZFFxRUlVZjNDemY3blFzS3JqY1RKRkdSS3JzNmZkNlZxY1dVcE1XcE03M1l6SExtdVExTndqSVl3VmFscVplUVJGMTVlZ0xsSGFtUGg4OENyVGlPY1RiSlhCUHBqMHNpbTZtcjNjOVBVSVpmYldCYllabm5XbnkyUFRHQkpuUlBlUHdR?oc=5",
-    "published": "Tue, 22 Dec 2026 01:27:51 GMT",
-    "captured_at": "2026-12-22T05:07:15.298212+00:00"
+    "title": "\ud83d\udce3 Southern Miss has officially acknowledged the allegations being made by members of the cheer team about being mistreated: - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3YwSzVSTllvaldYTUhrcWRIS2VIbWl0UkVnRzlzVG1saUN1X3lDcUFpOFNRaGlKWE1IOWQ0aXNZR1BXS09sRjV0VzdPODg4QzYtQVEyWWUyTWVVOFRKQ2JVb1l5cEpQdGtLd1ZxS2ZkMXREN1pwWWl3MkpuejZUTkRqYVRudW5KQjJZblBfVUlYUU11NW9IXzZsVnBHNEphV3RDb3FEU09zVVNUbzB0Rkg3d1ZqLWxKMkFVUVUyWjNrRFZvbXo2UnNzTEJtbkpOMU9JelhYRjkyaXMxRnc?oc=5",
+    "published": "Tue, 22 Dec 2026 01:42:42 GMT",
+    "captured_at": "2026-12-22T15:30:46.890707+00:00"
   },
   {
-    "id": "9690465ea11c",
+    "id": "d6a283d292cf",
     "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:facebook.com",
     "platform_source": "Facebook",
-    "title": "Just a reminder that we\u2019re living in a pretty historic moment. \ud83c\udfc6 - Facebook",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYVllUVFQWjBHRVNVWWgtMmctcXJDUV8wWFVjcmZwQWdlVXZEM2hQSnJPa1FrZGJWQjlKWnkxX2VaVy1JdVJvWHYzYjhlc3VsbXQ5a3pMRGxnMkgyWm40cDZZcDBJbUJmWGFNUTFCUzVhVmY4bHdRUFFwbE9FOU96Yzg5UmNyN0lPenJnTTdKLWx5SG5feHpzbE1fWXplSkI2RlJXNnNheUp0djlMNW1pQ1QwcHdLSElSRnNWeXprYw?oc=5",
-    "published": "Mon, 21 Dec 2026 02:26:06 GMT",
-    "captured_at": "2026-12-22T05:07:15.298244+00:00"
+    "title": "The Rebels had College Football Playoff dreams, but will instead meet San Diego State in the Hawaii Bowl on Christmas Eve. - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbVNxMUduN2J4QmZCdWJwMzRBelY3OEcwS0JULUhzZEJSU1RVbUJ4VmlGTWg5WkNLbVlERUNYeHFJR3Q4TmM2RzlEcHJycE1mVGw5dzZWaGpnS25QSXpoS0p0alN6Qm5LeGtHcjRzdVdkbkExQmtEeV9LUTJPMjFDd1BvWGx0TUdJQWdsY3VjejZ5NnB5RHgyd2xaei1VMEp6dlhTSDAzaHdyQmhkcTRBUW5nNVk0cmdFYWtNMnBnV1NrZHV4OXREOTJRWFhUYnBZSkJnRnFRSjJqU00?oc=5",
+    "published": "Tue, 22 Dec 2026 05:31:01 GMT",
+    "captured_at": "2026-12-22T15:30:46.890730+00:00"
   },
   {
-    "id": "7beb22e054fb",
+    "id": "8837d5fb56cd",
     "query": "(\"Ole Miss\" OR \"Rebels\") (football OR recruiting OR \"transfer portal\") site:facebook.com",
     "platform_source": "Facebook",
-    "title": "Ole Miss Football. . Serving our community this holiday season \ud83e\udef6 - Facebook",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2tiODVPOTB0Q21jSjRtdjRCY1pWMld1djdoTGx6aGs2OFJYZjUyWWp0YWloOHR3dEg4eU95WXpXX2JUQ0ZLaC1KMlVaQk9KMXZkNzJYUFFmWFVVQUJ6NzFnWEpOS0pIa1RuUVhJM3k2MklUSURnOEhQTTRwQnp1aF9RRUZEVEM0bGlCZmo0QUxPTndWYXlEREJNckZqaDdTTjh3MWRvTlVUMjA?oc=5",
-    "published": "Mon, 21 Dec 2026 22:04:08 GMT",
-    "captured_at": "2026-12-22T05:07:15.298274+00:00"
+    "title": "Ole Miss Football is set to hire Texas State Head Coach GJ Kinne as Offensive Coordinator!! Kinne\u2019s Texas State team has the #2 Offense in the Nation!! \n\nFirst Reported by Ole Miss 365- Shedrick McKenzie - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTjFoNVN4VWdFeUpaWW51MllTcHNYanFhTDdIVE1KVTdZdi1GOXh3QXh4RmpuSEl2NE12TjMzRWxwUS1xdlBBMzJnVDhVLTR3bTdBeGJZeldyMTN6ampHeDNjbTFXaWQwY1pGTHBpdHBFcGdrRV9UVFdMZmNLNzJtYmNoZks3eVVZMWRoZEtPWmxQQ2hjWGVCeEV4bVVDQ3hLQjU1dml2U3lhYVI3QklaVGpGb0FuXzYwN1pSb05PRTlKRDJPNkpFY1FZVlJ2UEd4dGRHSTVQTVI3MWYzQkFSdFZjeGt5bi1HZXJlNzctM20?oc=5",
+    "published": "Mon, 21 Dec 2026 15:48:06 GMT",
+    "captured_at": "2026-12-22T15:30:46.890740+00:00"
   },
   {
-    "id": "b3533e6afeca",
+    "id": "27a76caca02c",
+    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
+    "platform_source": "Yahoo Sports",
+    "title": "What Pete Golding said about Ole Miss' QB portal search, Deuce Knight's status for 2027 - Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcVlHT0J1SlNfX1hTVVMtY1VOTkRqeWdnSlFUaTRCVXlVWlgwY3doVVd3a1JFTl9acXluNDB4aDFlRHJLUG56OTFxM1hwM3VOVHZUUGN3cmFabHBMWmE2SV91QkZ6djVnbUdHM2k1bHlJVmdQYlJDN0s1VUFKSU1uRlNuVm5zUGsyU0ZBdUxOQzItWXBDTTBj?oc=5",
+    "published": "Mon, 21 Dec 2026 10:01:27 GMT",
+    "captured_at": "2026-12-22T15:30:47.193475+00:00"
+  },
+  {
+    "id": "2cd19cd8a00a",
     "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
     "platform_source": "Nacionale",
-    "title": "Who is Pete Golding? The Ole Miss coach reported to be hiring GJ Kinne to run his offense - Nacionale",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN3BwRmpsM0tFek9NSEZteXZrd2pvM3ZlY1NYZmRKRnlaY1VWc0R0OUVjMmlrYnF2XzlnRTVBYWhvNVkzRmt5UXJCYUtMVVJycF9YZmY3UkllQnNSeUplaGRlWF84cFdxSmtqN2RYXzJwelZkdDR3U3dXNURvbWlGRHpEOGIwY19fUG80V2NlY190MWpTR0VpR1EyNmV6UnREZ3l0OTRCQjBmaE5Y?oc=5",
-    "published": "Tue, 22 Dec 2026 04:30:21 GMT",
-    "captured_at": "2026-12-22T05:07:15.615321+00:00"
+    "title": "Who will be Ole Miss' quarterback in 2027? Deuce Knight is the front-runner, but Golding hasn't named him - Nacionale",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcFZ2bDdmSEUzbTRiSTZ1bThOOWw5ek1rRnpqTGJrTU1TUmN2NFNMbk1NM0RDN0Z4ZnBhMEZIWlpFRVhIN19CUk9LOFQzb3VGV2p2OGttWUNyRGF6NjFPV0JLZ3VfYmR1TTU2ZjRkaU9EUUpIY2xuaUR0MUdFTVFOS21WbXAxOXBOMTJ6TThJZVlBMjlfQWZuWnVfMXNLQQ?oc=5",
+    "published": "Tue, 22 Dec 2026 05:32:10 GMT",
+    "captured_at": "2026-12-22T15:30:47.193487+00:00"
   },
   {
-    "id": "6256ad2515f2",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "Sports Illustrated",
-    "title": "Pete Golding Should Be Worried About Ole Miss' Inexperience Headed Into 2027 - Sports Illustrated",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanN1VGdjRzlrdFBOVWY0RmRhb0REOEdua3YwTnI4aEdVTmNMTmhTQXo1cWIzUS1MdHdnMElGN3BSRkcybmpuM0RwWGRIRjZHNGtYNWh0eVlqS3kxeVpXRTdfM2tPREJSWW9fNmFVbWJkU2ZhVEl0M0tRdnZHMGFoZk1hc1lFSlhJd3lGQWIwc3ZjQ2JQZ3B3Z2hNU3ZKRG9VSFJ5OTVoUzNiX3lrVzZ6anJzVEd0cFJfUWxB?oc=5",
-    "published": "Mon, 21 Dec 2026 22:36:42 GMT",
-    "captured_at": "2026-12-22T05:07:15.615340+00:00"
-  },
-  {
-    "id": "e752ce6bbf92",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "kiiitv.com",
-    "title": "Walker Jones: Ole Miss Is Prepared | Can Pete Golding Keep His Roster? - kiiitv.com",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcjZFZS1nQTdQSTFXRU5BZzBxdk1CR3lXdnRwU1RFOVE4MnQ5U19kdXJVYUtBSTk1Rm5QcE5RZWFpcllLSm10Z1BZX2dHVHRCWG00QjFhRHI1OExmR2ZybzRsb3ROel9oUDItWW9TNk1nTm1SYzc1czZKcmliT2V6SXNBNGFwUHYyOXVqUnRhUnY2Z25PSVJCSlFmdWNtbW1XaDZFYjYtR0tUaFlMX1o1b1A2RHY2QUV4eHQ1OVVKOUNiVzdDWmhPN3ZnbFJZOWdRZ0NVc1RsdDJxbzRiLVpzcko3MnhfWDhYVXpYbGRQUFI0akJZOFVQWDdfWk5PMXBVSWp6TzVfVWE0WlRkcTNaMDdENklKUQ?oc=5",
-    "published": "Mon, 21 Dec 2026 23:02:33 GMT",
-    "captured_at": "2026-12-22T05:07:15.615345+00:00"
-  },
-  {
-    "id": "8f2482acd5d9",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "KREM",
-    "title": "Walker Jones: Ole Miss Is Prepared | Can Pete Golding Keep His Roster? - KREM",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdTVRN0dmVUZfR0QzZGJWa1RNcU1iWEcwYjFZTzNsd0lpT3Q4V0NIck5PUE5xenJsOUkzbWQ1MWplTS1rQ096RDFNYzk3TlJTQUoySEpudUJTbV8tX2ZwY3RoMDRXbjBQS0ZTTlBHMmp5aUVqRG1qUkpsa19mRl9RQUF2UF9MbFhrZVNlSGZON2JaN1BMdWpsUWVEaEotYkhvVjl6WW5rM3QzWDBDTWIycU5WRHV5OXJ4QklUcTFFRzdTVjRwX2NENzBRQXdTdjM4ejBTbHU0R0xnWVVJZ2FHcmRiYng4eGozNndDV1NxTXNOZ1R0RHZMTWtsVC04YzRGdXVKaWgtMGUydy1KM05wSjBnSQ?oc=5",
-    "published": "Mon, 21 Dec 2026 22:56:00 GMT",
-    "captured_at": "2026-12-22T05:07:15.615351+00:00"
-  },
-  {
-    "id": "5ce3db808758",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "HottyToddy.com",
-    "title": "Leaving a head coaching job for Ole Miss could be a step forward for GJ Kinne - HottyToddy.com",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR3dYbTBrejhwOXBUdnF1NDJ5enRMaXB0WU5wMkV3azdpVm9NM2M1SnhDV2N5a283QlA5ZFFvSV93d0QtdHJJQkpaSU9fWVNiZVdlcjlLaFdfdGM1d2h6VWFTV0JadURZeDFoTjF6bXRHdjVGVWhkX1BkVVl0WEx5bGVVYllERFdQUTZoX1lVWmhIc21KZ2VBNXpmQQ?oc=5",
-    "published": "Mon, 21 Dec 2026 23:12:20 GMT",
-    "captured_at": "2026-12-22T05:07:15.615355+00:00"
-  },
-  {
-    "id": "0e0fa7c5c90f",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "WZZM13.com",
-    "title": "Walker Jones: Ole Miss Is Prepared | Can Pete Golding Keep His Roster? - WZZM13.com",
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNYWNkWXIzaWR5bmRuRjFZYzJMSndrNWllUW9XbWJBRnFHQW9QWWhEdkpLcXMzRExuYkFVeWt5OGNwWWs5bXdRSk5ENTAwWENDVEhLN0lQWHI2eFVzVFJfSmxRRXFycTUxdnFfVVVxRGlQTHF1bmVLcDlWdzViOWUteF9WRmVua05aSEpUVVNIdlRQcEVvZTR6Xzg3SU9CU1gxUm4wZk1UWGc1djRhY3pwSmpUQVJ4XzczVlhrOU5LVmo1X3dZNkRNYlBZVmF1TGRhZjBzZFVRNlF4NFNFTVowWkdrZkxoa05LaEdXZUdPYVVVcGtrTWZrblhXcXJoZzlmeE5mM0VyZlhHTmFNSUhrNDI1ZlFjdw?oc=5",
-    "published": "Mon, 21 Dec 2026 22:56:00 GMT",
-    "captured_at": "2026-12-22T05:07:15.615360+00:00"
-  },
-  {
-    "id": "dda5fb138f9d",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "WUSA9",
-    "title": "Walker Jones: Ole Miss Is Prepared | Can Pete Golding Keep His Roster? - WUSA9",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOUmtqZHJYNEtuUFJVdGJaWktOTmg5SEQzenpTM3UyTF9OVVJZMUxROE9RQTFhQmM2eW9kQm9ONkdTeGFQZVZqc25mNktDR0c5aDdsWGlha2FXaVlRV0ZLeFBUOF8zc0pRMDZ1bC1wUG5XSE5EOXJVV3hVWXFfZFF5dUlRcW5MSW92eHYwTU8zNEx3b2VTTm9nN1ItTFp6cC1YcDdvb2ZfT0R1QkJDLXZMWVpuWkN5RWl2ekZIS2g2TWFTU0xpd0xidlpXdFlUem56ZTUyd1JjSWoxN3VTeVlLdkkzRHJ2aXMwRnNiQUhqTFRhWmExMVZXR0lKeTBvSHpOenBsUjlpLVVBZjlYQzhQUFhyaFU?oc=5",
-    "published": "Mon, 21 Dec 2026 22:56:00 GMT",
-    "captured_at": "2026-12-22T05:07:15.615364+00:00"
-  },
-  {
-    "id": "d35af146a64d",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "KHOU",
-    "title": "Walker Jones: Ole Miss Is Prepared | Can Pete Golding Keep His Roster? - KHOU",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPYmxseHdFWjNOOWxfN3RCRzltWEtTSFUtX2RIWUpJajNwb2ZoamZIOG1RZk83eUJ1MkpXVU5jRmdwWG51WDVVTXowaGhtV0x5ZTc2TnlDUkY2MWQ5aDZMWE9LOHZyaXlOSzNqUkZUSXYyQlFOS0RNV2RHdnpndHMzMnJHblF0QkowZ2k3ODgwSENaRGE5ZXdWSFV2c2cxVXdIcWhQYVlvV1FCYnEyMDFSWVd4eGhNN08xWWhrTFdndGFOZHRvTWd5Z01VbHRnMElBaDduOUNoOUFlZ2RhYTl2LXdibktDSU5SaTFZaXI2cVBkZl83OHE1Q1AwS0ZONGh0cndYbkRJUjVRTG0yc0M0V0RxNA?oc=5",
-    "published": "Mon, 21 Dec 2026 23:02:02 GMT",
-    "captured_at": "2026-12-22T05:07:15.615369+00:00"
-  },
-  {
-    "id": "abfe3fa061bd",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "kens5.com",
-    "title": "Walker Jones: Ole Miss Is Prepared | Can Pete Golding Keep His Roster? - kens5.com",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZDhYUmNZdHk0ek1Fd2daNkxXc2w2azdTTDV6RXlpbVZiUlRFV2dhNGpDZ2lIb0J0QlIwenlhcmNUOFRzbXlSZFFKdjlrcVY3VUZEMFRHYUNSbV9JalowOTUtTlVscXkwVGVjNDFyWm9xSEo5M0Y0Ui1Rck9uUnJNR1lJdlU1RmJXRkd3ejZNcHBwRzk4Xy15Y0lKR2dCUW01enU3ZGQ2aDBLaGZNdlRvTmo5SVlBb25UMkFfTVBDakZUeXpsbG5EcFFFbm5KdnEtVUliSllPR3J5RWowZUdsOHpGWGk1dUkwV0V3RjQtNFotWjdZMkgyc2g5ak4tYTg2eFlOdTFsVkYzTk94LURqcTcyQ3c?oc=5",
-    "published": "Mon, 21 Dec 2026 23:01:49 GMT",
-    "captured_at": "2026-12-22T05:07:15.615374+00:00"
-  },
-  {
-    "id": "eef4dc0ebf63",
-    "query": "(\"Pete Golding\" OR \"Tosh Lupoi\" OR \"Jeremy Pruitt\" OR \"Austin Thomas\") \"Ole Miss\"",
-    "platform_source": "WGRZ",
-    "title": "Walker Jones: Ole Miss Is Prepared | Can Pete Golding Keep His Roster? - WGRZ",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONTBZX1VIZHNhNDFzaXhaUGhheG5NQjh6aU5Bc3VqdUNKc21GVGV5aW1QWnFJZlVSSGdSSm5SS1ltTmtfNV93OTNPLWtQTk5kOVBiOHhYcmxNMkxBRUlYOEZ1WnRYcmRKZ1JGTjJHSklvVlNySDVjTXF0d20wMkw1VGpTSWdfcHMzQjcxejh6NGhQZ1JUYkctbkgtSjMtQVdVb1ZiZmItdzNUZjNKdUYtN3N2YnZKV0Y1SXlyNTFVSlN1dVNhM1hjb1RDVzNOaUM5emU3cUM3Ujh4VmIwSDJYdFFNRkZ2c1E1UHVJa0prOVNWdGJ1TWw5ZGExUWN6VDhRZm1MM0lCYWpoV1E0NUVYRlVzOA?oc=5",
-    "published": "Mon, 21 Dec 2026 22:56:00 GMT",
-    "captured_at": "2026-12-22T05:07:15.615387+00:00"
-  },
-  {
-    "id": "82bc0609435c",
+    "id": "c3ea1ba2e5b7",
     "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
     "platform_source": "Athlon Sports",
-    "title": "Ole Miss Player Retention Efforts Are Tied to Offensive Coordinator Hire - Athlon Sports",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVoyVUk1cVpTYnp6b1IyNzVNOFdsMzhyN3BDUy1xaEx0UjRzZTM0aEVWYlFudkZLRGZYdUdlU1lxeXNYSGVhRmFWU00yU1ZPdWRnSUFtS0Exd2k2blVxczdvaWxfWk13NlU2LW42Q2kwOEREU1BUYzhHc3QyQnNDX1BnQXdyRTU4ZEZ1MTdpMFIzRW1CdWZobkN3?oc=5",
-    "published": "Tue, 22 Dec 2026 02:43:00 GMT",
-    "captured_at": "2026-12-22T05:07:15.874644+00:00"
+    "title": "Walker Jones Foresees Grove Collective, Ole Miss Changes After Protect College Sports Act Passage - Athlon Sports",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktuOUh2Tl9HZWtrYjBPb2dYT0pSQmpacXppbFBlWVhCVnZpWkdqVHdRamk1LWtWYnJNX1VLaGJ4U2FaRm9wMzJ6ODY1UGNEZGFxV3RoV0dFZmhqWGRZWFluMHJpek1nWC1PZ3dXVFNEOTJlc3I5elJ0NjVwdGprTEl0TG12cjZyVkxMbFMxRnIzTEFKMXhZVV90aFF0VlhQN0gwWHFiaTVlOEdBeFRzZ0FnRl9VbWJZd2VUUC1CVFhBY0VIeFE?oc=5",
+    "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+    "captured_at": "2026-12-22T15:30:47.427878+00:00"
   },
   {
-    "id": "cce6b1c26144",
+    "id": "af1c152babb4",
     "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
-    "platform_source": "fox61.com",
-    "title": "Walker Jones: Ole Miss Is Prepared | Can Pete Golding Keep His Roster? - fox61.com",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNTEZ2ZkdRTUk4Wm1Qdi1UXzVDWG84WUx2ci1RU2Jmc1pXTmMzTXJ3QkpwTWVsSkd0YTROOHRuVVBUdWhaQ2FydnIySUY4S3ZBY1dDOWxRSV9YSGhnX3lJQlJ2SmJRclUxZkt3NkdiMldQdFU5RlEzekJhSXlGVUl0V25USk5iak8tVkxsdlI3a3RCRmo5aW1JRUtsN0Fldy1JNVdVSnpiVnF1RHJFcFIxREtQUWFpS2FVSDA0YnloTXliWU9Mek9UMWUwMVpPeTZ5ZVViNDFuYVB4RWY3WUIxSHNMclZ6ekZVUmgyYUE2UDBBSE8yRnIxakN2VVNFR2xDNXlralNiWS01TmpxNURpVzg3UE4?oc=5",
-    "published": "Mon, 21 Dec 2026 22:56:00 GMT",
-    "captured_at": "2026-12-22T05:07:15.874667+00:00"
+    "platform_source": "Yahoo Sports",
+    "title": "How The Grove Collective Connects Ole Miss Athletes With Businesses - Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORms4UzdEZGJtYURqQWdnWVNCMW5RbUlVM1JFUnR3aWNEUm96NW9UYk9tMTVsNnFOVTZyVVlQVUlHRzBTWm1Lcmd4V1prWUpER250RC1jcGVlbkpBd2d2VFNTdEpIWUdtUzlKSEtmSmFRNVdhSVhaNzhWbzJGbjlYVVg3elFFeFE2cjJpWEdMS3VfMTA?oc=5",
+    "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+    "captured_at": "2026-12-22T15:30:47.427894+00:00"
   },
   {
-    "id": "91e31d84e3f7",
+    "id": "b34a92ca1e93",
     "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
-    "platform_source": "WQAD",
-    "title": "Is the Grove Collective Dead? | Walker Jones Answers - WQAD",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYlo1Z2hEQVhQSmdrWkZNWVhRZC1FTE8xMVlWbHFjNWdCd0tlcVBpc0x3aUc5VWtxYm4wVk1NWXJ4OGQ2bnowQUtpN0ZiS1dKZGsyQUV1aTdaVnAzU2Z5eC1lcUwxZnBYcUV5dFE0cE51aTB0NlI2OHFZTTBtRDRXeW1tclJNZUNoNlpjOFF2bWphMlAxcmthMkc2dU9YVzBmR3FHQnJzS3Z2VzVOTjU3X1hVZGFrWjdNcjFTYndCaHlfVnFkYVlWamk0Sk9JRFFvYXFHc21qbTJjX0w0UTZ6cUYzTDRvcDlWX2ZNZEJkQXBmREV1bDJ1eEFTMFc?oc=5",
-    "published": "Tue, 22 Dec 2026 00:36:13 GMT",
-    "captured_at": "2026-12-22T05:07:15.874672+00:00"
+    "platform_source": "Athlon Sports",
+    "title": "Bryce Underwood Transfer Portal Landing Spots After Michigan Exit - Athlon Sports",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0tvVTlhNDIzdXNFSG45cmp1VU5xZE1henpQYlJiZzQ3WnRsMGt2dXdUY29kVjhWdHI0YXpnZzFZZWZqZm0xZGRyN3RNMnRZUm1wdnU2N3pENUc3TXNrUVRTRFBJcEl0VmVuN1M5QmEwSnVESzVpeno2V3dkMGlZUEFScVFubVlRdmRLbVpvY3RDUmJnbVJzV2tWMThTTTlpNEktWWQzRzQ5RDZSb3E2dm03dw?oc=5",
+    "published": "Tue, 22 Dec 2026 14:50:00 GMT",
+    "captured_at": "2026-12-22T15:30:47.427903+00:00"
   },
   {
-    "id": "7a88804b371a",
+    "id": "4c8798f6bd96",
     "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
-    "platform_source": "kcentv.com",
-    "title": "Is the Grove Collective Dead? | Walker Jones Answers - kcentv.com",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNS3RlV2ltOVdxZTNGTVFMVGZvdDNvT1FkUXViWXZvLXRqN3ZITThiVG51cGgwSmk4RURQZGpxY1I1MV9RSGR0WFEtV3pTNnRvckFtZ1RYeHd5OXJvUzRFS2J4U0t6eklIWTluYzEtVW9pTFFIbDZXcVU2aE1CX3NXVVBUSHd2dThsNU54V2lPYWxMYjZsQ3c2OXNld0pQTFhydWNncHh3Sm1BdV9XSjJHTkxHX1IwRjY3dUMzYzBuNXdaY3hROHlrMG8zUHh2cW9ydEhvczlKNWpuenlDOFdpcU9YQW1qeENyamdzSXJmbW9hN1hJUUlIbHpMUmxBQkE?oc=5",
-    "published": "Tue, 22 Dec 2026 00:36:35 GMT",
-    "captured_at": "2026-12-22T05:07:15.874677+00:00"
+    "platform_source": "Athlon Sports",
+    "title": "Bryce Underwood Sends Heartfelt Message After Announcing Michigan Exit - Athlon Sports",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR0FuTFRGT2R0RktuNFRHcU5zcmZGUmtmSTJvcThHY19ncFJZbWZWcEVMSTBGVmc1VU9jalVGSWw1TDl2Zk1jUjFGdzlzWnJUellmMjVaVnBaa2NHcDdjWFVjZjJjOFFOaTFGUG9vclk4SjAtZXVMczRzSGx3OXRRT2liSjJ5V2pVRms2X0dNLUVUM0VNZ2hHQXlSVjVxNmp0TVJBQ3lzcXFPOU9kWWwyYWI2cU1KN05RbnBRNkZ3?oc=5",
+    "published": "Tue, 22 Dec 2026 14:35:00 GMT",
+    "captured_at": "2026-12-22T15:30:47.427908+00:00"
   },
   {
-    "id": "1a118338e7fb",
+    "id": "d9d0902e622b",
     "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
-    "platform_source": "kare11.com",
-    "title": "Is the Grove Collective Dead? | Walker Jones Answers - kare11.com",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ0pydWZOSDltbnlIM1lDZ05TR3JfZm1hcFRkVFJOSlBhRHRHVmFhQzQ1eFhUNnpfQmpsUGowb2FXMFFVT0pyS2V5M0M2bmxFVzF6NWE3bXd6dTFGYkxzVGJSUDNHNVZIRk85cHhFekFXQmZVR0l4dlpWQV9aUXFaTlI0c2N2LTVRVThaWkR0eEt6YnNyc3ZmTjlibWZrY05VUHUtcFBFREcyanRjejNqdXhvbkpGc0JwN1RkcGFlSkp6eEs2eUNEdkg4NFBnbVZGNElEMThlNURabE5XTlQyN1VkZFZULVZTNUVSb2RqQWxGTEJuTmwySVFDamZSNjA?oc=5",
-    "published": "Tue, 22 Dec 2026 00:35:34 GMT",
-    "captured_at": "2026-12-22T05:07:15.874682+00:00"
+    "platform_source": "Athlon Sports",
+    "title": "Miami vs. Delaware Preview: RedHawks Enter Puerto Rico Bowl on Three-Game Win Streak - Athlon Sports",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0FXQVVvVGVHTGFYWTlMTGNQVG5LUzRvSE01UGhkemkxeXRXV0piM044ZXdrT2dXNFZtZVpHWWxnS1Foa1JiTmItdlJnMjZPcUoyLVRqOXJhUEwxemJJc25QTFhTM05nQ2xSNHJ6MlhPZUllVGdmQTZ5eVN1c0RueGo4MWRGSllVRzZ0Q1FfVFFmNDJwcjZySkp5U2Izc0VURkt1MVJYR0NrUmxNdXFwejdJdjdIREpTR1dRWnNSQnp6YkRD?oc=5",
+    "published": "Tue, 22 Dec 2026 12:44:00 GMT",
+    "captured_at": "2026-12-22T15:30:47.427912+00:00"
   },
   {
-    "id": "c32d214bca46",
+    "id": "5628c790c6ad",
     "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
-    "platform_source": "fox61.com",
-    "title": "Is the Grove Collective Dead? | Walker Jones Answers - fox61.com",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlllWHNPcHh3eFU5MmducEpDUkJoeERKNXZ5MWNac3owZ3VVQ3pqMHliZEJkTDEtMXltUjc1TDFjMGZwWm5pbjBjMVZrNWF2MTh3V3lER1MycEpUOVZ0Z1hERUY1REppSjNvdEltUVItVFlFSURJeGhHOFk3RjZEdk1QZGV2YXF5Y0xQbHplajJFamJ3TGtYdjI4bWtEaDc3UlNkQjUyRGRWakRnMFdURUxRMm11N3hKZTQ2SThhazJFZ1NnbU5HS21Cbkh4bXJ2Zkc1VEhNbkxGbEswVkxaSmFXbThDcUNwcmc1OVhmQVRKY0JUaVdEM3lwa04zZw?oc=5",
-    "published": "Tue, 22 Dec 2026 00:33:00 GMT",
-    "captured_at": "2026-12-22T05:07:15.874686+00:00"
+    "platform_source": "Athlon Sports",
+    "title": "Texas Tech Gets More Bad News After College Football Playoff Loss - Athlon Sports",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmhsRzVqNGxjRC0xQUg0eDBlNmFtVmZBc2hOU0NuX0tsR1V1bXFXNzh0ZlNPZTVEZDhTbkItYVlaUThMaE8xdGlwbDBrVm1uMzRSWGNWXzlSLWdtMVVxTWh1VkRTNDhHX0Z4MTJzUTVhR0RIRTNfVHdZeHVzenN3MTg0UE5xTTJGZXZpVlF6TGJYLWJUTm14NlZZSzNqaERWQ01CbzR3c0JfSkk?oc=5",
+    "published": "Mon, 21 Dec 2026 19:42:58 GMT",
+    "captured_at": "2026-12-22T15:30:47.427916+00:00"
   },
   {
-    "id": "058b72e5b939",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (\"On3\" OR \"247Sports\" OR \"Rivals\" OR \"Crystal Ball\" OR \"RPM\") football",
-    "platform_source": "Nacionale",
-    "title": "If GJ Kinne leaves Texas State, can Brad Jackson and other players transfer? How the portal windows work - Nacionale",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3NKN3lJVk9YdGZlYlVYdno3Y043aTItX2RCM1NYRERvSFB2eWI0NDQyaVd3Z1JZUExlY09aS2F1SHFJdkc0NWZUNERYQUVnN2l4NzR5LWF4Z3RRTkNlb3FWcXZOa0xQNlNFRVFTNmxfWE96eG40MTF5TV83dUJ0UnhZTk0ySVJDSXRFa2tzZzZ5LXpDZWxGN3JvcWZqSGFBY1B4R0k5VmMxWmhw?oc=5",
-    "published": "Tue, 22 Dec 2026 01:33:00 GMT",
-    "captured_at": "2026-12-22T05:07:16.267961+00:00"
+    "id": "a010629d9fd4",
+    "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
+    "platform_source": "Athlon Sports",
+    "title": "Ohio State Faces Jeremiah Smith Decision After Heisman Win - Athlon Sports",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYWwwZFBTTjhQUURtbzVteWVuYzFBT3RJaU40TkpZaGlrMUFVT3FwYm5kMm1MT0hJMjNldUJfclNqWGFhZXVzRWJ1XzE0THA0anFNb3JVcnd5NTJuWFVnSXRGdEh5Y0diS3RrXzNuUXQ5NnloZjRUVmUzX2ZONUQ1azJleHI3RmtqeVhxbzZLS0RNUVJUaG9KNUtxeDhCSTRSVEE?oc=5",
+    "published": "Mon, 21 Dec 2026 03:20:00 GMT",
+    "captured_at": "2026-12-22T15:30:47.427921+00:00"
   },
   {
-    "id": "662703a7bca0",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (\"On3\" OR \"247Sports\" OR \"Rivals\" OR \"Crystal Ball\" OR \"RPM\") football",
-    "platform_source": "On3",
-    "title": "4-star WR Jayce Halasz working to narrow list after setting up a busy January - On3",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaER3cmphdDJiTWNxd1ViOVZDVDR5c1R2dXNScm45U0xGLW5ETVAyT2YyQWhaaHNsZkdEbFV2WTJVWnlVWnNhZzAzOUtoVEh0ZzdxbVNYSEFtamt3ZkU5SjJUVzRWR2dSb2R3NkNMTjlaWVBKckFaZjBKWGJHRXJENHowRWk0dTBRUkZnRGdha1BqV2NkUXphQ21lN0d0cWZGNGw5dmtXb0R5WjdSM3RFN3hRcFNZejhIbFVhd3JIXzlEWVU?oc=5",
-    "published": "Mon, 21 Dec 2026 22:03:21 GMT",
-    "captured_at": "2026-12-22T05:07:16.267965+00:00"
+    "id": "9ea079ff34c9",
+    "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
+    "platform_source": "Athlon Sports",
+    "title": "How QB Thomas Castellanos\u2019 Mobility Powers Texas Tech vs. Miami in CFP - Athlon Sports",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkUtNEZNS2VCM3QtbFBILWo2NWRVdHJJVGluemprVTVpVmV2aWlNSTZNZ3dNd2ozWkhUcS1JVy1OX1VQbUdyaGdnMnBoU2RYakUycUNWYzZRWl9yWUxKTF94aE42RUZPNDNKU2tDVGxpVjRLOU43LWQtWS1Lc1hNRUNUeFVvelVxcktGTS1GTTlHUEtrckJSdk9WUkdlMjVEYWhUa1RyZDdfR0pr?oc=5",
+    "published": "Sat, 19 Dec 2026 17:57:10 GMT",
+    "captured_at": "2026-12-22T15:30:47.427926+00:00"
   },
   {
-    "id": "f4c579230d81",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (\"On3\" OR \"247Sports\" OR \"Rivals\" OR \"Crystal Ball\" OR \"RPM\") football",
-    "platform_source": "247Sports",
-    "title": "Neal's Picks -- College Football Playoff Edition - 247Sports",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMjZndVBNVkZtWG4yTmpCZDlNN0hkWl9lSEdJZkFTU0VKbDFCVDhsZkFCZ3dGcTlCNHJpSzUwTy1Gd1BBQlpoXzhVaW53UkJodEFVQUs5TV9hYkhNUWFueHVuaU54WjI5eE5PSnpJS0JOMndFOXByNlBlaW9UalpvbmxPWlZyYUVjMDlDaWs5RU5nUGItNEgzWEM1N01HWFVaZ2p0NWFlTF90Y3FlbFVr?oc=5",
-    "published": "Mon, 21 Dec 2026 21:13:58 GMT",
-    "captured_at": "2026-12-22T05:07:16.267970+00:00"
+    "id": "591acadb36e2",
+    "query": "(\"Keith Carter\" OR \"Glenn Boyce\" OR \"Grove Collective\") \"Ole Miss\" football",
+    "platform_source": "NewsBreak: Local News & Alerts",
+    "title": "Local News & Breaking News - Find out what\u2019s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuNE5sMTh0WnhKb2VHUC1xV0V0OEprRUI3Unl3aHVpQ19yenZEWVlKVzZacVE2bWdoVTRndDFqT1pKM3JBY3V4MGo2T08xbWlSOEpRb0l5aHpRUnNwUXh3ZjlGV1g5QWhmSkNxeTV2dU0?oc=5",
+    "published": "Tue, 22 Dec 2026 11:05:12 GMT",
+    "captured_at": "2026-12-22T15:30:47.427930+00:00"
   },
   {
-    "id": "5a7954adca31",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (\"On3\" OR \"247Sports\" OR \"Rivals\" OR \"Crystal Ball\" OR \"RPM\") football",
-    "platform_source": "On3",
-    "title": "OU football recruiting: Jan. 7 commitment date on tap for one of Todd Bates' key targets - On3",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcXl6anNrLUJoS2RuREwxMnRjNWZEZFlGbHhralhVSE5wZmlnUUg1UHZTaGpFYUx3NThWQ2JoZnJzeFdEZzY4UXRmcTEtLU03akstdVBtalJFTWpKbWZIUXRtNVJKU2FpZk5KbDh0SkV4bEl3NzlleTdtMGZaY2ZWMDRJVGltaDFqZUhDUl9aMkNKczFqOEs1a0RvckZjeV9mbUpmZHpSY00yUGpJM0NuTHhhYVE1NnFPWGZDMlByRktFLTIyR1IxWHFiajdjMFU?oc=5",
-    "published": "Mon, 21 Dec 2026 22:33:06 GMT",
-    "captured_at": "2026-12-22T05:07:16.267975+00:00"
-  },
-  {
-    "id": "9f0b72283f0c",
+    "id": "5736bc6c0737",
     "query": "(\"Ole Miss\" OR \"Rebels\") (\"On3\" OR \"247Sports\" OR \"Rivals\" OR \"Crystal Ball\" OR \"RPM\") football",
     "platform_source": "On3",
-    "title": "Ole Miss, LSU, Oregon all have visits planned with top-30 prospect Geraci Carson - On3",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWhVNTNOTnZZLUdVR2E3T2dtMXRrcTYzNDRXVnA2SzhwNkIteThCemlYSkcyOHpsekJrOXo0SXoxQmxndlhtOGFjV1dmMU5HNC1QWG9YOVNvSnNBT2U0dV9DLWdlZE5xUGRTcjM3SlhZVWIxZDZJNF9ULUhjbmJtX29aRWFLeHM3RHluYW5jY0VHVFgweDl0ZnFabFBkTHBOTXdINmlTQQ?oc=5",
-    "published": "Sat, 19 Dec 2026 17:13:23 GMT",
-    "captured_at": "2026-12-22T05:07:16.267983+00:00"
+    "title": "How the Protect College Sports Act will impact 2027 roster spending: 'Push all your chips in' - On3",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTGkzU0pfeHNBbjM0Qk5LXy1LWjNxeWdPMDJfNTJuM0dQN1BYbFBRMy1SeXVTVU5PNm82YTRkNkx6dS01XzgxTm50MnhFTmhRam8yOEtHczhya09HMnJEVHo2Q2IwRTVsRzY3OWhSQktJZlpoNUFsZU0xTnE0QmctcTNaMEJId19NWjdfZm16N09ibzktVjJ5SGFhaXJKb3I4OE9ScnpDNzk3SkFzREtkVzhqaWVseXAxZXN6a2dtdlRtMXN5aFNQOUZfWTNZUkNWNHpTUw?oc=5",
+    "published": "Sun, 20 Dec 2026 20:22:20 GMT",
+    "captured_at": "2026-12-22T15:30:47.809345+00:00"
   },
   {
-    "id": "d24f52be084f",
-    "query": "(\"Ole Miss\" OR \"Rebels\") (\"transfer portal\" OR \"committed\" OR \"decommitted\" OR \"NFL Draft\") football",
-    "platform_source": "Big Rapids Pioneer",
-    "title": "Wyatt Bower enters the transfer portal - Big Rapids Pioneer",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHVROFFzNzduY0lJYWZLM29TOEhzT1E0ZFVUVUMtc0w2TGpVNUgxeWxmRWtfWnFJZDdrdDNvd1d1WmVNeHp0UWRkOWRZaDFkQjZvcGpkc0pJZVJnOGxSQlR5b2k2eWt5UzVFdmRYcUo1c25BMGVmMVd5eXJPRGxiQ05Pd3RYcThBYlRjVWJoOWtKcFhBRjJF?oc=5",
-    "published": "Tue, 22 Dec 2026 00:33:50 GMT",
-    "captured_at": "2026-12-22T05:07:16.651483+00:00"
-  },
-  {
-    "id": "aa6f7bfe2084",
+    "id": "868ffe142f0b",
     "query": "(\"Ole Miss\" OR \"Rebels\") (\"transfer portal\" OR \"committed\" OR \"decommitted\" OR \"NFL Draft\") football",
     "platform_source": "Sports Illustrated",
-    "title": "Why Terez Davis and Caleb Odom Re-Signed with Ole Miss for 2027 - Sports Illustrated",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONHNFWDdwUXBJTkduaE1rUjhtckhyTG0zWUhHOENWeDFCUlktM1FCRXE3NXR2QmdZTm5WMmRCaUwxdGsyNzZueXVjQ0VteW1IX2lZWFBLTW8yRkI4Y0p3UTRhc09NRWRsNXRwWFBna19NSDlLazNGNWVIdUhwY3A3UkxDM2RwWFREMkgtQkJnQk1RTk1QVW5LcEVDaVUxMENGelAxa3Y5bTdRZXM?oc=5",
-    "published": "Mon, 21 Dec 2026 17:15:30 GMT",
-    "captured_at": "2026-12-22T05:07:16.651497+00:00"
+    "title": "USC's Waymond Jordan Explains Deeper Meaning Behind Playing in Bowl Game - Sports Illustrated",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR19hUC1GZmRrOE1KaV9uajRkTTBpSDhELS1NbXZhTXFTNjRKVWltOTVaeEdyUkdMSWd3SEdldjJndTFOSHh4TzdMZjVVeXZ6UGdOTWNiOXp6c2lWaWZCc0Y1LU1Zb0lDTk1abkw0cTdtekUwSVhOaC1acy1RbjhoQ1RDbmN1RDlOR29ycFRUNEdweWdnaW12R08tNkRhdFUyMkdlbTJ6c0kyUEJh?oc=5",
+    "published": "Tue, 22 Dec 2026 14:04:32 GMT",
+    "captured_at": "2026-12-22T15:30:48.154645+00:00"
   },
   {
-    "id": "48447d61f122",
+    "id": "6fdf5b771876",
     "query": "(\"Ole Miss\" OR \"Rebels\") (\"transfer portal\" OR \"committed\" OR \"decommitted\" OR \"NFL Draft\") football",
-    "platform_source": "Sports Illustrated",
-    "title": "Two Positions and Targets Florida Gators Need to Key in On in Transfer Portal - Sports Illustrated",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYlQ4cmg1WjFVYXNwYkZxTzI3T1d4andPZFV4UGxpYmMzeFFtUHhWUWN4WDJXU08wdmJDTjZtNXZWX0RFR3U4WWhxRDlzUC1iLUxVdHVMak1RN2ZoSmxlcjBTNmtIS1RtS1pPY0ZjZHFnanlPM3B1NkxqNHlUYThOT3ZVTzJ6M0drN2UyV1Y2Q2lXZk9OZDlqdUE1RTB1TW9HME95WUdfcEl6VmFoZkU1aFh5b21qYi1XN0xQR3p3?oc=5",
-    "published": "Tue, 22 Dec 2026 00:30:00 GMT",
-    "captured_at": "2026-12-22T05:07:16.651512+00:00"
+    "platform_source": "Hattiesburg American",
+    "title": "What Pete Golding said about Ole Miss' QB portal search, Deuce Knight's status for 2027 - Hattiesburg American",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTndVLXVxR2UtYXFEcllLSHVuc0VMWU9WblYtbC1uRXpGYjRHdWF6bktJbTJaQUlXQzVHUWZJeUdQbWlzaXNOTlpmSmJxVXh6eWpSLUpRelhITmZkSGZDRWdQUkRCemx3TlFodHFkNzhyLVNaOWp3U2lTMUxCSEFtSERVS2lHOWhaaGg4c0RKNXJXXzlzOWVUUVhSV3pWR0hPWFEwbnhiS0JkZ29HdWhpYVJUTjd1LUZoQVRxMTM3T3lHOEEzTTEtcUFnTWw5UVEycTdjMnUwR0RMeXEyVS1WTV9XNi13WHRZ?oc=5",
+    "published": "Mon, 21 Dec 2026 10:01:00 GMT",
+    "captured_at": "2026-12-22T15:30:48.154666+00:00"
   }
 ]

@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 21, 2026 (11:07 PM CST)*  
+*Last Updated: December 22, 2026 (09:30 AM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -11,7 +11,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Rebuilding staff culture, accountability, and multi-tempo tactical execution |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | On campus running Las Vegas Bowl prep; secured Perkins & Purchase retentions |
-| Offensive Coordinator | G.J. Kinne | Impending Announcement | `[HIGH-CONFIDENCE INSIDER]` | Texas State HC; nation's No. 2 total offense; announcement timed post-Texas State bowl game |
+| Offensive Coordinator | G.J. Kinne | Impending Announcement | `[HIGH-CONFIDENCE INSIDER]` | Texas State HC; nation's No. 2 total offense; announcement timed following bowl game |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as Co-OC / QBs coach under Lane Kiffin |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Gameplanning and calling plays vs. USC; transitions to Baylor HC post-game |
 | Senior Defensive Analyst | Jeremy Pruitt | Finalizing Onboarding | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford; completing institutional and compliance onboarding protocols |
@@ -19,9 +19,9 @@
 | Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join defensive staff coaching safeties |
 | Defensive Backs Coach | Wes Neighbors | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating external opportunities; targeted by Mississippi State |
 | Defensive Assistant | Marcus Watson | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating potential external lateral moves |
-| Senior Offensive Analyst | Todd Cooley | Departing Staff | `[HIGH-CONFIDENCE INSIDER]` | Exiting staff as Golding streamlines play-calling operations |
+| Senior Offensive Analyst | Todd Cooley | Departing Staff | `[CONFIRMED]` | Exiting staff as Golding streamlines play-calling operations |
 | Associate HC / LBs Coach | Ron Roberts | Under Review | `[RUMOR / MESSAGE BOARD CHATTER]` | Associate HC / linebackers designation evaluated on defensive staff |
-| President of Football Ops / GM | Austin Thomas | Active (Monitoring UNC) | `[CONFIRMED]` | Enforcing collective cap discipline; vetted in external search for North Carolina GM role under Belichick |
+| President of Football Ops / GM | Austin Thomas | Active | `[CONFIRMED]` | Enforcing collective cap discipline; vetted in external search for North Carolina GM role under Belichick |
 
 ---
 
@@ -43,9 +43,9 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Brad Jackson | QB (Texas State) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Primary dual-threat transfer target linked directly to incoming OC G.J. Kinne |
 | Kingston Lopa | DB (Oregon) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | 6'5", 210 lb DB in portal; direct schematic tie to DC Tosh Lupoi |
-| Jayden Wayne | EDGE (Cal) | Preliminary Evaluation | `[RUMOR / MESSAGE BOARD CHATTER]` | Cal EDGE intended entrant with 55 tackles, 3 sacks; evaluated for rotational depth |
 | Veteran Portal QB (TBD) | Critical Priority Target | `[CONFIRMED]` | Golding verified Ole Miss will add an experienced QB in January window to compete with Knight |
 | Transfer Offensive Tackles (TBD) | Critical Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Ole Miss seeking 1–2 starting offensive tackles after Howes exit |
+| Jayden Wayne | EDGE (Cal) | Preliminary Evaluation | `[RUMOR / MESSAGE BOARD CHATTER]` | Cal EDGE intended entrant with 55 tackles, 3 sacks; evaluated for rotational depth |
 | Portal Running Back (TBD) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Adding rotational depth behind Lacy & Lindsey |
 | Jayvan Boggs | WR (Florida State) | Monitoring / Interest | `[RUMOR / MESSAGE BOARD CHATTER]` | Scouting board interest following portal announcement |
 
@@ -77,10 +77,11 @@
 
 ## 4. High School Recruiting (2027 & 2028 Cycles)
 
-* **2027 WR Jayce Halasz:** `[HIGH-CONFIDENCE INSIDER]`. 4-star WR narrowing down top finalists and setting up official visits for the January window; high-priority perimeter target.
-* **2027 Prospect Geraci Carson:** `[HIGH-CONFIDENCE INSIDER]`. Top-30 national recruit has upcoming official visits locked in with Ole Miss, LSU, and Oregon.
 * **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to 55-54 comeback victory (rallying from 17 down) with 200+ all-purpose yards and 2 TDs for school's first-ever Texas state championship; early enrollee arriving Jan. 2027.
 * **2027 QB Keegan Croucher:** `[CONFIRMED]`. Solidified signing with Ole Miss; enrolling January 2027 to compete in QB room despite Joe Judge's exit to LSU.
+* **2027 Prep Recruiting Blitz:** `[CONFIRMED]`. Ole Miss staff deployed to the Mississippi Coast on Dec. 22 to scout regional underclassmen and lock down priority local talent.
+* **2027 WR Jayce Halasz:** `[HIGH-CONFIDENCE INSIDER]`. 4-star WR narrowing down top finalists and setting up official visits for the January window; high-priority perimeter target.
+* **2027 Prospect Geraci Carson:** `[HIGH-CONFIDENCE INSIDER]`. Top-30 national recruit has upcoming official visits locked in with Ole Miss, LSU, and Oregon.
 * **2027 5-Star DL Asher Ghioto:** `[CONFIRMED]`. Named Ole Miss a primary contender following in-depth talks with Tosh Lupoi and Randall Joyner.
 * **2027 4-Star TE Rahzario Edwards:** `[HIGH-CONFIDENCE INSIDER]`. Targeted as dynamic flex tight end fit for Ole Miss scheme.
 * **2027 Prep Offer (HHS Patriots):** `[CONFIRMED]`. Official Ole Miss scholarship offer extended to prep standout at `@hhspatsfootball` on Dec. 19.
