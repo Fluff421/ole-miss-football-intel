@@ -128,10 +128,21 @@ Return a JSON object with exactly two keys:
     last_err = None
     result = None
 
-    model_name = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
+    primary_model = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
+    fallback_raw = os.environ.get("GEMINI_FALLBACK_MODELS", "gemini-3.6-flash,gemini-3.5-flash-lite")
+    fallback_models = [m.strip() for m in fallback_raw.split(",") if m.strip() and m.strip() != primary_model]
+    # Try primary on attempts 1-2, then cycle through verified fallback models on retries
+    model_schedule = [primary_model, primary_model] + fallback_models
+    if not model_schedule:
+        model_schedule = [primary_model]
+
+    retryable_tokens = ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "DEADLINE_EXCEEDED", "TIMEOUT")
+    fallback_index = 0
 
     for attempt in range(1, max_attempts + 1):
+        model_name = model_schedule[min(fallback_index, len(model_schedule) - 1)]
         try:
+            print(f"Attempt {attempt}/{max_attempts} using model: {model_name}")
             response = client.models.generate_content(
                 model=model_name,
                 contents=prompt,
@@ -153,10 +164,17 @@ Return a JSON object with exactly two keys:
                 raise RuntimeError(f"Gemini JSON missing required key(s): {missing}")
 
             result = parsed
+            print(f"Succeeded on attempt {attempt}/{max_attempts} using model: {model_name}")
             break
         except Exception as e:
             last_err = e
-            print(f"Attempt {attempt}/{max_attempts} failed: {type(e).__name__}: {e}")
+            err_text = f"{type(e).__name__}: {e}"
+            print(f"Attempt {attempt}/{max_attempts} failed ({model_name}): {err_text}")
+            if any(tok in err_text.upper() for tok in retryable_tokens) and fallback_models:
+                # Immediately advance past primary on 503/429/timeout spikes
+                fallback_index = max(fallback_index + 1, 2)
+            else:
+                fallback_index += 1
             if attempt < max_attempts:
                 sleep_for = backoff_seconds[attempt - 1]
                 print(f"Retrying in {sleep_for}s...")
