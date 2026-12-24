@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 23, 2026 (10:31 PM CST)*  
+*Last Updated: December 24, 2026 (12:04 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -11,17 +11,17 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Rebuilding staff accountability, multi-tempo offense, and strict anti-opt-out culture |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl prep; secured Ferrelli, Perkins & Purchase retentions |
-| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[CONFIRMED]` | G.J. Kinne extended at Texas State; Kevin Decker (ODU), Mack Leftwich (Texas Tech), Rob Ezell on Hot Board 6.0 |
+| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[CONFIRMED]` | G.J. Kinne extended at Texas State; Kevin Decker (ODU), Mack Leftwich (Texas Tech), Rob Ezell & G5 HCs on board |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as co-OC/QBs coach |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Gameplanning and calling plays vs. USC; transitions to Baylor post-game |
-| Senior Defensive Analyst | Jeremy Pruitt | In Negotiations / LSU Target | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford in analyst capacity; navigating NCAA show-cause status |
+| Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford in analyst capacity; assisting defensive bowl prep |
 | Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Slated to be retained on 2027 defensive staff under Lupoi |
 | Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join defensive staff coaching safeties |
 | Defensive Backs Coach | Wes Neighbors | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating external opportunities; targeted by Mississippi State |
-| Defensive Assistant | Marcus Watson | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating potential external lateral moves |
+| Defensive Assistant | Marcus Watson | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating potential external lateral moves / MSU interest |
 | Senior Offensive Analyst | Todd Cooley | Departing Staff | `[CONFIRMED]` | Exiting staff as Golding streamlines play-calling operations |
 | Associate HC / LBs Coach | Ron Roberts | Under Review | `[RUMOR / MESSAGE BOARD CHATTER]` | Associate HC / linebackers designation evaluated on defensive staff |
-| President of Football Ops / GM | Austin Thomas | Departing to North Carolina | `[CONFIRMED]` | Finalizing deal as Senior Associate AD / Football GM at UNC under Bill Belichick |
+| President of Football Ops / GM | Austin Thomas | Departed to UNC | `[CONFIRMED]` | Finalized deal as Senior Associate AD / Football GM at UNC under Bill Belichick |
 | General Manager | **VACANT (2027)** | Active Search Initiated | `[CONFIRMED]` | Front-office search underway to replace Thomas ahead of $49M cap structure |
 
 ---
@@ -31,8 +31,8 @@
 ### Outgoing / Departures & Bowl Opt-Outs
 | Player | Pos | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| Jalan Chapman | OL | Transfer Intent / Left Team | `[CONFIRMED]` | Freshman OL dismissed from bowl prep after missing mandatory lifting sessions; entering portal Jan. 4 |
 | Connor Howes | OT | Transfer Intent / Left Team | `[CONFIRMED]` | 11 starts; contract talks stalled over excessive ask; entering portal Jan. 4; missing Las Vegas Bowl |
+| Jalan Chapman | OL | Transfer Intent / Left Team | `[CONFIRMED]` | Freshman OL dismissed from bowl prep after missing mandatory lifting sessions; entering portal Jan. 4 |
 | Traylon Ray | WR | Transfer Intent / Bowl Opt-Out | `[CONFIRMED]` | Rehabbing knee ahead of portal entry; sitting out Las Vegas Bowl |
 | Makhi Frazier | RB | Transfer Intent / Bowl Opt-Out | `[CONFIRMED]` | Announced Dec. 11; confirmed bowl opt-out by Golding |
 | Enoch Wangoy | OT | Departure / Bowl Opt-Out | `[CONFIRMED]` | Confirmed departure and bowl opt-out by Golding |
@@ -43,14 +43,14 @@
 | Position / Player | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- |
 | Kingston Lopa | DB (Oregon) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | 6'5", 210 lb DB entering portal; direct schematic tie to DC Tosh Lupoi |
+| Sam Leavitt | QB (LSU) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Predicted portal entrant to Ole Miss; evaluated to lead 2027 QB room |
 | Veteran Portal QB (TBD) | Critical Priority Target | `[CONFIRMED]` | Golding verified Ole Miss will add an experienced QB in January window to push/compete with Knight |
 | Transfer Offensive Tackles (TBD) | Critical Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Ole Miss seeking 1–2 starting offensive tackles after Howes exit |
-| Brad Jackson | QB (Texas State) | Evaluating Options | `[HIGH-CONFIDENCE INSIDER]` | Status clouded following G.J. Kinne's decision to sign Texas State extension |
-| Wyatt Bower | QB (Ferris State) | Board / Market Buzz | `[RUMOR / MESSAGE BOARD CHATTER]` | 27-0 DII Champion entering portal; evaluated for veteran depth |
 | Smith Orogbo | EDGE (Texas) | Preliminary Evaluation | `[HIGH-CONFIDENCE INSIDER]` | Texas edge defender intending to enter portal; scouting evaluation initiated |
 | Jayden Wayne | EDGE (Cal) | Preliminary Evaluation | `[RUMOR / MESSAGE BOARD CHATTER]` | Cal EDGE intended entrant with 55 tackles, 3 sacks; evaluated for rotational depth |
+| Brad Jackson | QB (Texas State) | Board / Monitoring | `[HIGH-CONFIDENCE INSIDER]` | Status clouded following G.J. Kinne's decision to sign Texas State extension |
+| Wyatt Bower | QB (Ferris State) | Board / Market Buzz | `[RUMOR / MESSAGE BOARD CHATTER]` | 27-0 DII Champion entering portal; evaluated for veteran depth |
 | Portal Running Back (TBD) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Adding rotational depth behind Lacy & Lindsey |
-| Jayvan Boggs | WR (Florida State) | Monitoring / Interest | `[RUMOR / MESSAGE BOARD CHATTER]` | Scouting board interest following portal announcement |
 
 ---
 
@@ -85,11 +85,11 @@
 * **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to Texas 4A-DII State Championship (55-54 comeback from 17 down) with 200+ yards and 2 TDs; enrolling January 2027.
 * **2027 WR Jordan Coleman:** `[CONFIRMED]`. Catholic High School sophomore (`@JordanC_17`) extended an official scholarship offer by Frank Wilson on Dec. 23.
 * **2027 CB Taelyn Mayo:** `[CONFIRMED]`. 6'4" standout corner from Lewisville (TX) named Parker University MVP; reaffirms early arrival for January 2027.
-* **2027 QB Keegan Croucher:** `[CONFIRMED]`. Solidified signing with Ole Miss; enrolling January 2027 to develop in QB room despite Joe Judge's exit to LSU.
+* **2027 QB Keegan Croucher:** `[CONFIRMED]`. Solidified signing with Ole Miss (`#77 Keegan Croucher`, 6-4/205); enrolling January 2027 to develop in QB room despite Joe Judge's exit to LSU.
 * **2027 Prep Recruiting Blitz:** `[CONFIRMED]`. Ole Miss staff deployed to the Mississippi Coast scouting regional underclassmen and securing local talent.
-* **2027 WR Jayce Halasz:** `[HIGH-CONFIDENCE INSIDER]`. 4-star WR narrowing down top finalists and setting up official visits for January window.
-* **2027 Prospect Geraci Carson:** `[HIGH-CONFIDENCE INSIDER]`. Top-30 national recruit has official visits locked in with Ole Miss, LSU, and Oregon.
+* **2028 RB Noble Williams:** `[HIGH-CONFIDENCE INSIDER]`. Elite tailback narrowed list to 8 finalists with Ole Miss actively contending alongside LSU, Texas, Notre Dame, and Ohio State.
 * **2027 5-Star DL Asher Ghioto:** `[CONFIRMED]`. Named Ole Miss a primary contender following in-depth talks with Tosh Lupoi and Randall Joyner.
+* **2027 Prospect Geraci Carson:** `[HIGH-CONFIDENCE INSIDER]`. Top-30 national recruit has official visits locked in with Ole Miss, LSU, and Oregon.
 * **2027 4-Star TE Rahzario Edwards:** `[HIGH-CONFIDENCE INSIDER]`. Targeted as dynamic flex tight end fit for Ole Miss scheme.
 * **2027 WR Curtis McAllister:** `[HIGH-CONFIDENCE INSIDER]`. High-priority battle against LSU for son of Ole Miss legend Deuce McAllister; 19 TDs as junior.
 * **2028 TE Bennett Conyers:** `[HIGH-CONFIDENCE INSIDER]`. Ole Miss trending as frontrunner for an early decision.
