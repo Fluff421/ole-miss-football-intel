@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 24, 2026 (12:04 PM CST)*  
+*Last Updated: December 24, 2026 (03:00 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -10,8 +10,8 @@
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Rebuilding staff accountability, multi-tempo offense, and strict anti-opt-out culture |
-| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl prep; secured Ferrelli, Perkins & Purchase retentions |
-| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[CONFIRMED]` | G.J. Kinne extended at Texas State; Kevin Decker (ODU), Mack Leftwich (Texas Tech), Rob Ezell & G5 HCs on board |
+| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl prep; chose OM over LSU; secured Ferrelli, Perkins & Purchase retentions |
+| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | Board narrowed to G.J. Kinne (Texas State), Neal Brown, Kevin Decker (ODU), Mack Leftwich (Texas Tech) |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as co-OC/QBs coach |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Gameplanning and calling plays vs. USC; transitions to Baylor post-game |
 | Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford in analyst capacity; assisting defensive bowl prep |
@@ -43,6 +43,7 @@
 | Position / Player | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- |
 | Kingston Lopa | DB (Oregon) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | 6'5", 210 lb DB entering portal; direct schematic tie to DC Tosh Lupoi |
+| Jhase Thomas | DB (LSU) | Portal Target | `[HIGH-CONFIDENCE INSIDER]` | Redshirt freshman DB (37 tackles, 2.5 TFLs) entering portal; evaluated for secondary room |
 | Sam Leavitt | QB (LSU) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Predicted portal entrant to Ole Miss; evaluated to lead 2027 QB room |
 | Veteran Portal QB (TBD) | Critical Priority Target | `[CONFIRMED]` | Golding verified Ole Miss will add an experienced QB in January window to push/compete with Knight |
 | Transfer Offensive Tackles (TBD) | Critical Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Ole Miss seeking 1–2 starting offensive tackles after Howes exit |
