@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 25, 2026 (09:25 AM CST)*  
+*Last Updated: December 25, 2026 (03:03 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -9,20 +9,20 @@
 
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
-| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Rebuilding staff accountability, multi-tempo offense, and strict anti-opt-out culture |
-| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl prep; chose OM over LSU; secured Ferrelli, Perkins & Purchase retentions |
-| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | G.J. Kinne extended at Texas State; board narrowed to Neal Brown, Kevin Decker, and Mack Leftwich |
+| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Enforcing strict anti-opt-out culture, accountability, and multi-tempo offensive identity |
+| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Directing Las Vegas Bowl defensive prep; secured Perkins, Purchase & Ferrelli retentions |
+| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | Search reset post-G.J. Kinne Texas State extension; board includes Neal Brown, Kevin Decker, Mack Leftwich |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as co-OC/QBs coach |
-| Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Gameplanning and calling plays vs. USC; transitions to Baylor post-game |
-| Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford in analyst capacity; assisting defensive bowl prep |
-| Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Slated to be retained on 2027 defensive staff under Lupoi |
-| Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join defensive staff coaching safeties |
-| Defensive Backs Coach | Wes Neighbors | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating external opportunities; targeted by Mississippi State |
-| Defensive Assistant | Marcus Watson | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating potential external lateral moves / MSU interest |
-| Senior Offensive Analyst | Todd Cooley | Departing Staff | `[CONFIRMED]` | Exiting staff as Golding streamlines play-calling operations |
+| Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Gameplanning and calling plays vs. USC; transitions to Baylor post-bowl |
+| Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford assisting defensive bowl gameplanning; LSU interest rebuffed |
+| Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Retained on defensive staff to lead boundary and field cornerbacks under Lupoi |
+| Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join staff coaching safeties |
+| Defensive Backs Coach | Wes Neighbors | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Targeted by Mississippi State for secondary role |
+| Defensive Assistant | Marcus Watson | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating lateral options / Mississippi State interest |
+| Senior Offensive Analyst | Todd Cooley | Departing Staff | `[CONFIRMED]` | Departing staff as Golding eliminates multi-voice offensive coordination |
 | Associate HC / LBs Coach | Ron Roberts | Under Review | `[RUMOR / MESSAGE BOARD CHATTER]` | Associate HC / linebackers designation evaluated on defensive staff |
 | President of Football Ops / GM | Austin Thomas | Departed to UNC | `[CONFIRMED]` | Finalized deal as Senior Associate AD / Football GM at UNC under Bill Belichick |
-| General Manager | **VACANT (2027)** | Active Search Initiated | `[CONFIRMED]` | Front-office search underway to replace Thomas ahead of $49M cap structure |
+| General Manager | **VACANT (2027)** | Active Search Initiated | `[CONFIRMED]` | Active front-office search underway to oversee personnel and $49M cap model |
 
 ---
 
@@ -32,7 +32,7 @@
 | Player | Pos | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | Connor Howes | OT | Transfer Intent / Left Team | `[CONFIRMED]` | 11 starts; contract talks stalled over excessive ask; entering portal Jan. 4; missing Las Vegas Bowl |
-| Jalan Chapman | OL | Transfer Intent / Left Team | `[CONFIRMED]` | Freshman OL dismissed from bowl prep after missing mandatory lifting sessions; entering portal Jan. 4 |
+| Jalan Chapman | OL | Transfer Intent / Dismissed | `[CONFIRMED]` | Freshman OL dismissed from bowl prep after missing mandatory lifting sessions; entering portal Jan. 4 |
 | Traylon Ray | WR | Transfer Intent / Bowl Opt-Out | `[CONFIRMED]` | Rehabbing knee ahead of portal entry; sitting out Las Vegas Bowl |
 | Makhi Frazier | RB | Transfer Intent / Bowl Opt-Out | `[CONFIRMED]` | Announced Dec. 11; confirmed bowl opt-out by Golding |
 | Enoch Wangoy | OT | Departure / Bowl Opt-Out | `[CONFIRMED]` | Confirmed departure and bowl opt-out by Golding |
@@ -43,11 +43,11 @@
 | Position / Player | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- |
 | Kingston Lopa | DB (Oregon) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | 6'5", 210 lb DB entering portal; direct schematic tie to DC Tosh Lupoi |
-| Xavier Atkins | LB (Auburn) | High Priority Target | `[RUMOR / MESSAGE BOARD CHATTER]` | 2025 1st-Team All-SEC LB (84 tackles, 17 TFLs, 9 sacks); linked to Ole Miss portal board |
-| Sam Leavitt | QB (LSU) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Predicted portal entrant to Ole Miss by The Athletic; evaluated for 2027 veteran QB role |
-| Jhase Thomas | DB (LSU) | Portal Target | `[HIGH-CONFIDENCE INSIDER]` | Redshirt freshman DB (37 tackles, 2.5 TFLs) entering portal; evaluated for secondary room |
 | Veteran Portal QB (TBD) | Critical Priority Target | `[CONFIRMED]` | Golding verified Ole Miss will add an experienced QB in January window to push/compete with Knight |
 | Transfer Offensive Tackles (TBD) | Critical Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Ole Miss seeking 1–2 starting offensive tackles after Howes exit |
+| Xavier Atkins | LB (Auburn) | High Priority Target | `[RUMOR / MESSAGE BOARD CHATTER]` | 2025 1st-Team All-SEC LB (84 tackles, 17 TFLs, 9 sacks); linked to Ole Miss portal board |
+| Sam Leavitt | QB (LSU) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Monitored as potential high-profile entrant into January portal window |
+| Jhase Thomas | DB (LSU) | Portal Target | `[HIGH-CONFIDENCE INSIDER]` | Redshirt freshman DB (37 tackles, 2.5 TFLs) entering portal; evaluated for secondary room |
 | Smith Orogbo | EDGE (Texas) | Preliminary Evaluation | `[HIGH-CONFIDENCE INSIDER]` | Texas edge defender intending to enter portal; scouting evaluation initiated |
 | Jayden Wayne | EDGE (Cal) | Preliminary Evaluation | `[RUMOR / MESSAGE BOARD CHATTER]` | Cal EDGE intended entrant with 55 tackles, 3 sacks; evaluated for rotational depth |
 | Wyatt Bower | QB (Ferris State) | Board / Market Buzz | `[RUMOR / MESSAGE BOARD CHATTER]` | 27-0 DII Champion entering portal; evaluated for veteran depth |
@@ -77,7 +77,7 @@
 | JT Lindsey | RB | Returning | `[CONFIRMED]` | Primary returning tailback for 2027 offensive rotation |
 | Dorian Barney | DB | Returning | `[CONFIRMED]` | Re-signed to defensive secondary room |
 | Jamarious Brown | DT | Returning | `[CONFIRMED]` | Critical interior contributor retained |
-| Kewan Lacy | RB | Active NIL Retention | `[HIGH-CONFIDENCE INSIDER]` | Optimism growing on retention deal paired with injury rehab structure |
+| Kewan Lacy | RB | Active NIL Retention | `[HIGH-CONFIDENCE INSIDER]` | High optimism on retention deal paired with injury rehab structure |
 | Edwin Joseph | DB | Playing in Bowl (Rehab) | `[HIGH-CONFIDENCE INSIDER]` | Rehabbing injury; intending to suit up in Las Vegas Bowl |
 
 ---
@@ -101,7 +101,7 @@
 
 ## 5. NIL, Collective & Institutional Leadership
 
-* **The Grove Collective Fiscal Prudence:** Walker Jones and the Collective maintained strict valuation ceilings, refusing to overpay on OT Connor Howes while funding extensions for key starters Terez Davis, Caleb Odom, Suntarine Perkins, Blake Purchase, and Luke Ferrelli.
-* **Las Vegas Bowl Commitment:** Keith Carter and Pete Golding reaffirmed absolute institutional commitment to playing the Las Vegas Bowl against No. 12 USC, publicly rebuking bowl opt-outs.
-* **SEC Uniform Player Agreement Integration:** Standardized SEC player contract guidelines being implemented ahead of $49M revenue cap models.
+* **The Grove Collective Fiscal Prudence:** Executive Director Walker Jones maintained firm roster valuation boundaries, letting OT Connor Howes exit while funding extensions for key foundational pieces (Terez Davis, Caleb Odom, Suntarine Perkins, Blake Purchase, and Luke Ferrelli).
+* **Las Vegas Bowl Commitment:** Keith Carter and Pete Golding reaffirmed absolute institutional commitment to playing the Las Vegas Bowl against No. 12 USC, maintaining a zero-tolerance policy for unexcused absences and establishing an anti-opt-out culture.
+* **SEC Uniform Player Agreement Integration:** Standardized SEC player contract guidelines being executed across the roster ahead of the $49M direct revenue-sharing cap.
 * **2027 SEC Schedule Ratified:** 9-game SEC schedule locked in featuring four opening home games (Eastern Illinois, Charlotte, Kentucky, Oregon State [grandfathered P4]), road tests at Arkansas, A&M, LSU, Tennessee, and permanent two-bye format.
