@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 24, 2026 (10:10 PM CST)*  
+*Last Updated: December 25, 2026 (09:25 AM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -11,7 +11,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Rebuilding staff accountability, multi-tempo offense, and strict anti-opt-out culture |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl prep; chose OM over LSU; secured Ferrelli, Perkins & Purchase retentions |
-| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | G.J. Kinne re-signed with Texas State; board narrowed to Neal Brown, Kevin Decker, and Mack Leftwich |
+| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | G.J. Kinne extended at Texas State; board narrowed to Neal Brown, Kevin Decker, and Mack Leftwich |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as co-OC/QBs coach |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Gameplanning and calling plays vs. USC; transitions to Baylor post-game |
 | Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford in analyst capacity; assisting defensive bowl prep |
@@ -43,6 +43,7 @@
 | Position / Player | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- |
 | Kingston Lopa | DB (Oregon) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | 6'5", 210 lb DB entering portal; direct schematic tie to DC Tosh Lupoi |
+| Xavier Atkins | LB (Auburn) | High Priority Target | `[RUMOR / MESSAGE BOARD CHATTER]` | 2025 1st-Team All-SEC LB (84 tackles, 17 TFLs, 9 sacks); linked to Ole Miss portal board |
 | Sam Leavitt | QB (LSU) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Predicted portal entrant to Ole Miss by The Athletic; evaluated for 2027 veteran QB role |
 | Jhase Thomas | DB (LSU) | Portal Target | `[HIGH-CONFIDENCE INSIDER]` | Redshirt freshman DB (37 tackles, 2.5 TFLs) entering portal; evaluated for secondary room |
 | Veteran Portal QB (TBD) | Critical Priority Target | `[CONFIRMED]` | Golding verified Ole Miss will add an experienced QB in January window to push/compete with Knight |
@@ -83,7 +84,7 @@
 
 ## 4. High School Recruiting (2027 & 2028 Cycles)
 
-* **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to Texas 4A-DII State Championship (55-54 comeback from 17 down) with 200+ yards and 2 TDs; enrolling January 2027.
+* **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to Texas 4A-DII State Championship with 200+ yards and 2 TDs; enrolling January 2027.
 * **2027 WR Jordan Coleman:** `[CONFIRMED]`. Catholic High School sophomore (`@JordanC_17`) extended an official scholarship offer by Frank Wilson on Dec. 23.
 * **2027 CB Taelyn Mayo:** `[CONFIRMED]`. 6'4" standout corner from Lewisville (TX) named Parker University MVP; reaffirms early arrival for January 2027.
 * **2027 QB Keegan Croucher:** `[CONFIRMED]`. Solidified signing with Ole Miss (`#77 Keegan Croucher`, 6-4/205); enrolling January 2027 to develop in QB room despite Joe Judge's exit to LSU.
