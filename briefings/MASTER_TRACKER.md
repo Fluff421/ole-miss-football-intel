@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 25, 2026 (03:03 PM CST)*  
+*Last Updated: December 25, 2026 (10:08 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
