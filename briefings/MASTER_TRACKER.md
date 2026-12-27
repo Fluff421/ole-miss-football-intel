@@ -1,7 +1,7 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 26, 2026 (09:51 PM CST)*  
-*Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
+*Last Updated: December 27, 2026 (04:55 AM CST)*  
+*Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | [ESPN Link](https://news.google.com/rss/articles/CBMiakFVX3lxTFB0QzJjdnZRQ2RkQm1vWlJjTDdoblJ1MDY0bm4tcVVzYWFuRzZjdUZUSFdOUXRzMXM0ZmxhQ2JPTmhJeU4tYUV6RF8xNVlPdEFGbmJoVWZWenVMUHdadkVIeFVMSmNGYjNVV2c?oc=5))*
 
 ---
 
@@ -93,7 +93,7 @@
 * **2027 5-Star DL Asher Ghioto:** `[CONFIRMED]`. Named Ole Miss a primary contender following in-depth talks with Tosh Lupoi and Randall Joyner.
 * **2028 RB Noble Williams:** `[HIGH-CONFIDENCE INSIDER]`. Elite tailback narrowed list to 8 finalists with Ole Miss actively contending alongside LSU, Texas, Notre Dame, and Ohio State.
 * **2027 Prospect Geraci Carson:** `[HIGH-CONFIDENCE INSIDER]`. Top-30 national recruit has official visits locked in with Ole Miss, LSU, and Oregon.
-* **2027 4-Star TE Rahzario Edwards:** `[HIGH-CONFIDENCE INSIDER]`. Targeted as dynamic flex tight end fit for Ole Miss scheme.
+* **2027 4-Star Rahzario Edwards:** `[HIGH-CONFIDENCE INSIDER]`. Targeted as dynamic flex tight end fit for Ole Miss scheme.
 * **2027 WR Curtis McAllister:** `[HIGH-CONFIDENCE INSIDER]`. High-priority battle against LSU for son of Ole Miss legend Deuce McAllister; 19 TDs as junior.
 * **2028 TE Bennett Conyers:** `[HIGH-CONFIDENCE INSIDER]`. Ole Miss trending as frontrunner for an early decision.
 * **2028 QB Chandler Dyson:** `[HIGH-CONFIDENCE INSIDER]`. Priority underclassman quarterback target from Warner Robins, GA.
