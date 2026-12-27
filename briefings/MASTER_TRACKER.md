@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 27, 2026 (11:43 AM CST)*  
+*Last Updated: December 27, 2026 (05:27 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | [ESPN Link](https://news.google.com/rss/articles/CBMiakFVX3lxTFB0QzJjdnZRQ2RkQm1vWlJjTDdoblJ1MDY0bm4tcVVzYWFuRzZjdUZUSFdOUXRzMXM0ZmxhQ2JPTmhJeU4tYUV6RF8xNVlPdEFGbmJoVWZWenVMUHdadkVIeFVMSmNGYjNVV2c?oc=5))*
 
 ---
@@ -10,20 +10,19 @@
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Establishing strict zero-tolerance accountability, anti-opt-out culture, and single-caller offensive model |
+| President of Football Ops / GM | Austin Thomas | Staying / Promoted Dec. 27 | `[CONFIRMED]` | Rejected UNC GM offer; promoted to Senior Associate AD / GM staying in Oxford |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl defensive prep; locked down Perkins, Purchase, and Ferrelli extensions |
-| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | Board focused on GJ Kinne, Neal Brown, Kevin Decker, Keppel, Mack Leftwich, Seth Doege, and Cam Aiken; budget exceeds $2.5M |
-| QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as co-OC/QBs coach |
+| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | Target list features G.J. Kinne, Neal Brown, Kevin Decker, Keppel, Mack Leftwich, Seth Doege, Cam Aiken |
+| QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed Dec. 27 to LSU as co-OC/QBs coach |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | In Oxford gameplanning and calling plays vs. USC; transitions to Baylor post-bowl |
-| Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford assisting Lupoi/Golding; LSU/Kiffin pursuing for DC role despite show-cause hurdles |
+| Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford assisting Lupoi/Golding; retained as off-field analyst |
 | Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Retained on staff to coach boundary and field cornerbacks under Lupoi |
 | Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join staff coaching safeties |
 | Defensive Backs Coach | Wes Neighbors | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Targeted by Mississippi State for secondary role |
 | Defensive Assistant | Marcus Watson | Exploring Options | `[HIGH-CONFIDENCE INSIDER]` | Evaluating lateral opportunities; interest from Mississippi State |
 | Senior Offensive Analyst | Todd Cooley | Departing Staff | `[CONFIRMED]` | Departing staff as Golding eliminates multi-voice offensive coordination |
 | Associate HC / LBs Coach | Ron Roberts | Under Review | `[RUMOR / MESSAGE BOARD CHATTER]` | Associate HC / linebackers designation evaluated on defensive staff |
-| President of Football Ops / GM | Austin Thomas | Departed to UNC | `[CONFIRMED]` | Finalizing deal as Senior Associate AD / Football GM at UNC under Bill Belichick |
 | Director of Personnel | Jake Sugarman | Departed to WMU | `[CONFIRMED]` | Hired Dec. 26 as General Manager at Western Michigan under Brian Kelly |
-| General Manager | **VACANT (2027)** | Active Search Initiated | `[CONFIRMED]` | Active front-office search underway to oversee personnel; former Ole Miss exec Alex Collins hired as Wake Forest GM |
 
 ---
 
@@ -105,6 +104,7 @@
 ## 5. NIL, Collective & Institutional Leadership
 
 * **The Grove Collective Valuation Discipline:** Walker Jones and executive leadership demonstrated firm fiscal parameters, rejecting Connor Howes' above-market financial ask while funding multi-year retention extensions for foundational pieces (Perkins, Purchase, Davis, Ferrelli, Curtis, and Odom).
+* **GM Retained:** Austin Thomas retained as GM and promoted to Senior Associate AD on Dec. 27, ensuring executive continuity for portal management.
 * **Coordinator Salary Allocation:** Institutional modeling confirms Ole Miss has cleared over $2.5M for the next offensive coordinator by streamlining the offensive staff payroll and shedding redundant play-calling consultant salaries.
 * **Culture & Postseason Accountability:** Keith Carter and Pete Golding enforced an uncompromised anti-opt-out culture for the Las Vegas Bowl vs. No. 12 USC, benching or dismissing non-compliant players and ensuring full roster integrity behind NFL-bound stars Will Echoles and Keaton Thomas.
 * **2027 Schedule Ratified:** 9-game SEC schedule finalized: Eastern Illinois, Charlotte, Kentucky, Oregon State (grandfathered P4 non-con), road trips at Arkansas, Texas A&M, LSU, Tennessee, and permanent two-bye configuration.
