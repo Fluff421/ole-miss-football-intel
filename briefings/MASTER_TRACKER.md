@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 27, 2026 (04:55 AM CST)*  
+*Last Updated: December 27, 2026 (11:43 AM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | [ESPN Link](https://news.google.com/rss/articles/CBMiakFVX3lxTFB0QzJjdnZRQ2RkQm1vWlJjTDdoblJ1MDY0bm4tcVVzYWFuRzZjdUZUSFdOUXRzMXM0ZmxhQ2JPTmhJeU4tYUV6RF8xNVlPdEFGbmJoVWZWenVMUHdadkVIeFVMSmNGYjNVV2c?oc=5))*
 
 ---
@@ -11,7 +11,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Establishing strict zero-tolerance accountability, anti-opt-out culture, and single-caller offensive model |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl defensive prep; locked down Perkins, Purchase, and Ferrelli extensions |
-| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | Board focused on Neal Brown, GJ Kinne, Kevin Decker, Mack Leftwich, Seth Doege, and Cam Aiken; budget exceeds $2.5M |
+| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | Board focused on GJ Kinne, Neal Brown, Kevin Decker, Keppel, Mack Leftwich, Seth Doege, and Cam Aiken; budget exceeds $2.5M |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as co-OC/QBs coach |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | In Oxford gameplanning and calling plays vs. USC; transitions to Baylor post-bowl |
 | Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford assisting Lupoi/Golding; LSU/Kiffin pursuing for DC role despite show-cause hurdles |
@@ -22,7 +22,7 @@
 | Senior Offensive Analyst | Todd Cooley | Departing Staff | `[CONFIRMED]` | Departing staff as Golding eliminates multi-voice offensive coordination |
 | Associate HC / LBs Coach | Ron Roberts | Under Review | `[RUMOR / MESSAGE BOARD CHATTER]` | Associate HC / linebackers designation evaluated on defensive staff |
 | President of Football Ops / GM | Austin Thomas | Departed to UNC | `[CONFIRMED]` | Finalizing deal as Senior Associate AD / Football GM at UNC under Bill Belichick |
-| Director of Personnel | Jake Sugarman | Departed to WMU | `[CONFIRMED]` | Hired as General Manager at Western Michigan |
+| Director of Personnel | Jake Sugarman | Departed to WMU | `[CONFIRMED]` | Hired Dec. 26 as General Manager at Western Michigan under Brian Kelly |
 | General Manager | **VACANT (2027)** | Active Search Initiated | `[CONFIRMED]` | Active front-office search underway to oversee personnel; former Ole Miss exec Alex Collins hired as Wake Forest GM |
 
 ---
@@ -60,6 +60,8 @@
 
 | Player | Pos | 2027 Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
+| Joe Koury | OL | Awarded Scholarship | `[CONFIRMED]` | Walk-on offensive lineman awarded full athletic scholarship Dec. 26 |
+| Matt Corral | QB | Retired from Football | `[CONFIRMED]` | Former Ole Miss star QB officially announced retirement at age 27 Dec. 26 |
 | Iverson McCoy | DB | Returning | `[CONFIRMED]` | Standout Tupelo freshman officially confirmed return for 2027 campaign |
 | Craig Tutt | DB/LB | Returning | `[CONFIRMED]` | Dynamic hybrid freshman officially confirmed returning for 2027 campaign |
 | Jayden Curtis | OL | Returning (Re-Signed) | `[CONFIRMED]` | Perkinston native officially re-signed for 2027; vital young offensive tackle anchor |
@@ -79,7 +81,7 @@
 | JT Lindsey | RB | Returning | `[CONFIRMED]` | Primary returning tailback for 2027 offensive rotation |
 | Dorian Barney | DB | Returning | `[CONFIRMED]` | Re-signed to defensive secondary room |
 | Jamarious Brown | DT | Returning | `[CONFIRMED]` | Critical interior contributor retained |
-| Kewan Lacy | RB | Active NIL Retention | `[HIGH-CONFIDENCE INSIDER]` | High optimism on retention deal; Ohio State aggressively pursuing |
+| Kewan Lacey | RB | Active NIL Retention | `[HIGH-CONFIDENCE INSIDER]` | High optimism on retention deal; Ohio State aggressively pursuing |
 | Edwin Joseph | DB | Playing in Bowl (Rehab) | `[HIGH-CONFIDENCE INSIDER]` | Rehabbing injury; intending to suit up in Las Vegas Bowl |
 
 ---
