@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 26, 2026 (05:19 PM CST)*  
+*Last Updated: December 26, 2026 (09:51 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV | ESPN)*
 
 ---
@@ -11,7 +11,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Establishing strict zero-tolerance accountability, anti-opt-out culture, and single-caller offensive model |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl defensive prep; locked down Perkins, Purchase, and Ferrelli extensions |
-| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | Board focused on Kevin Decker, Mack Leftwich, Neal Brown, Seth Doege, GJ Kinne, and Cam Aiken; budget exceeds $2.5M |
+| Offensive Coordinator | **VACANT (2027)** | Active Search Reset | `[HIGH-CONFIDENCE INSIDER]` | Board focused on Neal Brown, GJ Kinne, Kevin Decker, Mack Leftwich, Seth Doege, and Cam Aiken; budget exceeds $2.5M |
 | QBs Coach | **VACANT (2027)** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as co-OC/QBs coach |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | In Oxford gameplanning and calling plays vs. USC; transitions to Baylor post-bowl |
 | Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford assisting Lupoi/Golding; LSU/Kiffin pursuing for DC role despite show-cause hurdles |
@@ -23,7 +23,7 @@
 | Associate HC / LBs Coach | Ron Roberts | Under Review | `[RUMOR / MESSAGE BOARD CHATTER]` | Associate HC / linebackers designation evaluated on defensive staff |
 | President of Football Ops / GM | Austin Thomas | Departed to UNC | `[CONFIRMED]` | Finalizing deal as Senior Associate AD / Football GM at UNC under Bill Belichick |
 | Director of Personnel | Jake Sugarman | Departed to WMU | `[CONFIRMED]` | Hired as General Manager at Western Michigan |
-| General Manager | **VACANT (2027)** | Active Search Initiated | `[CONFIRMED]` | Active front-office search underway to oversee personnel and upcoming direct revenue-sharing cap |
+| General Manager | **VACANT (2027)** | Active Search Initiated | `[CONFIRMED]` | Active front-office search underway to oversee personnel; former Ole Miss exec Alex Collins hired as Wake Forest GM |
 
 ---
 
@@ -47,7 +47,7 @@
 | Veteran Portal QB (TBD) | Critical Priority Target | `[CONFIRMED]` | Golding verified Ole Miss will add an experienced QB in January window to push/compete with Knight |
 | Transfer Offensive Tackles (TBD) | Critical Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Ole Miss actively seeking 1–2 starting offensive tackles after Howes exit |
 | Xavier Atkins | LB (Auburn) | High Priority Target | `[RUMOR / MESSAGE BOARD CHATTER]` | 2025 1st-Team All-SEC LB (84 tackles, 17 TFLs, 9 sacks); linked to Ole Miss portal board |
-| Sam Leavitt | QB (LSU) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Monitored as potential high-profile entrant into January portal window |
+| Sam Leavitt | QB (LSU/ASU) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Monitored as potential high-profile entrant into January portal window |
 | Jhase Thomas | DB (LSU) | Portal Target | `[HIGH-CONFIDENCE INSIDER]` | Redshirt freshman DB (37 tackles, 2.5 TFLs) entering portal; evaluated for secondary room |
 | Smith Orogbo | EDGE (Texas) | Preliminary Evaluation | `[HIGH-CONFIDENCE INSIDER]` | Texas edge defender intending to enter portal; scouting evaluation initiated |
 | Jayden Wayne | EDGE (Cal) | Preliminary Evaluation | `[RUMOR / MESSAGE BOARD CHATTER]` | Cal EDGE intended entrant with 55 tackles, 3 sacks; evaluated for rotational depth |
@@ -71,6 +71,7 @@
 | Deuce Knight | QB | Returning (Year 2) | `[CONFIRMED]` | Under contract; 100% committed to Ole Miss; completely unaffected by Judge exit to LSU |
 | Will Echoles | DT | Playing in Bowl / Draft Watch | `[CONFIRMED]` | AP 2nd Team All-American; starting in Las Vegas Bowl vs. USC; 1st-round NFL draft grade |
 | Keaton Thomas | LB | Playing in Bowl / Draft Bound | `[CONFIRMED]` | Rehabbing knee for bowl; accepted NFL scouting all-star game invite |
+| Trinidad Chambliss | QB | Final Game vs. USC | `[CONFIRMED]` | Starting final collegiate game in Las Vegas Bowl (3,124 pass yds, 18 TDs) |
 | Lucas Carneiro | K | Playing in Bowl / Draft Bound | `[CONFIRMED]` | Accepted NFL scouting all-star game invite for 2027 draft cycle |
 | Jalyn Crawford | CB | Returning (Re-Signed) | `[CONFIRMED]` | SEC All-Freshman standout locked in for 2027 campaign |
 | Kane Mankins | OL | Returning | `[CONFIRMED]` | Returning interior offensive line starter |
