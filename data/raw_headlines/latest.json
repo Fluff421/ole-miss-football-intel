@@ -1,83 +1,416 @@
 [
   {
-    "id": "ca25f296826f",
+    "id": "17cb0d1400d1",
     "source": "On3 OM Spirit",
-    "headline": "The longer this search goes-Mike Locksley may be the new OC 19 650 5 minutes ago",
-    "url": "https://www.on3.com/boards/threads/the-longer-this-search-goes-mike-locksley-may-be-the-new-oc.9254433/",
+    "headline": "College Basketball Rankings: Coaches Poll Top 25 released after Week 8",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/college-basketball-rankings-coaches-poll-top-25-released-after-week-8/",
     "paywall_status": "Free",
-    "context_snippet": "The longer this search goes-Mike Locksley may be the new OC 19 650 5 minutes ago Note on ongoing OC search 23 243 5 minutes ago Deuce Knight 20 749 6 minutes ago",
-    "scraped_at": "2026-12-28T04:15:09.536826+00:00"
+    "context_snippet": "ON3 BASKETBALL On3 College Basketball Rankings: Coaches Poll Top 25 released after Week 8 Nick Kosko \u00b7 59m",
+    "scraped_at": "2026-12-28T18:26:29.373447+00:00"
   },
   {
-    "id": "b649a2484bcf",
+    "id": "285f0a3bcfef",
     "source": "On3 OM Spirit",
-    "headline": "Note on ongoing OC search 23 243 5 minutes ago",
-    "url": "https://www.on3.com/boards/threads/note-on-ongoing-oc-search.9254538/",
+    "headline": "Report: NCAA board extends 2027 transfer portal window through February 8",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/ncaa-board-extends-2027-transfer-portal-window-february-8/",
     "paywall_status": "Free",
-    "context_snippet": "The longer this search goes-Mike Locksley may be the new OC 19 650 5 minutes ago Note on ongoing OC search 23 243 5 minutes ago Deuce Knight 20 749 6 minutes ago",
-    "scraped_at": "2026-12-28T04:15:09.536842+00:00"
+    "context_snippet": "ON3 FOOTBALL On3 Report: NCAA board extends 2027 transfer portal window through February 8 Nick Schultz \u00b7 1h",
+    "scraped_at": "2026-12-28T18:26:29.373474+00:00"
   },
   {
-    "id": "1eddea05d2b0",
+    "id": "c95b176987d8",
     "source": "On3 OM Spirit",
-    "headline": "Deuce Knight 20 749 6 minutes ago",
-    "url": "https://www.on3.com/boards/threads/deuce-knight.9254499/",
+    "headline": "2026-27 SEC Basketball Champion Polymarket odds updated after Week 8",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/2026-27-sec-basketball-champion-polymarket-odds-updated-after-week-8/",
     "paywall_status": "Free",
-    "context_snippet": "The longer this search goes-Mike Locksley may be the new OC 19 650 5 minutes ago Note on ongoing OC search 23 243 5 minutes ago Deuce Knight 20 749 6 minutes ago",
-    "scraped_at": "2026-12-28T04:15:09.536858+00:00"
+    "context_snippet": "SPORTS PREDICTIONS On3 2026-27 SEC Basketball Champion Polymarket odds updated after Week 8 Nick Kosko \u00b7 3h",
+    "scraped_at": "2026-12-28T18:26:29.373501+00:00"
   },
   {
-    "id": "3bbfecfe3b5e",
+    "id": "0de59c167b16",
+    "source": "On3 OM Spirit",
+    "headline": "ToC LIVE: Ole Miss hires Mack Leftwich. What\u2019s Golding getting in his new OC?",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/toc-live-ole-miss-hires-mack-leftwich-whats-golding-getting-in-his-new-oc/",
+    "paywall_status": "Free",
+    "context_snippet": "OMSPIRIT ToC LIVE: Ole Miss hires Mack Leftwich. What\u2019s Golding getting in his new OC? Ben Garrett \u00b7 3h",
+    "scraped_at": "2026-12-28T18:26:29.373533+00:00"
+  },
+  {
+    "id": "6f7b27ba57c2",
+    "source": "On3 OM Spirit",
+    "headline": "Mack Leftwich checks a lot of boxes for Ole Miss as offensive coordinator",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/mack-leftwich-checks-a-lot-of-boxes-in-ole-miss-offensive-coordinator-search/",
+    "paywall_status": "Free",
+    "context_snippet": "OMSPIRIT FOOTBALL + Mack Leftwich checks a lot of boxes for Ole Miss as offensive coordinator Zach Berry \u00b7 3h",
+    "scraped_at": "2026-12-28T18:26:29.373559+00:00"
+  },
+  {
+    "id": "997d9b966123",
+    "source": "On3 OM Spirit",
+    "headline": "Ole Miss to hire Texas Tech OC Mack Leftwich as new offensive coordinator",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/ole-miss-to-hire-texas-tech-oc-mack-leftwich-as-new-offensive-coordinator/",
+    "paywall_status": "Free",
+    "context_snippet": "ON3 FOOTBALL On3 Ole Miss to hire Texas Tech OC Mack Leftwich as new offensive coordinator Nick Kosko \u00b7 4h",
+    "scraped_at": "2026-12-28T18:26:29.373584+00:00"
+  },
+  {
+    "id": "113f1df5586b",
+    "source": "On3 OM Spirit",
+    "headline": "What Mike Locksley could bring to Ole Miss' offensive staff",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/what-mike-locksley-could-bring-to-ole-miss-offensive-staff/",
+    "paywall_status": "Free",
+    "context_snippet": "OMSPIRIT FOOTBALL + What Mike Locksley could bring to Ole Miss' offensive staff Zach Berry \u00b7 5h",
+    "scraped_at": "2026-12-28T18:26:29.373608+00:00"
+  },
+  {
+    "id": "72f5207563e5",
+    "source": "On3 OM Spirit",
+    "headline": "Neil Mccready 32 1,891 2 minutes ago",
+    "url": "https://www.on3.com/boards/threads/neil-mccready.9254798/",
+    "paywall_status": "Free",
+    "context_snippet": "Neil Mccready 32 1,891 2 minutes ago On to Vegas, then new S/C coach 16 309 2 minutes ago Pete just text me 33 1,584 2 minutes ago",
+    "scraped_at": "2026-12-28T18:26:29.374102+00:00"
+  },
+  {
+    "id": "a7a460d1ad73",
+    "source": "On3 OM Spirit",
+    "headline": "On to Vegas, then new S/C coach 16 309 2 minutes ago",
+    "url": "https://www.on3.com/boards/threads/on-to-vegas-then-new-sc-coach.9255243/",
+    "paywall_status": "Free",
+    "context_snippet": "Neil Mccready 32 1,891 2 minutes ago On to Vegas, then new S/C coach 16 309 2 minutes ago Pete just text me 33 1,584 2 minutes ago",
+    "scraped_at": "2026-12-28T18:26:29.374123+00:00"
+  },
+  {
+    "id": "2443de8d405a",
+    "source": "On3 OM Spirit",
+    "headline": "Pete just text me 33 1,584 2 minutes ago",
+    "url": "https://www.on3.com/boards/threads/pete-just-text-me.9255077/",
+    "paywall_status": "Free",
+    "context_snippet": "Neil Mccready 32 1,891 2 minutes ago On to Vegas, then new S/C coach 16 309 2 minutes ago Pete just text me 33 1,584 2 minutes ago",
+    "scraped_at": "2026-12-28T18:26:29.374145+00:00"
+  },
+  {
+    "id": "ae7b1181bcc7",
     "source": "Red Cup Rebellion",
-    "headline": "An Ole Miss Rebels Community Red Cup Rebellion December 28, 2026",
-    "url": "https://www.redcuprebellion.com/",
+    "headline": "Ole Miss Football Transfer Portal Tracker",
+    "url": "https://www.redcuprebellion.com/ole-miss-rebels-football/42233/ole-miss-football-transfer-portal-tracker",
     "paywall_status": "Free",
-    "context_snippet": "An Ole Miss Rebels Community Red Cup Rebellion December 28, 2026",
-    "scraped_at": "2026-12-28T04:15:10.727486+00:00"
+    "context_snippet": "Ole Miss Football Transfer Portal Tracker",
+    "scraped_at": "2026-12-28T18:26:30.673667+00:00"
   },
   {
-    "id": "2829ef308c20",
+    "id": "23a6a70aa27c",
+    "source": "Red Cup Rebellion",
+    "headline": "Jackson State rolls into Oxford to finish non-conference play for No. 19 Ole Miss",
+    "url": "https://www.redcuprebellion.com/ole-miss-rebels-basketball/42234/jackson-state-ole-miss-basketball-spread-picks-chris-beard-corey-stephenson",
+    "paywall_status": "Free",
+    "context_snippet": "Jackson State rolls into Oxford to finish non-conference play for No. 19 Ole Miss",
+    "scraped_at": "2026-12-28T18:26:30.673686+00:00"
+  },
+  {
+    "id": "5c5c566a1252",
+    "source": "Red Cup Rebellion",
+    "headline": "Ole Miss hires Texas Tech OC Mack Leftwich to same position",
+    "url": "https://www.redcuprebellion.com/ole-miss-rebels-football/42229/ole-miss-hires-texas-tech-oc-mack-leftwich-to-same-position",
+    "paywall_status": "Free",
+    "context_snippet": "Ole Miss hires Texas Tech OC Mack Leftwich to same position",
+    "scraped_at": "2026-12-28T18:26:30.673702+00:00"
+  },
+  {
+    "id": "937b9fc1803d",
     "source": "The Grove Report (SI)",
-    "headline": "Las Vegas Bowl Storylines to Follow Between Ole Miss-USC",
-    "url": "https://www.si.com/college/olemiss/football/storylines-to-follow-for-las-vegas-bowl-between-ole-miss-usc",
+    "headline": "Pete Golding Has a Compelling Case to Bring Zion Elee to Ole Miss",
+    "url": "https://www.si.com/college/olemiss/football/pete-golding-has-a-compelling-case-to-bring-zion-elee-to-ole-miss",
     "paywall_status": "Free",
-    "context_snippet": "Las Vegas Bowl Storylines to Follow Between Ole Miss-USC",
-    "scraped_at": "2026-12-28T04:15:11.467523+00:00"
+    "context_snippet": "Pete Golding Has a Compelling Case to Bring Zion Elee to Ole Miss",
+    "scraped_at": "2026-12-28T18:26:31.150031+00:00"
   },
   {
-    "id": "a551e0487ace",
+    "id": "d3b64edf70fb",
+    "source": "The Grove Report (SI)",
+    "headline": "Pete Golding Lands Texas Tech Offensive Coordinator Mack Leftwich at Ole Miss",
+    "url": "https://www.si.com/college/olemiss/football/pete-golding-lands-texas-tech-offensive-coordinator-mack-leftwich-at-ole-miss",
+    "paywall_status": "Free",
+    "context_snippet": "Football Pete Golding Lands Texas Tech Offensive Coordinator Mack Leftwich at Ole Miss",
+    "scraped_at": "2026-12-28T18:26:31.150072+00:00"
+  },
+  {
+    "id": "329e1fb43aad",
+    "source": "The Grove Report (SI)",
+    "headline": "The Ole Miss Defense Is Doing Something Better Than Every Team in the Country",
+    "url": "https://www.si.com/college/olemiss/football/the-ole-miss-defense-is-doing-something-better-than-every-team-in-the-country",
+    "paywall_status": "Free",
+    "context_snippet": "Football The Ole Miss Defense Is Doing Something Better Than Every Team in the Country",
+    "scraped_at": "2026-12-28T18:26:31.150090+00:00"
+  },
+  {
+    "id": "1e1f91a27bec",
+    "source": "The Grove Report (SI)",
+    "headline": "Pete Golding Should Make USC Prove It Can Run Ole Miss Out of Pass Coverage",
+    "url": "https://www.si.com/college/olemiss/football/pete-golding-should-make-usc-prove-it-can-run-ole-miss-out-of-pass-coverage",
+    "paywall_status": "Free",
+    "context_snippet": "Football Pete Golding Should Make USC Prove It Can Run Ole Miss Out of Pass Coverage",
+    "scraped_at": "2026-12-28T18:26:31.150107+00:00"
+  },
+  {
+    "id": "6e87451786e0",
     "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Poll of the Day: Is Pete Golding built for a $49 million cap? Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/27/poll-of-the-day-is-pete-golding-built-for-a-49-million-cap/",
+    "headline": "\ud83d\udcdd Latest Article The Everydayer \u2014 \u201cLet This Young Man Play\u201d (Monday, December 28, 2026) Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/28/the-everydayer-let-this-young-man-play-monday-december-28-2026/",
     "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Poll of the Day: Is Pete Golding built for a $49 million cap? Read article \u2192 \ud83d\udcdd Latest Article Ole Miss beats Mississippi Valley State 94-51: Rebels force 22 turnovers and close on a 20-1 run Read article \u2192 \ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Show Recap (Saturday, December 26, 2026",
-    "scraped_at": "2026-12-28T04:15:12.111236+00:00"
+    "context_snippet": "\ud83d\udcdd Latest Article The Everydayer \u2014 \u201cLet This Young Man Play\u201d (Monday, December 28, 2026) Read article \u2192 \ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Daily Links (Monday, December 28, 2026) Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: Is Pete Golding built for a $49 million cap? Read article \u2192",
+    "scraped_at": "2026-12-28T18:26:31.895678+00:00"
   },
   {
-    "id": "41f44c84cdad",
+    "id": "89938d136ba6",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Daily Links (Monday, December 28, 2026) Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/28/locked-on-ole-miss-daily-links-monday-december-28-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "\ud83d\udcdd Latest Article The Everydayer \u2014 \u201cLet This Young Man Play\u201d (Monday, December 28, 2026) Read article \u2192 \ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Daily Links (Monday, December 28, 2026) Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: Is Pete Golding built for a $49 million cap? Read article \u2192",
+    "scraped_at": "2026-12-28T18:26:31.895726+00:00"
+  },
+  {
+    "id": "87fec48201fc",
+    "source": "OleMissHub (Locked On)",
+    "headline": "December 27, 2026 Locked On Ole Miss \u2014 Show Recap (Saturday, December 26, 2026) We are five days out. Ole Miss and USC meet in the Las Vegas Bowl on New Year\u2019s Eve, the Rebels\u2019 first-ever\u2026 Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/27/locked-on-ole-miss-show-recap-saturday-december-26-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "December 28, 2026 The Everydayer \u2014 \u201cLet This Young Man Play\u201d (Monday, December 28, 2026) Good morning, Everydayers. It\u2019s game week. Ole Miss and USC play Thursday in Las Vegas, and on today\u2019s Flagship, Ole Miss legend\u2026 Read article \u2192 December 28, 2026 Locked On Ole Miss \u2014 Daily Links (Monday, Decemb",
+    "scraped_at": "2026-12-28T18:26:31.895881+00:00"
+  },
+  {
+    "id": "ffc7e01c9776",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Mack Leftwich Is Perfect for Deuce Knight | Bill Flowers",
+    "url": "https://www.youtube.com/watch?v=i1TGBMA3fbQ",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Mack Leftwich Is Perfect for Deuce Knight | Bill Flowers \u25b6 John Fourcade Would Put 70 on USC | A Bowl Game Isn't a Tryout \u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \ud83d\udcf1",
+    "scraped_at": "2026-12-28T18:26:31.896074+00:00"
+  },
+  {
+    "id": "6daa216b818a",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 John Fourcade Would Put 70 on USC | A Bowl Game Isn't a Tryout",
+    "url": "https://www.youtube.com/shorts/47g85m4FrS0",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Mack Leftwich Is Perfect for Deuce Knight | Bill Flowers \u25b6 John Fourcade Would Put 70 on USC | A Bowl Game Isn't a Tryout \u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \ud83d\udcf1",
+    "scraped_at": "2026-12-28T18:26:31.896105+00:00"
+  },
+  {
+    "id": "73bd967b77b7",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live",
+    "url": "https://www.youtube.com/watch?v=cq7ElUl4kT8",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Mack Leftwich Is Perfect for Deuce Knight | Bill Flowers \u25b6 John Fourcade Would Put 70 on USC | A Bowl Game Isn't a Tryout \u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \ud83d\udcf1",
+    "scraped_at": "2026-12-28T18:26:31.896133+00:00"
+  },
+  {
+    "id": "ce9236686047",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \ud83d\udcf1",
+    "url": "https://www.youtube.com/watch?v=arT0Rsiqf7U",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Mack Leftwich Is Perfect for Deuce Knight | Bill Flowers \u25b6 John Fourcade Would Put 70 on USC | A Bowl Game Isn't a Tryout \u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \u25b6 Mack Leftwich to Ole Miss: Did Pete Golding Nail the OC Hire? | LOOM Live \ud83d\udcf1",
+    "scraped_at": "2026-12-28T18:26:31.896161+00:00"
+  },
+  {
+    "id": "5f2c727abb73",
+    "source": "OleMissHub (Locked On)",
+    "headline": "John Fourcade: Can Ole Miss Start Fast vs USC? | Trinidad's Last Game",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-ole-miss/",
+    "paywall_status": "Free",
+    "context_snippet": "John Fourcade: Can Ole Miss Start Fast vs USC? | Trinidad's Last Game Dec 28, 2026",
+    "scraped_at": "2026-12-28T18:26:31.896178+00:00"
+  },
+  {
+    "id": "95f1dee60158",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Golding or Riley: Who Needs the Las Vegas Bowl More?",
+    "url": "https://www.youtube.com/shorts/FiG9I5LdhLc",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Golding or Riley: Who Needs the Las Vegas Bowl More? \u25b6 Don't Take Trinidad Out | Chambliss's Last Ole Miss Game \u25b6 Should Trinidad Chambliss Play Every Snap vs. USC? \u25b6 Let USC Have the Yards | How Ole Miss Wins in the Red Zone",
+    "scraped_at": "2026-12-28T18:26:31.896225+00:00"
+  },
+  {
+    "id": "d87dfcddf742",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Should Trinidad Chambliss Play Every Snap vs. USC?",
+    "url": "https://www.youtube.com/shorts/U2Iy20BTRP8",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Golding or Riley: Who Needs the Las Vegas Bowl More? \u25b6 Don't Take Trinidad Out | Chambliss's Last Ole Miss Game \u25b6 Should Trinidad Chambliss Play Every Snap vs. USC? \u25b6 Let USC Have the Yards | How Ole Miss Wins in the Red Zone",
+    "scraped_at": "2026-12-28T18:26:31.896276+00:00"
+  },
+  {
+    "id": "bcc5b3e55d1b",
+    "source": "OleMissHub (Locked On)",
+    "headline": "Don't Take Trinidad Out | Chambliss's Last Ole Miss Game",
+    "url": "https://locked-on-ole-miss-hit-quick-takes-on-ole-miss-rebels-foot.simplecast.com/episodes/dont-take-trinidad-out-chamblisss-last-ole-miss-game-a92Z4w5v",
+    "paywall_status": "Free",
+    "context_snippet": "Don't Take Trinidad Out | Chambliss's Last Ole Miss Game Dec 28, 2026",
+    "scraped_at": "2026-12-28T18:26:31.896317+00:00"
+  },
+  {
+    "id": "84fe1d321b27",
+    "source": "OleMissHub (Locked On)",
+    "headline": "Locked On Ole Miss \u2014 Today\u2019s Newsletter (Monday, December 28, 2026)",
+    "url": "https://olemisshub.com/2026/12/28/locked-on-ole-miss-todays-newsletter-monday-december-28-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss \u2014 Today\u2019s Newsletter (Monday, December 28, 2026) December 28, 2026",
+    "scraped_at": "2026-12-28T18:26:31.896408+00:00"
+  },
+  {
+    "id": "93723246a691",
+    "source": "OleMissHub (Locked On)",
+    "headline": "Locked On Ole Miss Daily Rundown \u2014 Monday, December 28, 2026",
+    "url": "https://olemisshub.com/2026/12/28/locked-on-ole-miss-daily-rundown-monday-december-28-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss Daily Rundown \u2014 Monday, December 28, 2026 December 28, 2026",
+    "scraped_at": "2026-12-28T18:26:31.896422+00:00"
+  },
+  {
+    "id": "7bef76949e55",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Pete Golding Lands Texas Tech Offensive Coordinator Mack Leftwich at Ole Miss",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/articles/59224448",
+    "paywall_status": "Free",
+    "context_snippet": "Pete Golding Lands Texas Tech Offensive Coordinator Mack Leftwich at Ole Miss",
+    "scraped_at": "2026-12-28T18:26:32.249038+00:00"
+  },
+  {
+    "id": "b2f7290ae31f",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Pete Golding Should Make USC Prove It Can Run Ole Miss Out of Pass Coverage",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/articles/59222852",
+    "paywall_status": "Free",
+    "context_snippet": "Pete Golding Should Make USC Prove It Can Run Ole Miss Out of Pass Coverage",
+    "scraped_at": "2026-12-28T18:26:32.249058+00:00"
+  },
+  {
+    "id": "dffe31b88e1b",
     "source": "SportSpyder Ole Miss Football",
     "headline": "Storylines to Follow for Las Vegas Bowl Between Ole Miss-USC",
-    "url": "https://www.si.com/college/olemiss/football/storylines-to-follow-for-las-vegas-bowl-between-ole-miss-usc",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/articles/59218628",
     "paywall_status": "Free",
     "context_snippet": "Storylines to Follow for Las Vegas Bowl Between Ole Miss-USC",
-    "scraped_at": "2026-12-28T04:15:12.635195+00:00"
+    "scraped_at": "2026-12-28T18:26:32.249074+00:00"
   },
   {
-    "id": "17070412fe8d",
+    "id": "086139f9c6b8",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "The Athletic Predicts Baylor Football's Starting QB in 2027",
-    "url": "https://www.si.com/college/baylor/football/the-athletic-predicts-baylor-football-starting-qb-2027-will-hammond-texas-tech",
+    "headline": "Report: Ole Miss hiring Texas Tech's Mack Leftwich as OC",
+    "url": "https://www.djournal.com/sports/college/ole-miss/report-ole-miss-hiring-texas-techs-mack-leftwich-as-oc/article_431b10bc-07ef-4d99-a5c8-8aff78a66cfc.html",
     "paywall_status": "Free",
-    "context_snippet": "The Athletic Predicts Baylor Football's Starting QB in 2027 6h \u00b7 On SI",
-    "scraped_at": "2026-12-28T04:15:12.635360+00:00"
+    "context_snippet": "Report: Ole Miss hiring Texas Tech's Mack Leftwich as OC",
+    "scraped_at": "2026-12-28T18:26:32.249114+00:00"
   },
   {
-    "id": "eb8515bd55ab",
-    "source": "SuperTalk Mississippi Ole Miss",
-    "headline": "WCBB: Civil, Washington lead No. 21 Ole Miss to 94-51 win over Mississippi Valley State",
-    "url": "https://www.supertalk.fm/wcbb-civil-washington-lead-no-21-ole-miss-to-94-51-win-over-mississippi-valley-state/",
+    "id": "41af1f73c561",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "So Just What Did Florida Do This Season? Well, It Was a Roller Coaster",
+    "url": "https://www.cornnation.com/football/107399/so-just-what-did-florida-do-this-season-well-it-was-a-roller-coaster",
     "paywall_status": "Free",
-    "context_snippet": "WCBB: Civil, Washington lead No. 21 Ole Miss to 94-51 win over Mississippi Valley State",
-    "scraped_at": "2026-12-28T04:15:13.060744+00:00"
+    "context_snippet": "So Just What Did Florida Do This Season? Well, It Was a Roller Coaster 2h \u00b7 Corn Nation",
+    "scraped_at": "2026-12-28T18:26:32.249160+00:00"
+  },
+  {
+    "id": "5fc445398f21",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Predicting each Big Ten Football team\u2019s starting QB for the 2027 season",
+    "url": "https://www.maizenbrew.com/college_football/132293/big-ten-football-prediction-starting-quarterbacks-2027-gio-lopez-julian-sayin-hank-brown-anthony-colandrea-dante-moore",
+    "paywall_status": "Free",
+    "context_snippet": "Predicting each Big Ten Football team\u2019s starting QB for the 2027 season 3h \u00b7 Maize n Brew",
+    "scraped_at": "2026-12-28T18:26:32.249191+00:00"
+  },
+  {
+    "id": "c0a006c79dce",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Ole Miss reportedly set to hire Texas Tech assistant as next offensive coordinator",
+    "url": "https://www.saturdaydownsouth.com/news/college-football/ole-miss-reportedly-set-to-hire-texas-tech-assistant-as-next-offensive-coordinator/",
+    "paywall_status": "Free",
+    "context_snippet": "Ole Miss reportedly set to hire Texas Tech assistant as next offensive coordinator",
+    "scraped_at": "2026-12-28T18:26:32.249219+00:00"
+  },
+  {
+    "id": "487b141da27c",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Ole Miss hires Mack Leftwich as offensive coordinator, per report",
+    "url": "https://www.commercialappeal.com/story/sports/college/ole-miss/2026/12/28/mack-leftwich-ole-miss-football-offensive-coordinator-hire-texas-tech/93286309007/",
+    "paywall_status": "Free",
+    "context_snippet": "Ole Miss hires Mack Leftwich as offensive coordinator, per report",
+    "scraped_at": "2026-12-28T18:26:32.249255+00:00"
+  },
+  {
+    "id": "6a0f4b36601b",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Ole Miss hires Mack Leftwich. What\u2019s Golding getting in his new OC?",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6180006",
+    "paywall_status": "Free",
+    "context_snippet": "Ole Miss hires Mack Leftwich. What\u2019s Golding getting in his new OC?",
+    "scraped_at": "2026-12-28T18:26:32.249296+00:00"
+  },
+  {
+    "id": "dc94b3571823",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "12/28/26: Mac Leftwich to Ole Miss: What the Hire Means",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6179828",
+    "paywall_status": "Free",
+    "context_snippet": "12/28/26: Mac Leftwich to Ole Miss: What the Hire Means",
+    "scraped_at": "2026-12-28T18:26:32.249315+00:00"
+  },
+  {
+    "id": "966ade5381bd",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "John Fourcade: Can Ole Miss Start Fast vs USC? | Trinidad's Last Game",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6179329",
+    "paywall_status": "Free",
+    "context_snippet": "John Fourcade: Can Ole Miss Start Fast vs USC? | Trinidad's Last Game",
+    "scraped_at": "2026-12-28T18:26:32.249337+00:00"
+  },
+  {
+    "id": "a6cb61d31ff1",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Ole Miss heads to Vegas still without an OC",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6179099",
+    "paywall_status": "Free",
+    "context_snippet": "Ole Miss heads to Vegas still without an OC",
+    "scraped_at": "2026-12-28T18:26:32.249359+00:00"
+  },
+  {
+    "id": "66bff50fa6f6",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "https://youtu.be/BeuZ3NQl3oI",
+    "url": "https://youtu.be/BeuZ3NQl3oI",
+    "paywall_status": "Free",
+    "context_snippet": "A bowl game isn't a tryout for next season. John Fourcade told me he wants the starters in against USC, and he doesn't care if it's 66 to 60 as long as Ole Miss gets the W. Full show: https://youtu.be/BeuZ3NQl3oI",
+    "scraped_at": "2026-12-28T18:26:32.249747+00:00"
+  },
+  {
+    "id": "bb35ddc812fe",
+    "source": "Oxford Eagle Ole Miss Sports",
+    "headline": "How gas prices have changed in Hattiesburg in the last week",
+    "url": "https://oxfordeagle.com/syndicated/how-gas-prices-have-changed-in-hattiesburg-in-the-last-week",
+    "paywall_status": "Free",
+    "context_snippet": "How gas prices have changed in Hattiesburg in the last week",
+    "scraped_at": "2026-12-28T18:26:33.668979+00:00"
+  },
+  {
+    "id": "f33eed527ca9",
+    "source": "Oxford Eagle Ole Miss Sports",
+    "headline": "Gulfport Cities with the fastest-growing home prices in the Gulfport metro area",
+    "url": "https://oxfordeagle.com/syndicated/cities-with-the-fastest-growing-home-prices-in-the-gulfport-metro-area",
+    "paywall_status": "Free",
+    "context_snippet": "Gulfport Cities with the fastest-growing home prices in the Gulfport metro area",
+    "scraped_at": "2026-12-28T18:26:33.669028+00:00"
+  },
+  {
+    "id": "d66b21d8d4c7",
+    "source": "SuperTalk Mississippi Ole Miss",
+    "headline": "Ole Miss hiring Texas Tech\u2019s Mack Leftwich as offensive coordinator",
+    "url": "https://www.supertalk.fm/ole-miss-hiring-texas-techs-mack-leftwich-as-offensive-coordinator/",
+    "paywall_status": "Free",
+    "context_snippet": "Ole Miss hiring Texas Tech\u2019s Mack Leftwich as offensive coordinator",
+    "scraped_at": "2026-12-28T18:26:33.846250+00:00"
   }
 ]
