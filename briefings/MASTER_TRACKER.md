@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 29, 2026 (05:58 AM CST)*  
+*Last Updated: December 29, 2026 (01:31 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV)*
 
 ---
@@ -9,10 +9,10 @@
 
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
-| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Established anti-opt-out culture; leading Las Vegas Bowl prep |
-| President of Football Ops / GM | Austin Thomas | Retained / Promoted Dec. 28 | `[CONFIRMED]` | Turned down UNC offer; promoted to Senior Associate AD / GM |
-| Offensive Coordinator | Mack Leftwich | Hired Dec. 28, 2026 | `[CONFIRMED]` | Hired from Texas Tech (top-12 FBS scoring offense, 37.4 PPG) |
-| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl defensive prep; locked down Perkins & Purchase |
+| Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Leading Las Vegas Bowl prep; anti-opt-out roster culture |
+| President of Football Ops / GM | Austin Thomas | Retained / Promoted Dec. 28 | `[CONFIRMED]` | Rejected UNC offer; promoted to Senior Associate AD / GM |
+| Offensive Coordinator | Mack Leftwich | Hired Dec. 28, 2026 | `[CONFIRMED]` | Hired from Texas Tech (top-12 national scoring offense, 37.4 PPG) |
+| Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl defense; locked down Perkins & Purchase |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Calling plays vs. USC; transitions to Baylor head OC post-bowl |
 | Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford assisting Lupoi and Golding |
 | Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Retained to coach boundary and field cornerbacks under Lupoi |
@@ -50,7 +50,7 @@
 
 | Player | Pos | 2027 Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| Deuce Alexander | WR | Pending Retention Consultation | `[HIGH-CONFIDENCE INSIDER]` | Meeting with OC Mack Leftwich in Las Vegas regarding 2027 offense |
+| Jaylon Braxton | DB | Returning (Re-Signed) | `[CONFIRMED]` | Officially re-signed Dec. 29 for 2027 season |
 | Tajay Butler | LB | Returning / Playing in Bowl | `[CONFIRMED]` | Traveled to Las Vegas on team plane; retained for 2027 |
 | Suntarine Perkins | LB | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed 2027 extension; moving to off-ball LB |
 | Blake Purchase | EDGE | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed extension; 41 tackles, 6.0 sacks in 2026 |
