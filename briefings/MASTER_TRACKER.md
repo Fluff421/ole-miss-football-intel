@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 28, 2026 (12:26 PM CST)*  
+*Last Updated: December 28, 2026 (08:46 PM CST)*  
 *Next Game: No. 21 Ole Miss (8-4) vs. No. 12 USC (9-3) — Las Vegas Bowl | Dec. 31, 2026, 2:45 p.m. CT (Allegiant Stadium, Las Vegas, NV)*
 
 ---
@@ -10,7 +10,7 @@
 | Role | Name | Status | Verification Tier | Notes / Timeline |
 | :--- | :--- | :--- | :--- | :--- |
 | Head Coach | Pete Golding | Active (2027) | `[CONFIRMED]` | Established anti-opt-out culture; leading Las Vegas Bowl prep |
-| President of Football Ops / GM | Austin Thomas | Promoted / Retained Dec. 28 | `[CONFIRMED]` | Turned down UNC GM offer; promoted to Senior Associate AD / GM |
+| President of Football Ops / GM | Austin Thomas | Retained / Promoted Dec. 28 | `[CONFIRMED]` | Turned down UNC offer; promoted to Senior Associate AD / GM |
 | Offensive Coordinator | Mack Leftwich | Hired Dec. 28, 2026 | `[CONFIRMED]` | Hired from Texas Tech (12th FBS scoring offense, 37.4 PPG) |
 | Defensive Coordinator | Tosh Lupoi | Hired Dec. 15, 2026 | `[CONFIRMED]` | Leading Las Vegas Bowl defensive prep; locked down Perkins & Purchase |
 | Las Vegas Bowl OC | John David Baker | Active Through Bowl | `[CONFIRMED]` | Calling plays vs. USC; transitions to Baylor head OC post-bowl |
@@ -37,7 +37,9 @@
 ### Incoming / Portal Targets
 | Position / Player | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- |
+| Brad Jackson | QB (Texas Tech) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Primary QB target following Mack Leftwich hire |
 | Kingston Lopa | DB (Oregon) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | 6'5", 210 lb DB entering portal; direct schematic tie to DC Tosh Lupoi |
+| Luke Wafle | EDGE (USC) | High Priority Target | `[CONFIRMED]` | Announced portal entry; sitting out Las Vegas Bowl vs. Ole Miss |
 | Veteran Portal QB (TBD) | Critical Priority Target | `[CONFIRMED]` | Golding verified Ole Miss will add an experienced QB in January window |
 | Transfer Offensive Tackles (TBD) | Critical Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Ole Miss actively seeking 1–2 starting offensive tackles post-Howes exit |
 | Kewan Lacey | RB | NIL Retention Priority | `[HIGH-CONFIDENCE INSIDER]` | Grove Collective actively structuring retention deal amidst OSU pursuit |
@@ -65,4 +67,5 @@
 
 * **2027 QB Keegan Croucher:** `[CONFIRMED]`. Signed NLI binding; enrolling January 2027; no release requested despite Joe Judge exit.
 * **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to Texas 4A-DII State Title; enrolling January 2027.
+* **2028 S Antwaun Adams:** `[HIGH-CONFIDENCE INSIDER]`. Top 50 safety target favors Ole Miss among his top three ahead of spring commitment.
 * **2028 WR Joshua Parker (Brandon, MS):** `[HIGH-CONFIDENCE INSIDER]`. No. 1 player in Mississippi for 2028; Ole Miss and Alabama leading.
