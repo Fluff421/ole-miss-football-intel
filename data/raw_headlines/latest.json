@@ -1,128 +1,245 @@
 [
   {
-    "id": "abf3455786a0",
+    "id": "1fb73a98ecd3",
     "source": "On3 OM Spirit",
-    "headline": "Luke Wafle and USC 17 703 5 minutes ago",
-    "url": "https://www.on3.com/boards/threads/luke-wafle-and-usc.9257239/",
+    "headline": "Coast-to-coast recruiting intel from a loaded 24K roster",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/coast-to-coast-recruiting-intel-from-a-loaded-24k-roster/",
     "paywall_status": "Free",
-    "context_snippet": "Luke Wafle and USC 17 703 5 minutes ago All in lol 14 730 26 minutes ago \ud83d\udc40\ud83d\udc40\ud83d\udc40 36 2,408 53 minutes ago",
-    "scraped_at": "2026-12-30T11:30:16.969919+00:00"
+    "context_snippet": "RIVALS FOOTBALL RECRUITING + Rivals Coast-to-coast recruiting intel from a loaded 24K roster Chad Simmons \u00b7 3h",
+    "scraped_at": "2026-12-30T18:57:23.301269+00:00"
   },
   {
-    "id": "50bd4b6b92c4",
+    "id": "c30674679c14",
     "source": "On3 OM Spirit",
-    "headline": "All in lol 14 730 26 minutes ago",
-    "url": "https://www.on3.com/boards/threads/all-in-lol.9258219/",
+    "headline": "How Mack Leftwich elevates his quarterbacks in year one",
+    "url": "https://www.on3.com/teams/ole-miss-rebels/news/how-mack-leftwich-elevates-his-quarterbacks-in-year-one/",
     "paywall_status": "Free",
-    "context_snippet": "Luke Wafle and USC 17 703 5 minutes ago All in lol 14 730 26 minutes ago \ud83d\udc40\ud83d\udc40\ud83d\udc40 36 2,408 53 minutes ago",
-    "scraped_at": "2026-12-30T11:30:16.969943+00:00"
+    "context_snippet": "OMSPIRIT FOOTBALL + How Mack Leftwich elevates his quarterbacks in year one Zach Berry \u00b7 6h",
+    "scraped_at": "2026-12-30T18:57:23.301284+00:00"
   },
   {
-    "id": "14e815c8e5fd",
+    "id": "b39d8407616d",
+    "source": "On3 OM Spirit",
+    "headline": "Hearing: On possible Rebs returning/leaving. . . a few scraps of info. 24 851 1 minute ago",
+    "url": "https://www.on3.com/boards/threads/hearing-on-possible-rebs-returningleaving-a-few-scraps-of-info.9259525/",
+    "paywall_status": "Free",
+    "context_snippet": "Hearing: On possible Rebs returning/leaving. . . a few scraps of info. 24 851 1 minute ago ToC LIVE from Vegas: Deuce Knight injury, Ole Miss retention intel and final USC pressers 1 1 minute ago Hope this base can handle the portal entries better than the coordinator hires 45 906 2 minutes ago",
+    "scraped_at": "2026-12-30T18:57:23.301601+00:00"
+  },
+  {
+    "id": "5567f07e477f",
+    "source": "On3 OM Spirit",
+    "headline": "ToC LIVE from Vegas: Deuce Knight injury, Ole Miss retention intel and final USC pressers 1 1 minute ago",
+    "url": "https://www.on3.com/boards/threads/toc-live-from-vegas-deuce-knight-injury-ole-miss-retention-intel-and-final-usc-pressers.9259630/",
+    "paywall_status": "Free",
+    "context_snippet": "Hearing: On possible Rebs returning/leaving. . . a few scraps of info. 24 851 1 minute ago ToC LIVE from Vegas: Deuce Knight injury, Ole Miss retention intel and final USC pressers 1 1 minute ago Hope this base can handle the portal entries better than the coordinator hires 45 906 2 minutes ago",
+    "scraped_at": "2026-12-30T18:57:23.301614+00:00"
+  },
+  {
+    "id": "5e528fdcec56",
+    "source": "On3 OM Spirit",
+    "headline": "Hope this base can handle the portal entries better than the coordinator hires 45 906 2 minutes ago",
+    "url": "https://www.on3.com/boards/threads/hope-this-base-can-handle-the-portal-entries-better-than-the-coordinator-hires.9259097/",
+    "paywall_status": "Free",
+    "context_snippet": "Hearing: On possible Rebs returning/leaving. . . a few scraps of info. 24 851 1 minute ago ToC LIVE from Vegas: Deuce Knight injury, Ole Miss retention intel and final USC pressers 1 1 minute ago Hope this base can handle the portal entries better than the coordinator hires 45 906 2 minutes ago",
+    "scraped_at": "2026-12-30T18:57:23.301627+00:00"
+  },
+  {
+    "id": "aeb41f8b403b",
+    "source": "Ole Miss Sports Official",
+    "headline": "Football vs. USC: What to Watch For",
+    "url": "https://olemisssports.com/news/2026/12/30/football-vs-usc-what-to-watch-for",
+    "paywall_status": "Free",
+    "context_snippet": "Football vs. USC: What to Watch For",
+    "scraped_at": "2026-12-30T18:57:24.563763+00:00"
+  },
+  {
+    "id": "e5051d41c8d0",
+    "source": "Red Cup Rebellion",
+    "headline": "How to watch No. 21 Ole Miss vs No. 12 USC in the Las Vegas Bowl: Kickoff time, TV schedule and streaming options",
+    "url": "https://www.redcuprebellion.com/ole-miss-rebels-football/42248/how-to-watch-no-21-ole-miss-vs-no-12-usc-in-the-las-vegas-bowl-kickoff-time-tv-schedule-and-streaming-options",
+    "paywall_status": "Free",
+    "context_snippet": "How to watch No. 21 Ole Miss vs No. 12 USC in the Las Vegas Bowl: Kickoff time, TV schedule and streaming options",
+    "scraped_at": "2026-12-30T18:57:24.738734+00:00"
+  },
+  {
+    "id": "c847b1bb9e9e",
+    "source": "The Grove Report (SI)",
+    "headline": "Ole Miss' Players Who Could Change the Las Vegas Bowl against USC",
+    "url": "https://www.si.com/college/olemiss/football/ole-miss-players-who-could-change-the-las-vegas-bowl-against-usc",
+    "paywall_status": "Free",
+    "context_snippet": "Ole Miss' Players Who Could Change the Las Vegas Bowl against USC",
+    "scraped_at": "2026-12-30T18:57:25.465369+00:00"
+  },
+  {
+    "id": "d2543d8e52a1",
+    "source": "The Grove Report (SI)",
+    "headline": "Rebel Rundown: Previewing Ole Miss Season Finale Against USC in Las Vegas",
+    "url": "https://www.si.com/college/olemiss/football/rebel-rundown-previewing-ole-miss-season-finale-against-usc-in-las-vegas",
+    "paywall_status": "Free",
+    "context_snippet": "Football Rebel Rundown: Previewing Ole Miss Season Finale Against USC in Las Vegas",
+    "scraped_at": "2026-12-30T18:57:25.465400+00:00"
+  },
+  {
+    "id": "72d88f9eacd5",
+    "source": "The Grove Report (SI)",
+    "headline": "Pros and Cons of Kewan Lacy's Possible Return to Ole Miss in 2027",
+    "url": "https://www.si.com/college/olemiss/football/pros-and-cons-of-kewan-lacy-possible-return-to-ole-miss-in-2027",
+    "paywall_status": "Free",
+    "context_snippet": "Football Pros and Cons of Kewan Lacy's Possible Return to Ole Miss in 2027",
+    "scraped_at": "2026-12-30T18:57:25.465411+00:00"
+  },
+  {
+    "id": "9c20a02baad5",
     "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows The Offense. Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/29/mack-leftwich-fits-deuce-knight-he-may-also-bring-a-quarterback-who-already-knows-the-offense/",
+    "headline": "\ud83d\udcdd Latest Article The Everydayer \u2014 \u201cThank You, Trinidad\u201d (Wednesday, December 30, 2026) Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/30/the-everydayer-thank-you-trinidad-wednesday-december-30-2026/",
     "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows The Offense. Read article \u2192 \ud83d\udcdd Latest Article Ole Miss Is 12-1 And Has Proved Nothing Yet. Tim Thomas Says The Defense Travels. Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: Who has the biggest nigh",
-    "scraped_at": "2026-12-30T11:30:19.052942+00:00"
+    "context_snippet": "\ud83d\udcdd Latest Article The Everydayer \u2014 \u201cThank You, Trinidad\u201d (Wednesday, December 30, 2026) Read article \u2192 \ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Daily Links (Wednesday, December 30, 2026) Read article \u2192 \ud83d\udcdd Latest Article Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows Th",
+    "scraped_at": "2026-12-30T18:57:26.324943+00:00"
   },
   {
-    "id": "39f8a6a64921",
+    "id": "f1b49ad52855",
     "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Ole Miss Is 12-1 And Has Proved Nothing Yet. Tim Thomas Says The Defense Travels. Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/29/ole-miss-is-12-1-and-has-proved-nothing-yet-tim-thomas-says-the-defense-travels/",
+    "headline": "\ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Daily Links (Wednesday, December 30, 2026) Read article \u2192",
+    "url": "https://olemisshub.com/2026/12/30/locked-on-ole-miss-daily-links-wednesday-december-30-2026/",
     "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows The Offense. Read article \u2192 \ud83d\udcdd Latest Article Ole Miss Is 12-1 And Has Proved Nothing Yet. Tim Thomas Says The Defense Travels. Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: Who has the biggest nigh",
-    "scraped_at": "2026-12-30T11:30:19.052988+00:00"
+    "context_snippet": "\ud83d\udcdd Latest Article The Everydayer \u2014 \u201cThank You, Trinidad\u201d (Wednesday, December 30, 2026) Read article \u2192 \ud83d\udcdd Latest Article Locked On Ole Miss \u2014 Daily Links (Wednesday, December 30, 2026) Read article \u2192 \ud83d\udcdd Latest Article Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows Th",
+    "scraped_at": "2026-12-30T18:57:26.324977+00:00"
   },
   {
-    "id": "4fc607f7d1aa",
+    "id": "82a6993f3d57",
     "source": "OleMissHub (Locked On)",
-    "headline": "\ud83d\udcdd Latest Article Poll of the Day: Who has the biggest night against USC\u2019s cornerbacks in the Las Vegas Bowl? Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/29/poll-of-the-day-who-has-the-biggest-night-against-uscs-cornerbacks-in-the-las-vegas-bowl/",
+    "headline": "\u25b6 Thank You, Trinidad Chambliss | The Greatest Game by an Ole Miss QB",
+    "url": "https://www.youtube.com/shorts/wMsRFS5pTlE",
     "paywall_status": "Free",
-    "context_snippet": "\ud83d\udcdd Latest Article Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows The Offense. Read article \u2192 \ud83d\udcdd Latest Article Ole Miss Is 12-1 And Has Proved Nothing Yet. Tim Thomas Says The Defense Travels. Read article \u2192 \ud83d\udcdd Latest Article Poll of the Day: Who has the biggest nigh",
-    "scraped_at": "2026-12-30T11:30:19.053024+00:00"
+    "context_snippet": "\u25b6 Thank You, Trinidad Chambliss | The Greatest Game by an Ole Miss QB \u25b6 Ole Miss vs. USC Final Score Prediction | Get Ready to Be Nervous \u25b6 Don't Establish the Run vs. USC | Go Right at Those Young Corners \u25b6 Why Ole Miss Beats USC | Trinidad Chambliss Gets Two Freshman Corners",
+    "scraped_at": "2026-12-30T18:57:26.325102+00:00"
   },
   {
-    "id": "7d8b0a0739c7",
+    "id": "475bb43f22e6",
     "source": "OleMissHub (Locked On)",
-    "headline": "December 29, 2026 Locked On Ole Miss \u2014 Show Recap (Monday, December 28, 2026) Ole Miss is three days out from the Las Vegas Bowl, and Monday\u2019s Locked On Ole Miss made the stakes plain: the\u2026 Read article \u2192",
-    "url": "https://olemisshub.com/2026/12/29/locked-on-ole-miss-show-recap-monday-december-28-2026/",
+    "headline": "\u25b6 Ole Miss vs. USC Final Score Prediction | Get Ready to Be Nervous",
+    "url": "https://www.youtube.com/shorts/vObwO-xWDHQ",
     "paywall_status": "Free",
-    "context_snippet": "December 29, 2026 Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows The Offense. Mack Leftwich's offense fits Deuce Knight, and the Texas State quarterback who already knows it may follow Leftwich into the portal \u2014\u2026 Read article \u2192 December 29, 2026 Ole Miss Is 12-1 A",
-    "scraped_at": "2026-12-30T11:30:19.053151+00:00"
+    "context_snippet": "\u25b6 Thank You, Trinidad Chambliss | The Greatest Game by an Ole Miss QB \u25b6 Ole Miss vs. USC Final Score Prediction | Get Ready to Be Nervous \u25b6 Don't Establish the Run vs. USC | Go Right at Those Young Corners \u25b6 Why Ole Miss Beats USC | Trinidad Chambliss Gets Two Freshman Corners",
+    "scraped_at": "2026-12-30T18:57:26.325117+00:00"
   },
   {
-    "id": "54fb3113a476",
+    "id": "e526b85d3cd5",
     "source": "OleMissHub (Locked On)",
-    "headline": "\u25b6 Marc Kulkin: Ole Miss vs USC, Who Wins? | Las Vegas Bowl Final Scores",
-    "url": "https://www.youtube.com/watch?v=II9DWWSiQVo",
+    "headline": "\u25b6 Don't Establish the Run vs. USC | Go Right at Those Young Corners",
+    "url": "https://www.youtube.com/shorts/d5bXnId2QV0",
     "paywall_status": "Free",
-    "context_snippet": "\u25b6 Marc Kulkin: Ole Miss vs USC, Who Wins? | Las Vegas Bowl Final Scores \u25b6 OVERREACTION: Ole Miss vs. USC | Las Vegas Bowl Postgame LIVE \ud83d\udcf1 \u25b6 OVERREACTION: Ole Miss vs. USC | Las Vegas Bowl Postgame LIVE \u25b6 Mack Leftwich to Ole Miss: Who Blocks for Him? | Todd Wade",
-    "scraped_at": "2026-12-30T11:30:19.053226+00:00"
+    "context_snippet": "\u25b6 Thank You, Trinidad Chambliss | The Greatest Game by an Ole Miss QB \u25b6 Ole Miss vs. USC Final Score Prediction | Get Ready to Be Nervous \u25b6 Don't Establish the Run vs. USC | Go Right at Those Young Corners \u25b6 Why Ole Miss Beats USC | Trinidad Chambliss Gets Two Freshman Corners",
+    "scraped_at": "2026-12-30T18:57:26.325131+00:00"
   },
   {
-    "id": "318fda27d279",
+    "id": "41ba2ae5bdfa",
     "source": "OleMissHub (Locked On)",
-    "headline": "Why Ole Miss Beats USC | Trinidad Chambliss Gets Two Freshman Corners",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-ole-miss/",
+    "headline": "\u25b6 Antonio Berry Plans To Be On The Field In Year One At Ole Miss",
+    "url": "https://www.youtube.com/shorts/ZY-owx-y-T4",
     "paywall_status": "Free",
-    "context_snippet": "Why Ole Miss Beats USC | Trinidad Chambliss Gets Two Freshman Corners Dec 30, 2026",
-    "scraped_at": "2026-12-30T11:30:19.053329+00:00"
+    "context_snippet": "\u25b6 Antonio Berry Plans To Be On The Field In Year One At Ole Miss \u25b6 Mack Leftwich's Ole Miss Staff Already Reached Out To Joshua Parker \u25b6 Who Is Actually Showing Up for Ole Miss vs. USC? \u25b6 Pete Golding's Next Rebels Are At Under Armour Media Day",
+    "scraped_at": "2026-12-30T18:57:26.325182+00:00"
   },
   {
-    "id": "1fe70cd9edee",
+    "id": "20a86695f4d7",
     "source": "OleMissHub (Locked On)",
-    "headline": "\u25b6 Should Ole Miss Throw Deep on the First Play vs. USC?",
-    "url": "https://www.youtube.com/shorts/i2_DDroZwM4",
+    "headline": "\u25b6 Mack Leftwich's Ole Miss Staff Already Reached Out To Joshua Parker",
+    "url": "https://www.youtube.com/shorts/2Lf95BWvuVM",
     "paywall_status": "Free",
-    "context_snippet": "\u25b6 Should Ole Miss Throw Deep on the First Play vs. USC? \u25b6 How Ole Miss Can Own the Transfer Portal \u25b6 Does a Longer Transfer Portal Help Ole Miss? \u25b6 Ole Miss Can Own This Portal | The OC Hire Changes Everything",
-    "scraped_at": "2026-12-30T11:30:19.053378+00:00"
+    "context_snippet": "\u25b6 Antonio Berry Plans To Be On The Field In Year One At Ole Miss \u25b6 Mack Leftwich's Ole Miss Staff Already Reached Out To Joshua Parker \u25b6 Who Is Actually Showing Up for Ole Miss vs. USC? \u25b6 Pete Golding's Next Rebels Are At Under Armour Media Day",
+    "scraped_at": "2026-12-30T18:57:26.325197+00:00"
   },
   {
-    "id": "68eef064f276",
+    "id": "dff0916610c7",
     "source": "OleMissHub (Locked On)",
-    "headline": "\u25b6 How Ole Miss Can Own the Transfer Portal",
-    "url": "https://www.youtube.com/shorts/ThiTV4tsdKE",
+    "headline": "\u25b6 Who Is Actually Showing Up for Ole Miss vs. USC?",
+    "url": "https://www.youtube.com/shorts/GtpfeZti2CU",
     "paywall_status": "Free",
-    "context_snippet": "\u25b6 Should Ole Miss Throw Deep on the First Play vs. USC? \u25b6 How Ole Miss Can Own the Transfer Portal \u25b6 Does a Longer Transfer Portal Help Ole Miss? \u25b6 Ole Miss Can Own This Portal | The OC Hire Changes Everything",
-    "scraped_at": "2026-12-30T11:30:19.053405+00:00"
+    "context_snippet": "\u25b6 Antonio Berry Plans To Be On The Field In Year One At Ole Miss \u25b6 Mack Leftwich's Ole Miss Staff Already Reached Out To Joshua Parker \u25b6 Who Is Actually Showing Up for Ole Miss vs. USC? \u25b6 Pete Golding's Next Rebels Are At Under Armour Media Day",
+    "scraped_at": "2026-12-30T18:57:26.325210+00:00"
   },
   {
-    "id": "46f35364e23d",
+    "id": "84ad3fab48de",
+    "source": "OleMissHub (Locked On)",
+    "headline": "\u25b6 Pete Golding's Next Rebels Are At Under Armour Media Day",
+    "url": "https://www.youtube.com/shorts/mfznQAZLqD4",
+    "paywall_status": "Free",
+    "context_snippet": "\u25b6 Antonio Berry Plans To Be On The Field In Year One At Ole Miss \u25b6 Mack Leftwich's Ole Miss Staff Already Reached Out To Joshua Parker \u25b6 Who Is Actually Showing Up for Ole Miss vs. USC? \u25b6 Pete Golding's Next Rebels Are At Under Armour Media Day",
+    "scraped_at": "2026-12-30T18:57:26.325223+00:00"
+  },
+  {
+    "id": "a85cb535f1f3",
+    "source": "OleMissHub (Locked On)",
+    "headline": "Locked On Ole Miss \u2014 Today\u2019s Newsletter (Wednesday, December 30, 2026)",
+    "url": "https://olemisshub.com/2026/12/30/locked-on-ole-miss-todays-newsletter-wednesday-december-30-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss \u2014 Today\u2019s Newsletter (Wednesday, December 30, 2026) December 30, 2026",
+    "scraped_at": "2026-12-30T18:57:26.325283+00:00"
+  },
+  {
+    "id": "0c7bbafc705c",
+    "source": "OleMissHub (Locked On)",
+    "headline": "Locked On Ole Miss Daily Rundown \u2014 Wednesday, December 30, 2026",
+    "url": "https://olemisshub.com/2026/12/30/locked-on-ole-miss-daily-rundown-wednesday-december-30-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss Daily Rundown \u2014 Wednesday, December 30, 2026 December 30, 2026",
+    "scraped_at": "2026-12-30T18:57:26.325291+00:00"
+  },
+  {
+    "id": "811869d89a21",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "2027 College Football Transfer Portal: Top 5 Landing Spots for Star EDGE Luke Wafle",
-    "url": "https://sportsnaut.com/college-football/luke-wafle-transfer-portal-landing-spots-2027",
+    "headline": "Rebel Rundown: Previewing Ole Miss Season Finale Against USC in Las Vegas",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/articles/59247566",
     "paywall_status": "Free",
-    "context_snippet": "2027 College Football Transfer Portal: Top 5 Landing Spots for Star EDGE Luke Wafle 18h \u00b7 Sportsnaut",
-    "scraped_at": "2026-12-30T11:30:19.451511+00:00"
+    "context_snippet": "Rebel Rundown: Previewing Ole Miss Season Finale Against USC in Las Vegas",
+    "scraped_at": "2026-12-30T18:57:26.900032+00:00"
   },
   {
-    "id": "94ceb98a6735",
+    "id": "16714337eb9b",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "8 Difference-Makers To Watch In The College Football Playoff Quarterfinals",
-    "url": "https://www.foxsports.com/stories/college-football/playoff-cfp-quarterfinals-manning-texas-dampier-utah-gunner-stockton-georgia",
+    "headline": "Pros and Cons of Kewan Lacy's Possible Return to Ole Miss in 2027",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/articles/59246954",
     "paywall_status": "Free",
-    "context_snippet": "8 Difference-Makers To Watch In The College Football Playoff Quarterfinals 18h \u00b7 Fox Sports",
-    "scraped_at": "2026-12-30T11:30:19.451536+00:00"
+    "context_snippet": "Pros and Cons of Kewan Lacy's Possible Return to Ole Miss in 2027",
+    "scraped_at": "2026-12-30T18:57:26.900041+00:00"
   },
   {
-    "id": "52abe3f879ad",
+    "id": "4ebb81a1b844",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "Why Ole Miss Beats USC | Trinidad Chambliss Gets Two Freshman Corners",
-    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6185144",
+    "headline": "Ole Miss wraps up nonconference play with win over JSU",
+    "url": "https://cdispatch.com/sports/ole-miss-wraps-up-nonconference-play-with-win-over-jsu/",
     "paywall_status": "Free",
-    "context_snippet": "Why Ole Miss Beats USC | Trinidad Chambliss Gets Two Freshman Corners",
-    "scraped_at": "2026-12-30T11:30:19.451719+00:00"
+    "context_snippet": "Ole Miss wraps up nonconference play with win over JSU",
+    "scraped_at": "2026-12-30T18:57:26.900066+00:00"
   },
   {
-    "id": "5e01770f203c",
+    "id": "ef9ebb326962",
     "source": "SportSpyder Ole Miss Football",
-    "headline": "Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows The Offense.",
-    "url": "https://olemisshub.com/2026/12/29/mack-leftwich-fits-deuce-knight-he-may-also-bring-a-quarterback-who-already-knows-the-offense/",
+    "headline": "12/30/26: How will opt-outs affect Ole Miss and USC?",
+    "url": "https://sportspyder.com/cf/mississippi-rebels-football/episodes/6185733",
     "paywall_status": "Free",
-    "context_snippet": "Mack Leftwich Fits Deuce Knight. He May Also Bring A Quarterback Who Already Knows The Offense.",
-    "scraped_at": "2026-12-30T11:30:19.452103+00:00"
+    "context_snippet": "12/30/26: How will opt-outs affect Ole Miss and USC?",
+    "scraped_at": "2026-12-30T18:57:26.900217+00:00"
+  },
+  {
+    "id": "b309034bdede",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "https://youtu.be/2oT5J82PTfs",
+    "url": "https://youtu.be/2oT5J82PTfs",
+    "paywall_status": "Free",
+    "context_snippet": "The Sugar Bowl against Georgia is the greatest game I've ever seen an Ole Miss quarterback have. Whatever happens tomorrow, thank you, Trinidad. Full show: https://youtu.be/2oT5J82PTfs \ud83e\udd88",
+    "scraped_at": "2026-12-30T18:57:26.900377+00:00"
+  },
+  {
+    "id": "e3720c3d4a04",
+    "source": "SportSpyder Ole Miss Football",
+    "headline": "Locked On Ole Miss \u2014 Daily Links (Wednesday, December 30, 2026)",
+    "url": "https://olemisshub.com/2026/12/30/locked-on-ole-miss-daily-links-wednesday-december-30-2026/",
+    "paywall_status": "Free",
+    "context_snippet": "Locked On Ole Miss \u2014 Daily Links (Wednesday, December 30, 2026)",
+    "scraped_at": "2026-12-30T18:57:26.900388+00:00"
   }
 ]
