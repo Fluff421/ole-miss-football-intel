@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: December 31, 2026 (07:07 PM CST) | (UTC: 2027-01-01 01:07 UTC)*  
+*Last Updated: January 01, 2027 (06:05 AM CST) | (UTC: 2027-01-01 12:05 UTC)*  
 *Season Finale: No. 21 Ole Miss 35, No. 12 USC 24 — Las Vegas Bowl Champions (Final Record: 9-4)*
 
 ---
@@ -55,19 +55,19 @@
 | Player | Pos | 2027 Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | Jaylon Braxton | DB | Returning (Re-Signed) | `[CONFIRMED]` | Re-signed for 2027 defensive secondary on Dec. 29 |
-| Will Echoles | DT | Played in Bowl / NFL Bound | `[CONFIRMED]` | Started Las Vegas Bowl vs. USC; 1st Round projection; refused opt-out |
+| Will Echoles | DT | Played in Bowl / NFL Bound | `[CONFIRMED]` | Started Las Vegas Bowl vs. USC; 1st Round projection; declared post-game |
 | Trinidad Chambliss | QB | Completed College Career | `[CONFIRMED]` | 345 pass yds, 3 TDs in 35-24 bowl win over USC; collegiate career completed |
 | Tajay Butler | LB | Suited Up / Retention Secured | `[CONFIRMED]` | Traveled and played in bowl win; weathered LSU portal tampering |
 | Suntarine Perkins | LB | Returning (Re-Signed) | `[CONFIRMED]` | Signed 2027 extension; moving to full-time off-ball LB |
-| Blake Purchase | EDGE | Returning (Re-Signed) | `[CONFIRMED]` | Signed extension; registered key sack in bowl win; endorsed Lupoi |
+| Blake Purchase | EDGE | Returning (Re-Signed) | `[CONFIRMED]` | Signed extension; 3 TFLs, 2 sacks in bowl win; endorsed Lupoi |
 | Deuce Knight | QB | Returning (Year 2) | `[CONFIRMED]` | Under 2-year contract; centerpiece QB1 for Leftwich scheme |
 | Keaton Thomas | LB | Played in Bowl / Draft Bound | `[CONFIRMED]` | Played in bowl win; accepted NFL scouting all-star invite |
 | Terez Davis | OT | Returning (Re-Signed) | `[CONFIRMED]` | Solidified starting left tackle anchor for 2027 |
 | Luke Ferrelli | LB | Returning (Re-Signed) | `[CONFIRMED]` | Officially signed 2027 contract extension |
 | Caleb Odom | TE/WR | Returning (Re-Signed) | `[CONFIRMED]` | Officially re-signed for 2027 offensive rotation |
-| Joshua Dye | RB | Returning Underclassman | `[CONFIRMED]` | Exploded for 144 yards and 2 TDs in Las Vegas Bowl victory |
+| Joshua Dye | RB | Returning Underclassman | `[CONFIRMED]` | Exploded for 124 yards and a TD in Las Vegas Bowl victory |
 | Luke Hasz | TE | Returning Starter | `[CONFIRMED]` | Hauled in miraculous one-handed go-ahead TD vs. USC |
-| Deuce Alexander | WR | In Vegas / Retention Target | `[HIGH-CONFIDENCE INSIDER]` | Meeting with Leftwich in Las Vegas regarding 2027 role |
+| Deuce Alexander | WR | In Vegas / Retention Target | `[HIGH-CONFIDENCE INSIDER]` | 1,018 total season yds (6 rec, 164 yds in bowl); Golding lobbying for return |
 
 ---
 
@@ -79,6 +79,7 @@
 * **2027 QB Crews Jenkins:** `[CONFIRMED]`. Committed; threw for 191 yards and a TD to capture TN State Championship over Croucher's squad.
 * **2027 CB Antonio Berry:** `[CONFIRMED]`. Under Armour All-American signee; enrolling January 2027.
 * **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to Texas 4A-DII State Title; enrolling January 2027.
+* **2028 LB Kaiden Buchanan:** `[HIGH-CONFIDENCE INSIDER]`. 4-star UCLA commit visiting multiple SEC schools including Ole Miss.
 * **2028 LB Tray Washington:** `[HIGH-CONFIDENCE INSIDER]`. Top-tier 2028 LB named Ole Miss in top four contenders.
 * **2027 ATH Tai Bell:** `[HIGH-CONFIDENCE INSIDER]`. Top-25 recruit evaluating 2027 reclassification; Ole Miss firmly in top mix.
 * **2028 WR Joshua Parker (Brandon, MS):** `[HIGH-CONFIDENCE INSIDER]`. No. 1 prospect in Mississippi for 2028; contacted by Leftwich staff.
