@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: January 01, 2027 (10:28 PM CST) | (UTC: 2027-01-02 04:28 UTC)*  
+*Last Updated: January 02, 2027 (09:01 AM CST) | (UTC: 2027-01-02 15:01 UTC)*  
 *Season Finale: No. 21 Ole Miss 35, No. 12 USC 24 — Las Vegas Bowl Champions (Final Record: 9-4)*
 
 ---
@@ -77,17 +77,17 @@
 
 ## 4. High School Recruiting (2027 & 2028 Cycles)
 
-* **2028 WR Joshua Parker (Brandon, MS):** `[CONFIRMED]`. Named Ole Miss and LSU prominent leaders in early recruitment following contact from Leftwich staff.
-* **2027 CB Antonio Berry:** `[CONFIRMED]`. Under Armour All-American signee; standout performance in Orlando practices; enrolling January 2027.
-* **2027 QB Keegan Croucher:** `[CONFIRMED]`. Signed NLI; enrolling January 2027; reaffirmed commitment post-Joe Judge exit.
-* **2028 CB Braylen Bedford:** `[HIGH-CONFIDENCE INSIDER]`. Committed to Ole Miss; Tennessee, Kentucky, and Florida actively pushing for flip.
-* **2027 National Class Rank:** `[CONFIRMED]`. Locked in at No. 11 nationally by Rivals following Early Signing Period (best class since 2016).
-* **2027 QB Crews Jenkins:** `[CONFIRMED]`. Committed; led team to TN State Championship over Croucher's squad.
-* **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to Texas 4A-DII State Title; enrolling January 2027.
-* **2028 LB Kaiden Buchanan:** `[HIGH-CONFIDENCE INSIDER]`. 4-star UCLA commit visiting multiple SEC schools including Ole Miss.
-* **2028 LB Tray Washington:** `[HIGH-CONFIDENCE INSIDER]`. Top-tier 2028 LB named Ole Miss in top four contenders.
-* **2027 ATH Tai Bell:** `[HIGH-CONFIDENCE INSIDER]`. Top-25 recruit evaluating 2027 reclassification; Ole Miss firmly in mix.
-* **2028 EDGE Asher Ghioto:** `[HIGH-CONFIDENCE INSIDER]`. 5-star EDGE prospect; Ole Miss in lead pack with Tosh Lupoi.
-* **2028 LB Landon Miller:** `[HIGH-CONFIDENCE INSIDER]`. 4-star LB narrowing decision; Ole Miss actively pushing.
-* **2028 EDGE Christian Webb-Scott:** `[HIGH-CONFIDENCE INSIDER]`. 4-star cut list to three; Ole Miss gaining serious momentum.
-* **2028 S Antwaun Adams:** `[HIGH-CONFIDENCE INSIDER]`. Top-50 national safety lists Ole Miss in final three programs.
+- **2028 WR Joshua Parker (Brandon, MS):** `[CONFIRMED]`. Named Ole Miss and LSU prominent leaders in early recruitment following contact from Leftwich staff.
+- **2027 CB Antonio Berry:** `[CONFIRMED]`. Under Armour All-American signee; standout performance in Orlando practices; enrolling January 2027.
+- **2027 QB Keegan Croucher:** `[CONFIRMED]`. Signed NLI; enrolling January 2027; reaffirmed commitment post-Joe Judge exit.
+- **2028 CB Braylen Bedford:** `[HIGH-CONFIDENCE INSIDER]`. Committed to Ole Miss; Tennessee, Kentucky, and Florida actively pushing for flip.
+- **2027 National Class Rank:** `[CONFIRMED]`. Locked in at No. 11 nationally by Rivals following Early Signing Period (best class since 2016).
+- **2027 QB Crews Jenkins:** `[CONFIRMED]`. Committed; led team to TN State Championship over Croucher's squad.
+- **2027 WR Alvin Mosley:** `[CONFIRMED]`. 4-star signee led Fort Bend Crawford to Texas 4A-DII State Title; enrolling January 2027.
+- **2028 LB Kaiden Buchanan:** `[HIGH-CONFIDENCE INSIDER]`. 4-star UCLA commit visiting multiple SEC schools including Ole Miss.
+- **2028 LB Tray Washington:** `[HIGH-CONFIDENCE INSIDER]`. Top-tier 2028 LB named Ole Miss in top four contenders.
+- **2027 ATH Tai Bell:** `[HIGH-CONFIDENCE INSIDER]`. Top-25 recruit evaluating 2027 reclassification; Ole Miss firmly in mix.
+- **2028 EDGE Asher Ghioto:** `[HIGH-CONFIDENCE INSIDER]`. 5-star EDGE prospect; Ole Miss in lead pack with Tosh Lupoi.
+- **2028 LB Landon Miller:** `[HIGH-CONFIDENCE INSIDER]`. 4-star LB narrowing decision; Ole Miss actively pushing.
+- **2028 EDGE Christian Webb-Scott:** `[HIGH-CONFIDENCE INSIDER]`. 4-star cut list to three; Ole Miss gaining serious momentum.
+- **2028 S Antwaun Adams:** `[HIGH-CONFIDENCE INSIDER]`. Top-50 national safety lists Ole Miss in final three programs.
