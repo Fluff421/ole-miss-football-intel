@@ -1,6 +1,6 @@
 # Ole Miss Rebels Football — Master Intelligence Tracker
 
-*Last Updated: January 02, 2027 (09:01 AM CST) | (UTC: 2027-01-02 15:01 UTC)*  
+*Last Updated: January 02, 2027 (02:29 PM CST) | (UTC: 2027-01-02 20:29 UTC)*  
 *Season Finale: No. 21 Ole Miss 35, No. 12 USC 24 — Las Vegas Bowl Champions (Final Record: 9-4)*
 
 ---
@@ -14,10 +14,10 @@
 | Offensive Coordinator | Mack Leftwich | Active Full-Time (Hired Dec. 28) | `[CONFIRMED]` | In Las Vegas; assumes full play-calling post-bowl; installing 20+ yard explosive scheme |
 | Defensive Coordinator | Tosh Lupoi | Active Full-Time (Hired Dec. 15) | `[CONFIRMED]` | In Las Vegas; assumes defensive play-calling & scheme installation post-bowl |
 | Las Vegas Bowl OC | John David Baker | Concluded Assignment | `[CONFIRMED]` | Called plays in 35-24 win over USC; departs on excellent terms to Baylor as full OC |
+| Safeties Coach | Da'Von (Devin) Brown | Hired Dec. 30, 2026 / Active | `[CONFIRMED]` | Bringing NFL pedigree back to Oxford; coaching safeties under Lupoi |
+| Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Retained to coach boundary and field cornerbacks under Lupoi |
 | Assistant QBs Coach | Lindsey Scott Jr. | Incoming Staff Hire | `[HIGH-CONFIDENCE INSIDER]` | Joining Leftwich staff from Texas Tech; 2022 Walter Payton Award winner |
 | Senior Defensive Analyst | Jeremy Pruitt | Active Analyst | `[HIGH-CONFIDENCE INSIDER]` | On campus in Oxford assisting Lupoi and Golding |
-| Cornerbacks Coach | Ron Brown | Expected Retention | `[HIGH-CONFIDENCE INSIDER]` | Retained to coach boundary and field cornerbacks under Lupoi |
-| Safeties Coach | Devin Brown | Incoming Hire | `[HIGH-CONFIDENCE INSIDER]` | Slated to join staff coaching safeties under Lupoi |
 | Wide Receivers Coach / Asst | Patrick Carter | Departed to Georgia State | `[CONFIRMED]` | Named WR Coach at Georgia State; coached Las Vegas Bowl |
 | QBs Coach | **VACANT** | Departed to LSU | `[CONFIRMED]` | Joe Judge departed to LSU as co-OC / QBs coach |
 | Senior Offensive Analyst | Todd Cooley | Departing Staff | `[CONFIRMED]` | Departing staff as Golding streamlines offensive room hierarchy |
@@ -40,14 +40,15 @@
 ### Incoming / Portal Targets
 | Position / Player | Status | Verification Tier | Notes |
 | :--- | :--- | :--- | :--- |
-| Brad Jackson | QB (Texas State) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Dual-threat QB; prime system fit for Mack Leftwich scheme |
+| Damontae Butler | DB (Penn State Decommit) | Official Junior Day Visit Scheduled | `[CONFIRMED]` | 4-star prospect scheduled Oxford visit as recruiting resets |
+| Brad Jackson | QB (Texas State) | Monitored Target | `[HIGH-CONFIDENCE INSIDER]` | Dual-threat QB; schematic fit for Leftwich; portal evaluation underway |
 | Veteran Portal QB (TBD) | Critical Priority Target | `[CONFIRMED]` | Golding verified Ole Miss will add an experienced QB in January window |
 | Kingston Lopa | DB (Oregon) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | 6'5", 210 lb DB entering portal; direct schematic tie to DC Tosh Lupoi |
 | Malcolm Simmons | WR (Texas Tech) | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Productive TTU WR entering portal; strong ties to Mack Leftwich |
 | Jesse Legree | WR | High Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Named top SEC target for Ole Miss alongside A&M and Florida |
 | Defensive Tackle (TBD) | Critical Priority Target | `[CONFIRMED]` | Ole Miss actively seeking immediate starting interior DT post-Echoles draft exit |
 | Transfer Offensive Tackles (TBD) | Critical Priority Target | `[HIGH-CONFIDENCE INSIDER]` | Ole Miss actively seeking 1–2 starting offensive tackles post-Howes exit |
-| Kewan Lacy | RB | Transfer / Draft Watch | `[HIGH-CONFIDENCE INSIDER]` | Injured for bowl; expectations trending away from 2027 return |
+| Kewan Lacy | RB | Transfer / Draft Watch | `[HIGH-CONFIDENCE INSIDER]` | Injured for bowl; expectations trending away from 2027 return due to budget impasse |
 | Luke Wafle | EDGE (USC) | Monitored Portal Target | `[HIGH-CONFIDENCE INSIDER]` | Played in Las Vegas Bowl (1 tackle); monitored if portal paperwork filed Jan. 4 |
 
 ---
@@ -60,7 +61,7 @@
 | Antonio Kite | CB | Declared for NFL Draft | `[CONFIRMED]` | Officially declared for 2027 NFL Draft post-Las Vegas Bowl |
 | Will Echoles | DT | Declared for NFL Draft | `[CONFIRMED]` | Started Las Vegas Bowl; officially declared Jan. 1; projected top-15 overall pick |
 | Trinidad Chambliss | QB | Completed College Career | `[CONFIRMED]` | 345 pass yds, 3 TDs, Bowl MVP; entering 2027 NFL Draft process |
-| Deuce Alexander | WR | In Negotiation / Retention Priority | `[HIGH-CONFIDENCE INSIDER]` | 854 yds, 7 TDs in 2026; met with Leftwich; top-tier NIL contract being structured |
+| Deuce Alexander | WR | In Negotiation / Retention Priority | `[HIGH-CONFIDENCE INSIDER]` | 854 yds, 7 TDs in 2026; 164 yds in bowl; met with Leftwich; top-tier NIL contract finalizing |
 | Blake Purchase | EDGE | Returning (Re-Signed) | `[CONFIRMED]` | Signed extension; 3 TFLs, 2 sacks in bowl win; key anchor for Lupoi defense |
 | Suntarine Perkins | LB | Returning (Re-Signed) | `[CONFIRMED]` | Signed 2027 extension; transitioning to full-time off-ball linebacker |
 | Deuce Knight | QB | Returning (Year 2) | `[CONFIRMED]` | Under 2-year contract; centerpiece QB1 for Leftwich scheme |
@@ -77,6 +78,8 @@
 
 ## 4. High School Recruiting (2027 & 2028 Cycles)
 
+- **2028 EDGE Asher Ghioto:** `[HIGH-CONFIDENCE INSIDER]`. 5-star EDGE prospect naming Ole Miss in top group with Georgia, Miami, UCLA, and FSU ahead of late-February announcement.
+- **2027 DB Damontae Butler:** `[CONFIRMED]`. 4-star Penn State decommit scheduled official junior day visit to Ole Miss.
 - **2028 WR Joshua Parker (Brandon, MS):** `[CONFIRMED]`. Named Ole Miss and LSU prominent leaders in early recruitment following contact from Leftwich staff.
 - **2027 CB Antonio Berry:** `[CONFIRMED]`. Under Armour All-American signee; standout performance in Orlando practices; enrolling January 2027.
 - **2027 QB Keegan Croucher:** `[CONFIRMED]`. Signed NLI; enrolling January 2027; reaffirmed commitment post-Joe Judge exit.
@@ -87,7 +90,6 @@
 - **2028 LB Kaiden Buchanan:** `[HIGH-CONFIDENCE INSIDER]`. 4-star UCLA commit visiting multiple SEC schools including Ole Miss.
 - **2028 LB Tray Washington:** `[HIGH-CONFIDENCE INSIDER]`. Top-tier 2028 LB named Ole Miss in top four contenders.
 - **2027 ATH Tai Bell:** `[HIGH-CONFIDENCE INSIDER]`. Top-25 recruit evaluating 2027 reclassification; Ole Miss firmly in mix.
-- **2028 EDGE Asher Ghioto:** `[HIGH-CONFIDENCE INSIDER]`. 5-star EDGE prospect; Ole Miss in lead pack with Tosh Lupoi.
 - **2028 LB Landon Miller:** `[HIGH-CONFIDENCE INSIDER]`. 4-star LB narrowing decision; Ole Miss actively pushing.
 - **2028 EDGE Christian Webb-Scott:** `[HIGH-CONFIDENCE INSIDER]`. 4-star cut list to three; Ole Miss gaining serious momentum.
 - **2028 S Antwaun Adams:** `[HIGH-CONFIDENCE INSIDER]`. Top-50 national safety lists Ole Miss in final three programs.
